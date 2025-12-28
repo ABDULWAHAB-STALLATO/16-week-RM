@@ -1,0 +1,8 @@
+[
+    {"name": "  Ali ",      "age": "20",       "email": "ALI123@GMAIL.COM "},
+    {"name": "sara",        "age": " 19 ",     "email": "sara@outlook.com"},
+    {"name": "  ",          "age": "18",       "email": "bademail"},
+    {"name": "HAMZA ",      "age": "not given","email": "hamza@GMAIL.com"},
+    {"name": "  zara  ",    "age": "",         "email": " ZARA123@yahoo.COM "},
+    {"name": "   faizan  ", "age": "21",       "email": "  faizan@@gmail.com"}
+]

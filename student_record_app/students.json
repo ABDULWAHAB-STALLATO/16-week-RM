@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Abdulwahab",
+        "age": 20,
+        "student_id": 1,
+        "grade": "A"
+    },
+    {
+        "name": "Kaab",
+        "age": 30,
+        "student_id": 2,
+        "grade": "A"
+    },
+    {
+        "name": "Chaanda",
+        "age": 20,
+        "student_id": 4,
+        "grade": "B"
+    },
+    {
+        "name": "Muffin",
+        "age": 20,
+        "student_id": 1,
+        "grade": "A"
+    },
+    {
+        "name": "Mama",
+        "age": 50,
+        "student_id": 6,
+        "grade": "A"
+    },
+    {
+        "name": "Kala",
+        "age": 5,
+        "student_id": 8,
+        "grade": "W"
+    }
+]
