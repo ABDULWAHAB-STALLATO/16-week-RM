@@ -8,7 +8,7 @@ print("🧾 USER PROFILE SUMMARY")
 print("-" *25)
 print(f"Name: {full_name}")
 print(f"Age: {age}")
-print(f"Email: {email}")
+# print(f"Email: {email}")
 print(f"Country: {country}")
 print(f"Student:{'Yes' if 'yes'==response else 'No'}") #no double quotes inside double quotes
 print("-" *25)

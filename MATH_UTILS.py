@@ -87,6 +87,6 @@ if __name__ == "__main__":
     print("Square Root:", sqrt(16))
     print("Factorial:", factorial(5))
     print("Is Even (4):", is_even(4))
-    print("Is Odd (5):", is_odd(5))
+    # print("Is Odd (5):", is_odd(5))
     total, avg = sum_and_average([1, 2, 3, 4, 5])
     print("Sum and Average:", total, avg)
