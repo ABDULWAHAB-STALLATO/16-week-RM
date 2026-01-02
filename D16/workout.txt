@@ -1,0 +1,10 @@
+02-01-2026 14:51:32- Activity: gym, Duration: 12mins , Calories Burned: 96,Motivation: HURRRRR!
+02-01-2026 14:52:10- Activity: Badminton, Duration: 15mins , Calories Burned: 44,Motivation: HURRRRR!
+02-01-2026 14:52:53- Activity: Runing, Duration: 13mins , Calories Burned: 37,Motivation: JUJU!
+02-01-2026 14:53:11- Activity: Running, Duration: 90mins , Calories Burned: 49,Motivation: HURRRRR!
+02-01-2026 14:53:41- Activity: Ymolopo, Duration: 15mins , Calories Burned: 95,Motivation: LALA!
+02-01-2026 14:54:03- Activity: CHICHI MICHI, Duration: 90mins , Calories Burned: 78,Motivation: HURRRRR!
+02-01-2026 14:54:35- Activity: Legs, Duration: 76mins , Calories Burned: 96,Motivation: JUJU!
+02-01-2026 14:54:55- Activity: WORK, Duration: 10mins , Calories Burned: 57,Motivation: Yomolopo!
+02-01-2026 14:55:04- Activity: Bike, Duration: 20mins , Calories Burned: 69,Motivation: ZAZA!
+02-01-2026 14:55:21- Activity: WORKOUT, Duration: 80mins , Calories Burned: 89,Motivation: LALA!
