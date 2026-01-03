@@ -56,7 +56,7 @@ print(f"Vectorized time : {vector_time:.6f} seconds")
 
 
 main_end=time.time()
-print(f"Total Execution Time: {main_end-main_Start:.6f} seconds")
+print(f"Total Execution Time: {main_end-main_Start:.6f} second")
 
 
 
