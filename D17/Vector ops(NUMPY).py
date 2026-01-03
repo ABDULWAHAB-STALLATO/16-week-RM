@@ -1,6 +1,8 @@
 #Vectorized Sensor Data Analyzer    ->numpy is really imp
 import numpy as np
+import time
 
+main_Start=time.time()
 readings=np.random.uniform(-10,40,size=1000)  #1000 random float values between -10 and 40
 print(readings.shape)
 print(readings.ndim)
@@ -35,7 +37,7 @@ readings=readings-1.5  #calibration offset
 
 
 # task 6 — Performance Comparison (MANDATORY)
-import time
+
 
 # ----- Loop-based computation -----
 start_time = time.time()
@@ -53,7 +55,8 @@ print(f"Loop time       : {loop_time:.6f} seconds")
 print(f"Vectorized time : {vector_time:.6f} seconds")
 
 
-
+main_end=time.time()
+print(f"Total Execution Time: {main_end-main_Start:.6f} seconds")
 
 
 
