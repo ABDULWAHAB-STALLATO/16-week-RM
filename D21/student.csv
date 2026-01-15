@@ -1,0 +1,6 @@
+student_id,name,age,gender,math_score,english_score,science_score,attendance_pct,passed,join_date
+101,Ali,20,M,85,78,88,92.5,Yes,2023-08-15
+102,Sara,21,F,90,88,91,95.0,Yes,2023-08-16
+103,Ahmed,,M,72,65,70,80.0,No,2023-08-17
+104,Ayesha,20,F,88,NaN,84,89.0,Yes,2023-08-18
+105,Bilal,22,M,60,58,55,70.5,No,2023-08-19
