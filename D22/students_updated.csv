@@ -1,0 +1,8 @@
+student_id,name,age,score,city,passed,NEW COL
+101,Ali,21,88.0,Lahore,True,HAPPY TO USE PY
+102,Sara,22,92.0,Topper,True,HAPPY TO USE PY
+103,Ahmed,20,79.0,Lahore,False,HAPPY TO USE PY
+104,Zara,23,95.0,Topper,True,HAPPY TO USE PY
+105,Usman,21,85.0,Karachi,True,HAPPY TO USE PY
+106,Ayesha,22,,Lahore,False,HAPPY TO USE PY
+107,Hamza,20,91.0,Topper,True,HAPPY TO USE PY

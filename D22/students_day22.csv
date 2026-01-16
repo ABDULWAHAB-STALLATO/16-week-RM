@@ -1,0 +1,8 @@
+student_id,name,age,score,city,passed
+101,Ali,21,88,Lahore,True
+102,Sara,22,92,Karachi,True
+103,Ahmed,20,79,Lahore,False
+104,Zara,23,95,Islamabad,True
+105,Usman,21,85,Karachi,True
+106,Ayesha,22,,Lahore,False
+107,Hamza,20,91,Karachi,True
