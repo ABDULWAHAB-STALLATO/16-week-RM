@@ -1,0 +1,16 @@
+student_id,name,age,gender,city,score,passed,join_date,email
+101, ali raza ,19,M,karachi,85,True,2024-01-15,ali@email.com
+102,SARA KHAN,20,F,Lahore,92,True,15/01/2024,sara@email.com
+103,Ahmed Ali,,M, Karachi ,78,True,2024/01/16,ahmed@email.com
+104,ahmed ali,,M, Karachi ,78,True,2024/01/16,ahmed@email.com
+105,Fatima Noor,21,F,ISLAMABAD,,False,Jan 17 2024,fatima@email.com
+106,Hassan Raza,22,M,lahore,88,True,2024-01-18,hassan@email.com
+107,Ayesha Khan,20,F,Karachi,?,True,2024-01-19,ayesha@email.com
+108, Bilal Ahmed,19,M, karachi ,91,True,2024-01-20,bilal@email.com
+109,Bilal Ahmed,19,M, karachi ,91,True,2024-01-20,bilal@email.com
+110,,23,M,Lahore,67,False,2024-01-21,no_name@email.com
+111,Zain Abbas,twenty,M,Islamabad,73,True,2024-01-22,zain@email.com
+112,Hina Sheikh,21,F,,80,True,2024-01-23,hina@email.com
+113,Usman Tariq,22,M,Karachi,90,True,invalid_date,usman@email.com
+114,usman tariq,22,M,Karachi,90,True,invalid_date,usman@email.com
+115,Saad Ali,21,M,Lahore,85,True,2024-01-25,saad@email.com

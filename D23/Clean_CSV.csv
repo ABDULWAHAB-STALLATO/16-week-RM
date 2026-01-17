@@ -1,0 +1,12 @@
+student_id,name,age,gender,city,score,passed,join_date,email
+101,Ali Raza,19,MALE,Karachi,85.0,True,2024-01-15,ali@email.com
+102,Sara Khan,20,Female,Lahore,92.0,True,,sara@email.com
+103,Ahmed Ali,20,MALE,Karachi,78.0,True,,ahmed@email.com
+105,Fatima Noor,21,Female,Islamabad,85.08333333333333,False,,fatima@email.com
+106,Hassan Raza,22,MALE,Lahore,88.0,True,2024-01-18,hassan@email.com
+107,Ayesha Khan,20,Female,Karachi,85.08333333333333,True,2024-01-19,ayesha@email.com
+108,Bilal Ahmed,19,MALE,Karachi,91.0,True,2024-01-20,bilal@email.com
+111,Zain Abbas,20,MALE,Islamabad,73.0,True,2024-01-22,zain@email.com
+112,Hina Sheikh,21,Female,,80.0,True,2024-01-23,hina@email.com
+113,Usman Tariq,22,MALE,Karachi,90.0,True,,usman@email.com
+115,Saad Ali,21,MALE,Lahore,85.0,True,2024-01-25,saad@email.com
