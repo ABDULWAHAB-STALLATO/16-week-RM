@@ -1,0 +1,6 @@
+customer_id,name,city,order_id,order_date,amount,payment_id,payment_method,status
+101,Ali,Lahore,5001.0,2024-01-05,1200.0,9001.0,Card,Paid
+101,Ali,Lahore,5003.0,2024-01-10,600.0,,,
+102,Sara,Karachi,5002.0,2024-01-07,800.0,9002.0,Cash,Paid
+103,Usman,Islamabad,,,,,,
+104,Ayesha,Lahore,,,,,,

@@ -1,0 +1,4 @@
+payment_id,order_id,payment_method,status
+9001,5001,Card,Paid
+9002,5002,Cash,Paid
+9003,5004,Card,Pending
