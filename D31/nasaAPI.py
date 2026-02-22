@@ -7,7 +7,7 @@ from time import sleep
 # CONFIG
 # ==============================
 
-NASA_API_KEY = "yKzoEQxbFYQJ8hIEN9ITMmvZL9UFLUHzt027yP0w"  # ⚠ Replace with new key
+NASA_API_KEY = "ur key"  # ⚠ Replace with new key
 BASE_APOD_URL = "https://api.nasa.gov/planetary/apod"
 ASTRO_URL = "http://api.open-notify.org/astros.json"
 MARS_BASE_URL = "https://api.nasa.gov/mars-photos/api/v1"
