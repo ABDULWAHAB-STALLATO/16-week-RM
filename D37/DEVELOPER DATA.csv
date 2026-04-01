@@ -1,0 +1,5 @@
+name,age,skill_level,skills,started_coding_on,date_of_birth,salary_min_pkr,salary_max_pkr,form_mode,resume_uploaded,saved_on
+Abdul Wahab,21,Intermediate,"Python, Pandas, APIs, Streamlit, NumPy, Visualization",2025-09-20,2005-02-28,135000,165000,Advanced,True,2026-04-01
+kaab bin tariq,33,Advanced,"Python, Pandas, APIs, Streamlit, NumPy, Visualization, SQL, Machine Learning",2013-06-18,1993-01-20,490000,500000,Advanced,False,2026-04-01
+kaab bin tariq,33,Advanced,"Python, Pandas, APIs, Streamlit, NumPy, Visualization, SQL, Machine Learning",2013-06-18,1993-01-20,,,Basic,False,2026-04-01
+CHANKANA,16,Beginner,Python,2025-06-19,2009-01-21,40000,70000,Advanced,True,2026-04-01
