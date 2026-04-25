@@ -1,0 +1,20 @@
+CRS Concept:
+
+3D Earth (sphere/ellipsoid)
+         ↓ projection math
+2D Flat Map
+Geographic CRS → coordinates in degrees (lat/lon)
+Projected CRS  → coordinates in meters (x/y)
+
+
+
+Bounding Box:
+        north lat = 37.08
+             ___________
+            |           |
+west        |  PAKISTAN |        east
+60.87° _____|___________|_____ 77.84°
+            |___________|
+        south lat = 23.69
+
+    
