@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Lahore",
+        "province": "Punjab",
+        "population": 11126285,
+        "area_km2": 1772
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[74.2,31.4],[74.5,31.4],[74.5,31.7],[74.2,31.7],[74.2,31.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Karachi",
+        "province": "Sindh",
+        "population": 14910352,
+        "area_km2": 3780
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[66.9,24.8],[67.2,24.8],[67.2,25.1],[66.9,25.1],[66.9,24.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Peshawar",
+        "province": "KPK",
+        "population": 4261515,
+        "area_km2": 1257
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[71.4,33.9],[71.7,33.9],[71.7,34.2],[71.4,34.2],[71.4,33.9]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district": "Quetta",
+        "province": "Balochistan",
+        "population": 2275076,
+        "area_km2": 3447
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[66.8,30.0],[67.1,30.0],[67.1,30.3],[66.8,30.3],[66.8,30.0]]]
+      }
+    }
+  ]
+}
