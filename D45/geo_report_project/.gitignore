@@ -1,0 +1,8 @@
+# Raw input data — do not commit large geo files
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
