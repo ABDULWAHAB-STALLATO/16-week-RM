@@ -1,0 +1,3 @@
+data/kernels/
+__pycache__/
+*.pyc
