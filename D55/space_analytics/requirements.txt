@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.23
+matplotlib>=3.7
+requests>=2.31
+spiceypy>=5.0
+astropy[ephem]>=5.3,<7
+jplephem>=2.20
