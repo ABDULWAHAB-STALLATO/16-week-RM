@@ -1,0 +1,6 @@
+# generated live telemetry
+telemetry.csv
+
+# python
+__pycache__/
+*.pyc
