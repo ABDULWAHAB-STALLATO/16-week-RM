@@ -1,0 +1,8 @@
+# Runtime-only deployment requirements. Full learning tools are in root requirements.txt.
+numpy>=2.2,<2.3
+pandas>=2.2,<3
+matplotlib>=3.10,<3.11
+scikit-learn>=1.6,<1.8
+streamlit>=1.45,<2
+requests>=2.32,<3
+joblib>=1.4,<2

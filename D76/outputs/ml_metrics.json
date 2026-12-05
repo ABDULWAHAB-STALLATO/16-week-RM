@@ -1,0 +1,9 @@
+{
+  "selected_model": "Linear regression",
+  "test_rmse": 16872.489558001067,
+  "test_r2": 0.979763418705347,
+  "train_rows": 320,
+  "test_rows": 80,
+  "data": "synthetic house prices; arbitrary currency units",
+  "random_state": 42
+}
