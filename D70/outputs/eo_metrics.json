@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.9938616071428571,
+  "train_pixels": 1783,
+  "validation_pixels": 1792,
+  "metadata": {
+    "crs": "EPSG:32643",
+    "shape": [
+      64,
+      64
+    ],
+    "bands": 4,
+    "nodata": -9999.0,
+    "transform": [
+      30.0,
+      0.0,
+      430000.0,
+      0.0,
+      -30.0,
+      3500000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "Educational synthetic simulation"
+  }
+}
