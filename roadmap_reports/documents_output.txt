@@ -1,0 +1,31 @@
+{
+  "engines": {
+    "day74_case_study": "Matplotlib PdfPages fallback",
+    "day80_reflection": "Matplotlib PdfPages fallback",
+    "slides": "standard OOXML fallback; image-backed slides, editable Markdown script, no embedded notes"
+  },
+  "validation": [
+    {
+      "path": "D74/day74_case_study.pdf",
+      "status": "Opened with native Windows.Data.Pdf parser",
+      "bytes": 286779,
+      "limitation": "Open/read the full document yourself for editorial review; pypdf is optional.",
+      "pages": 9
+    },
+    {
+      "path": "D80/day80_reflection.pdf",
+      "status": "Opened with native Windows.Data.Pdf parser",
+      "bytes": 45942,
+      "limitation": "Open/read the full document yourself for editorial review; pypdf is optional.",
+      "pages": 4
+    },
+    {
+      "path": "D78/day78_slides.pptx",
+      "slides": 10,
+      "status": "ZIP CRC and XML parsed successfully",
+      "limitation": "Native PowerPoint/LibreOffice opening and visual inspection still require personal review"
+    }
+  ],
+  "visuals": "Actual generated charts with synthetic provenance; no screenshots or mockups claimed",
+  "timestamp_utc": "2026-12-05T11:53:58.100843+00:00"
+}

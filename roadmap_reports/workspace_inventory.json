@@ -1,0 +1,6426 @@
+[
+  {
+    "path": ".env.example",
+    "bytes": 140
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 348
+  },
+  {
+    "path": "DATA_SOURCES.md",
+    "bytes": 4487
+  },
+  {
+    "path": "README.md",
+    "bytes": 4368
+  },
+  {
+    "path": "ROADMAP_CHECKLIST.md",
+    "bytes": 2917
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 483
+  },
+  {
+    "path": ".github/copilot-instructions.md",
+    "bytes": 3190
+  },
+  {
+    "path": ".streamlit/secrets.example.toml",
+    "bytes": 84
+  },
+  {
+    "path": ".vscode/settings.json",
+    "bytes": 174
+  },
+  {
+    "path": "D1-D15/BANK CLASS.py",
+    "bytes": 1885
+  },
+  {
+    "path": "D1-D15/CODEFORCES.py",
+    "bytes": 680
+  },
+  {
+    "path": "D1-D15/Calculator with Functions.py",
+    "bytes": 4400
+  },
+  {
+    "path": "D1-D15/Data Cleanup One-Liners.py",
+    "bytes": 1517
+  },
+  {
+    "path": "D1-D15/Debug&Log.py",
+    "bytes": 6213
+  },
+  {
+    "path": "D1-D15/GroceryListManager.py",
+    "bytes": 1856
+  },
+  {
+    "path": "D1-D15/GuessTheNumber.py",
+    "bytes": 1096
+  },
+  {
+    "path": "D1-D15/MATH_UTILS.py",
+    "bytes": 1961
+  },
+  {
+    "path": "D1-D15/Revision D1-D15.py",
+    "bytes": 9306
+  },
+  {
+    "path": "D1-D15/SIMPLE LOGGER.py",
+    "bytes": 1665
+  },
+  {
+    "path": "D1-D15/Sentence Cleaner(normalize text).py",
+    "bytes": 2887
+  },
+  {
+    "path": "D1-D15/Student Records Manager (JSON storage).py",
+    "bytes": 661
+  },
+  {
+    "path": "D1-D15/TEMP CONVERTER.py",
+    "bytes": 3294
+  },
+  {
+    "path": "D1-D15/USER PROFILE FORM.py",
+    "bytes": 520
+  },
+  {
+    "path": "D1-D15/VEHICLE HIERARCHY.py",
+    "bytes": 2983
+  },
+  {
+    "path": "D1-D15/WordFreqCounter.py",
+    "bytes": 3265
+  },
+  {
+    "path": "D1-D15/app.log",
+    "bytes": 318
+  },
+  {
+    "path": "D1-D15/app_log.txt",
+    "bytes": 49
+  },
+  {
+    "path": "D1-D15/bug_hunt.log",
+    "bytes": 3938
+  },
+  {
+    "path": "D1-D15/calculator.log",
+    "bytes": 1000
+  },
+  {
+    "path": "D1-D15/data.json",
+    "bytes": 109
+  },
+  {
+    "path": "D1-D15/debug.log",
+    "bytes": 5950
+  },
+  {
+    "path": "D1-D15/info.json",
+    "bytes": 49
+  },
+  {
+    "path": "D1-D15/log.txt",
+    "bytes": 3536
+  },
+  {
+    "path": "D1-D15/mian().py",
+    "bytes": 1022
+  },
+  {
+    "path": "D1-D15/record.csv",
+    "bytes": 77
+  },
+  {
+    "path": "D1-D15/string_modules.py",
+    "bytes": 304
+  },
+  {
+    "path": "D1-D15/students_record.json",
+    "bytes": 469
+  },
+  {
+    "path": "D16/Timestamped Logger.py",
+    "bytes": 2505
+  },
+  {
+    "path": "D16/workout.txt",
+    "bytes": 989
+  },
+  {
+    "path": "D17/Vector ops(NUMPY).py",
+    "bytes": 4028
+  },
+  {
+    "path": "D18/Stats Summary Notebook.py",
+    "bytes": 2183
+  },
+  {
+    "path": "D19/HEIGHT VS WEIGHT.py",
+    "bytes": 3977
+  },
+  {
+    "path": "D20/DICE & COIN SIM.py",
+    "bytes": 1157
+  },
+  {
+    "path": "D21/pandas & csv.py",
+    "bytes": 2921
+  },
+  {
+    "path": "D21/student.csv",
+    "bytes": 319
+  },
+  {
+    "path": "D22/selecting&filt.py",
+    "bytes": 1532
+  },
+  {
+    "path": "D22/students_day22.csv",
+    "bytes": 245
+  },
+  {
+    "path": "D22/students_updated.csv",
+    "bytes": 372
+  },
+  {
+    "path": "D23/Clean_CSV.csv",
+    "bytes": 807
+  },
+  {
+    "path": "D23/csv cleaner.py",
+    "bytes": 3229
+  },
+  {
+    "path": "D23/data.csv",
+    "bytes": 1020
+  },
+  {
+    "path": "D23/report.txt",
+    "bytes": 0
+  },
+  {
+    "path": "D24/sales summ.py",
+    "bytes": 4011
+  },
+  {
+    "path": "D24/sales_data_day24.csv",
+    "bytes": 787
+  },
+  {
+    "path": "D24/text.txt",
+    "bytes": 5432
+  },
+  {
+    "path": "D25/CLEAN TABLE.csv",
+    "bytes": 295
+  },
+  {
+    "path": "D25/customers.csv",
+    "bytes": 97
+  },
+  {
+    "path": "D25/orders.csv",
+    "bytes": 142
+  },
+  {
+    "path": "D25/pandas multi table join.py",
+    "bytes": 2877
+  },
+  {
+    "path": "D25/payments.csv",
+    "bytes": 109
+  },
+  {
+    "path": "D26/MATPLOTLIB CORE.py",
+    "bytes": 2472
+  },
+  {
+    "path": "D26/MONTHL_REVENUE(kpi).png",
+    "bytes": 837025
+  },
+  {
+    "path": "D26/MONTHL_REVENUE_BAR(kpi).png",
+    "bytes": 2016763
+  },
+  {
+    "path": "D26/kpi.png",
+    "bytes": 177226
+  },
+  {
+    "path": "D26/monthly_revenue_bar.png",
+    "bytes": 544059
+  },
+  {
+    "path": "D26/monthly_revenue_hist.png",
+    "bytes": 505895
+  },
+  {
+    "path": "D26/plot.png",
+    "bytes": 20556
+  },
+  {
+    "path": "D27/Complete Student Perf Anal.py",
+    "bytes": 8066
+  },
+  {
+    "path": "D27/math_score_by_class_99ci.png",
+    "bytes": 489705
+  },
+  {
+    "path": "D27/math_score_by_class_boxplot.png",
+    "bytes": 565168
+  },
+  {
+    "path": "D27/math_score_by_class_gender_barplot.png",
+    "bytes": 539296
+  },
+  {
+    "path": "D27/math_score_by_class_gender_boxplot.png",
+    "bytes": 1122217
+  },
+  {
+    "path": "D27/math_score_vs_attendance_scatterplot.png",
+    "bytes": 2801905
+  },
+  {
+    "path": "D27/students_performance_large.csv",
+    "bytes": 381156
+  },
+  {
+    "path": "D28/COMP DASH.py",
+    "bytes": 1493
+  },
+  {
+    "path": "D28/data.csv",
+    "bytes": 983
+  },
+  {
+    "path": "D28/sales_analysis.png",
+    "bytes": 1589632
+  },
+  {
+    "path": "D29/FIG.png",
+    "bytes": 906575
+  },
+  {
+    "path": "D29/Insight Poster.py",
+    "bytes": 5482
+  },
+  {
+    "path": "D30/TO GITHUB.PY",
+    "bytes": 2888
+  },
+  {
+    "path": "D30/readme.md",
+    "bytes": 0
+  },
+  {
+    "path": "D30/data/sales.csv",
+    "bytes": 307
+  },
+  {
+    "path": "D30/figures/sales_by_region.png",
+    "bytes": 72424
+  },
+  {
+    "path": "D30/figures/sales_distribution.png",
+    "bytes": 59457
+  },
+  {
+    "path": "D30/figures/sales_trend.png",
+    "bytes": 134424
+  },
+  {
+    "path": "D31/nasaAPI.py",
+    "bytes": 4639
+  },
+  {
+    "path": "D32/WEATHER TO CSV.py",
+    "bytes": 2931
+  },
+  {
+    "path": "D32/weather.csv",
+    "bytes": 700
+  },
+  {
+    "path": "D33/.env",
+    "bytes": 120
+  },
+  {
+    "path": "D33/nasaKeyLoader.py",
+    "bytes": 1400
+  },
+  {
+    "path": "D34/apod_log.jsonl",
+    "bytes": 756
+  },
+  {
+    "path": "D34/nasa APOD app.py",
+    "bytes": 2594
+  },
+  {
+    "path": "D34/apod_images/Egg_Hubble_960.jpg",
+    "bytes": 97810
+  },
+  {
+    "path": "D35/apod_error_log.jsonl",
+    "bytes": 201
+  },
+  {
+    "path": "D35/apod_fetcher_v2.log",
+    "bytes": 213
+  },
+  {
+    "path": "D35/apod_log.jsonl",
+    "bytes": 296
+  },
+  {
+    "path": "D35/nasa apod harden.py",
+    "bytes": 5793
+  },
+  {
+    "path": "D35/apod_images/IC5332webb2209c_1024.jpg",
+    "bytes": 379065
+  },
+  {
+    "path": "D35/apod_images/apod_images/DustyOrionPleiades_Fernandez_960.jpg",
+    "bytes": 261538
+  },
+  {
+    "path": "D35 REV/.env",
+    "bytes": 91
+  },
+  {
+    "path": "D35 REV/REV.py",
+    "bytes": 1861
+  },
+  {
+    "path": "D35 REV/my_log.jsonl",
+    "bytes": 575000
+  },
+  {
+    "path": "D36/stremAppHello.py",
+    "bytes": 4054
+  },
+  {
+    "path": "D37/DEVELOPER DATA.csv",
+    "bytes": 683
+  },
+  {
+    "path": "D37/form.py",
+    "bytes": 5466
+  },
+  {
+    "path": "D38/CSVchartViewer.py",
+    "bytes": 12072
+  },
+  {
+    "path": "D39/filtered_data.csv",
+    "bytes": 389157
+  },
+  {
+    "path": "D39/largeData.csv",
+    "bytes": 389157
+  },
+  {
+    "path": "D39/responsiveDash.py",
+    "bytes": 6974
+  },
+  {
+    "path": "D40/README.md",
+    "bytes": 1478
+  },
+  {
+    "path": "D40/app.py",
+    "bytes": 12072
+  },
+  {
+    "path": "D40/requirements.txt",
+    "bytes": 38
+  },
+  {
+    "path": "D41/text.txt",
+    "bytes": 430
+  },
+  {
+    "path": "D42/citydatapak.geojson",
+    "bytes": 2392
+  },
+  {
+    "path": "D42/pakistan_districts copy.geojson",
+    "bytes": 6964
+  },
+  {
+    "path": "D42/pakistan_map.png",
+    "bytes": 178123
+  },
+  {
+    "path": "D42/pakplot.py",
+    "bytes": 1094
+  },
+  {
+    "path": "D42/world copy.geojson",
+    "bytes": 689776
+  },
+  {
+    "path": "D42/testing plots/bound.py",
+    "bytes": 2862
+  },
+  {
+    "path": "D42/testing plots/pakistan_districts.geojson",
+    "bytes": 1423
+  },
+  {
+    "path": "D42/testing plots/pakistan_map.png",
+    "bytes": 72387
+  },
+  {
+    "path": "D42/world + pak plot/pakBound.py",
+    "bytes": 1815
+  },
+  {
+    "path": "D42/world + pak plot/pakistan_borders.png",
+    "bytes": 154095
+  },
+  {
+    "path": "D42/world + pak plot/world.geojson",
+    "bytes": 689776
+  },
+  {
+    "path": "D42/world + pak plot/world_borders.png",
+    "bytes": 486772
+  },
+  {
+    "path": "D43/lahore_thermal.tif",
+    "bytes": 10392
+  },
+  {
+    "path": "D43/lahore_thermal_viz.png",
+    "bytes": 1270672
+  },
+  {
+    "path": "D43/raster.py",
+    "bytes": 10552
+  },
+  {
+    "path": "D43/raster_overview.png",
+    "bytes": 1170560
+  },
+  {
+    "path": "D43/thermal.tif",
+    "bytes": 16012366
+  },
+  {
+    "path": "D44/day44_overlay.py",
+    "bytes": 25928
+  },
+  {
+    "path": "D44/generate_data.py",
+    "bytes": 11965
+  },
+  {
+    "path": "D44/data/pakistan_districts.geojson",
+    "bytes": 8453
+  },
+  {
+    "path": "D44/data/punjab_elevation.tif",
+    "bytes": 240588
+  },
+  {
+    "path": "D44/output/lahore_clipped.tif",
+    "bytes": 26746
+  },
+  {
+    "path": "D44/output/lahore_snapshot.png",
+    "bytes": 809517
+  },
+  {
+    "path": "D44/output/raster_utm43n.tif",
+    "bytes": 258618
+  },
+  {
+    "path": "D45/geo_report_project/.gitignore",
+    "bytes": 109
+  },
+  {
+    "path": "D45/geo_report_project/requirements.txt",
+    "bytes": 71
+  },
+  {
+    "path": "D45/geo_report_project/data/lahore_boundary.gpkg",
+    "bytes": 98304
+  },
+  {
+    "path": "D45/geo_report_project/data/lahore_elevation.tif",
+    "bytes": 160486
+  },
+  {
+    "path": "D45/geo_report_project/docs/README.md",
+    "bytes": 1918
+  },
+  {
+    "path": "D45/geo_report_project/docs/processing_log.md",
+    "bytes": 826
+  },
+  {
+    "path": "D45/geo_report_project/outputs/figures/lahore_overlay.png",
+    "bytes": 175953
+  },
+  {
+    "path": "D45/geo_report_project/outputs/rasters/lahore_clipped.tif",
+    "bytes": 109930
+  },
+  {
+    "path": "D45/geo_report_project/src/geo_pipeline.py",
+    "bytes": 7376
+  },
+  {
+    "path": "D46/day46_time_series.py",
+    "bytes": 3295
+  },
+  {
+    "path": "D46/make_psx_data.py",
+    "bytes": 2299
+  },
+  {
+    "path": "D46/psx_kse100.csv",
+    "bytes": 43498
+  },
+  {
+    "path": "D47/day47_returns.py",
+    "bytes": 3805
+  },
+  {
+    "path": "D47/drawdown.png",
+    "bytes": 231271
+  },
+  {
+    "path": "D47/psx_kse100.csv",
+    "bytes": 43498
+  },
+  {
+    "path": "D48/candlestick.png",
+    "bytes": 118422
+  },
+  {
+    "path": "D48/day48_chart.py",
+    "bytes": 2585
+  },
+  {
+    "path": "D48/psx_kse100.csv",
+    "bytes": 43498
+  },
+  {
+    "path": "D49/day49_backtest.py",
+    "bytes": 4002
+  },
+  {
+    "path": "D49/equity_curve.png",
+    "bytes": 377484
+  },
+  {
+    "path": "D49/psx_kse100.csv",
+    "bytes": 43498
+  },
+  {
+    "path": "D50/psx_daily_downloader.py",
+    "bytes": 6902
+  },
+  {
+    "path": "D50/psx_downloader.log",
+    "bytes": 1899
+  },
+  {
+    "path": "D50/data/MSFT_2026-09-01.csv",
+    "bytes": 44917
+  },
+  {
+    "path": "D51/docs/astro_notes.md",
+    "bytes": 6130
+  },
+  {
+    "path": "D52/angular_separation.png",
+    "bytes": 191878
+  },
+  {
+    "path": "D52/day52_astropy.py",
+    "bytes": 4934
+  },
+  {
+    "path": "D53/.gitignore",
+    "bytes": 32
+  },
+  {
+    "path": "D53/day53_spice.py",
+    "bytes": 6004
+  },
+  {
+    "path": "D53/mars_distance.png",
+    "bytes": 154382
+  },
+  {
+    "path": "D53/mars_distance_2026.csv",
+    "bytes": 17625
+  },
+  {
+    "path": "D53/data/kernels/de440s.bsp",
+    "bytes": 32726016
+  },
+  {
+    "path": "D53/data/kernels/naif0012.tls",
+    "bytes": 5257
+  },
+  {
+    "path": "D53/docs/processing_log.md",
+    "bytes": 389
+  },
+  {
+    "path": "D54/day54_combine.py",
+    "bytes": 9101
+  },
+  {
+    "path": "D54/space_dashboard.png",
+    "bytes": 239036
+  },
+  {
+    "path": "D54/data/raw/apod_log.jsonl",
+    "bytes": 42776
+  },
+  {
+    "path": "D54/data/raw/mars_distance_2026.csv",
+    "bytes": 17594
+  },
+  {
+    "path": "D55/space_analytics/.gitignore",
+    "bytes": 37
+  },
+  {
+    "path": "D55/space_analytics/README.md",
+    "bytes": 4834
+  },
+  {
+    "path": "D55/space_analytics/requirements.txt",
+    "bytes": 106
+  },
+  {
+    "path": "D55/space_analytics/data/kernels/de440s.bsp",
+    "bytes": 32726016
+  },
+  {
+    "path": "D55/space_analytics/data/kernels/naif0012.tls",
+    "bytes": 5257
+  },
+  {
+    "path": "D55/space_analytics/data/raw/apod_log.jsonl",
+    "bytes": 51072
+  },
+  {
+    "path": "D55/space_analytics/data/raw/mars_distance_2026.csv",
+    "bytes": 17625
+  },
+  {
+    "path": "D55/space_analytics/docs/astro_notes.md",
+    "bytes": 6130
+  },
+  {
+    "path": "D55/space_analytics/docs/processing_log.md",
+    "bytes": 344
+  },
+  {
+    "path": "D55/space_analytics/outputs/figures/mars_distance.png",
+    "bytes": 117676
+  },
+  {
+    "path": "D55/space_analytics/outputs/figures/space_dashboard.png",
+    "bytes": 239130
+  },
+  {
+    "path": "D55/space_analytics/src/combine.py",
+    "bytes": 4618
+  },
+  {
+    "path": "D55/space_analytics/src/fetch_apod.py",
+    "bytes": 2631
+  },
+  {
+    "path": "D55/space_analytics/src/mars_distance.py",
+    "bytes": 4570
+  },
+  {
+    "path": "D56-D60/day60_mct_docs.md",
+    "bytes": 5968
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/.gitignore",
+    "bytes": 70
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/README.md",
+    "bytes": 5343
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/docs/troubleshooting.md",
+    "bytes": 4538
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/js/CSVTelemetryProvider.js",
+    "bytes": 4986
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/js/plugin.js",
+    "bytes": 1875
+  },
+  {
+    "path": "D56-D60/openmct_csv_demo/py/telemetry_server.py",
+    "bytes": 4951
+  },
+  {
+    "path": "D61/day61_ml_intro.ipynb",
+    "bytes": 61582
+  },
+  {
+    "path": "D61/outputs/ml_workflow.png",
+    "bytes": 12419
+  },
+  {
+    "path": "D61/outputs/toy_regression.png",
+    "bytes": 30216
+  },
+  {
+    "path": "D62/day62_linreg.ipynb",
+    "bytes": 79024
+  },
+  {
+    "path": "D62/outputs/metrics.json",
+    "bytes": 92
+  },
+  {
+    "path": "D62/outputs/regression_diagnostics.png",
+    "bytes": 58304
+  },
+  {
+    "path": "D63/day63_logreg.ipynb",
+    "bytes": 61895
+  },
+  {
+    "path": "D63/outputs/synthetic_titanic_style.csv",
+    "bytes": 33775
+  },
+  {
+    "path": "D63/outputs/thresholds_confusion.png",
+    "bytes": 42649
+  },
+  {
+    "path": "D63/outputs/validation_thresholds.csv",
+    "bytes": 270
+  },
+  {
+    "path": "D64/day64_knn.ipynb",
+    "bytes": 83482
+  },
+  {
+    "path": "D64/outputs/knn_cv.csv",
+    "bytes": 135
+  },
+  {
+    "path": "D64/outputs/knn_results.png",
+    "bytes": 60462
+  },
+  {
+    "path": "D65/day65_eval_tune.ipynb",
+    "bytes": 47220
+  },
+  {
+    "path": "D65/outputs/bias_variance.png",
+    "bytes": 30999
+  },
+  {
+    "path": "D65/outputs/model_comparison.csv",
+    "bytes": 262
+  },
+  {
+    "path": "D66/day66_trees.ipynb",
+    "bytes": 160146
+  },
+  {
+    "path": "D66/outputs/decision_tree.png",
+    "bytes": 102553
+  },
+  {
+    "path": "D66/outputs/feature_importance.png",
+    "bytes": 16899
+  },
+  {
+    "path": "D66/outputs/synthetic_bank.csv",
+    "bytes": 29182
+  },
+  {
+    "path": "D66/outputs/trees_comparison.csv",
+    "bytes": 244
+  },
+  {
+    "path": "D66/outputs/models/bank_forest.joblib",
+    "bytes": 603699
+  },
+  {
+    "path": "D67/day67_xgboost.ipynb",
+    "bytes": 5844
+  },
+  {
+    "path": "D68/day68_shap.ipynb",
+    "bytes": 6305
+  },
+  {
+    "path": "D69/day69_cv_metrics.ipynb",
+    "bytes": 77791
+  },
+  {
+    "path": "D69/outputs/metrics_comparison.csv",
+    "bytes": 347
+  },
+  {
+    "path": "D69/outputs/roc_pr_curves.png",
+    "bytes": 57138
+  },
+  {
+    "path": "D70/day70_eo_ml.ipynb",
+    "bytes": 78946
+  },
+  {
+    "path": "D70/data/synthetic_labels.tif",
+    "bytes": 4468
+  },
+  {
+    "path": "D70/data/synthetic_multiband.tif",
+    "bytes": 66870
+  },
+  {
+    "path": "D70/outputs/classification_report.csv",
+    "bytes": 462
+  },
+  {
+    "path": "D70/outputs/classified_landcover.tif",
+    "bytes": 1854
+  },
+  {
+    "path": "D70/outputs/eo_metrics.json",
+    "bytes": 427
+  },
+  {
+    "path": "D70/outputs/landcover_map.png",
+    "bytes": 59389
+  },
+  {
+    "path": "D71/app_day71.py",
+    "bytes": 906
+  },
+  {
+    "path": "D71/train_model.py",
+    "bytes": 348
+  },
+  {
+    "path": "D71/outputs/models/house_pipeline.joblib",
+    "bytes": 9410
+  },
+  {
+    "path": "D71/outputs/models/house_pipeline.json",
+    "bytes": 242
+  },
+  {
+    "path": "D72/app_day72.py",
+    "bytes": 1709
+  },
+  {
+    "path": "D73/day73_deploy.md",
+    "bytes": 6321
+  },
+  {
+    "path": "D74/day74_case_study.md",
+    "bytes": 6669
+  },
+  {
+    "path": "D74/day74_case_study.pdf",
+    "bytes": 286779
+  },
+  {
+    "path": "D75/day75_outreach.md",
+    "bytes": 4190
+  },
+  {
+    "path": "D76/day76_capstone.ipynb",
+    "bytes": 381289
+  },
+  {
+    "path": "D76/capstone/README.md",
+    "bytes": 3132
+  },
+  {
+    "path": "D76/capstone/app.py",
+    "bytes": 1126
+  },
+  {
+    "path": "D76/capstone/requirements.txt",
+    "bytes": 220
+  },
+  {
+    "path": "D76/capstone/modules/__init__.py",
+    "bytes": 74
+  },
+  {
+    "path": "D76/capstone/modules/earth.py",
+    "bytes": 87
+  },
+  {
+    "path": "D76/capstone/modules/ml.py",
+    "bytes": 111
+  },
+  {
+    "path": "D76/capstone/modules/nasa.py",
+    "bytes": 113
+  },
+  {
+    "path": "D76/capstone/modules/psx.py",
+    "bytes": 116
+  },
+  {
+    "path": "D76/outputs/architecture.png",
+    "bytes": 25442
+  },
+  {
+    "path": "D76/outputs/finance_dashboard.png",
+    "bytes": 151951
+  },
+  {
+    "path": "D76/outputs/finance_features.csv",
+    "bytes": 101446
+  },
+  {
+    "path": "D76/outputs/ml_comparison.csv",
+    "bytes": 136
+  },
+  {
+    "path": "D76/outputs/ml_importance.png",
+    "bytes": 17194
+  },
+  {
+    "path": "D76/outputs/ml_metrics.json",
+    "bytes": 242
+  },
+  {
+    "path": "D77/day77_tests.py",
+    "bytes": 9638
+  },
+  {
+    "path": "D77/outputs/dry_run.json",
+    "bytes": 426
+  },
+  {
+    "path": "D78/day78_slides.md",
+    "bytes": 6650
+  },
+  {
+    "path": "D78/day78_slides.pptx",
+    "bytes": 909853
+  },
+  {
+    "path": "D78/outputs/slide_01.png",
+    "bytes": 64410
+  },
+  {
+    "path": "D78/outputs/slide_02.png",
+    "bytes": 88640
+  },
+  {
+    "path": "D78/outputs/slide_03.png",
+    "bytes": 80388
+  },
+  {
+    "path": "D78/outputs/slide_04.png",
+    "bytes": 96558
+  },
+  {
+    "path": "D78/outputs/slide_05.png",
+    "bytes": 89773
+  },
+  {
+    "path": "D78/outputs/slide_06.png",
+    "bytes": 193754
+  },
+  {
+    "path": "D78/outputs/slide_07.png",
+    "bytes": 145750
+  },
+  {
+    "path": "D78/outputs/slide_08.png",
+    "bytes": 77587
+  },
+  {
+    "path": "D78/outputs/slide_09.png",
+    "bytes": 73673
+  },
+  {
+    "path": "D78/outputs/slide_10.png",
+    "bytes": 82398
+  },
+  {
+    "path": "D79/day79_links.md",
+    "bytes": 5003
+  },
+  {
+    "path": "D80/day80_reflection.md",
+    "bytes": 8531
+  },
+  {
+    "path": "D80/day80_reflection.pdf",
+    "bytes": 45942
+  },
+  {
+    "path": "openmct/.cspell.json",
+    "bytes": 8642
+  },
+  {
+    "path": "openmct/.eslintrc.cjs",
+    "bytes": 6534
+  },
+  {
+    "path": "openmct/.git-blame-ignore-revs",
+    "bytes": 585
+  },
+  {
+    "path": "openmct/.gitignore",
+    "bytes": 701
+  },
+  {
+    "path": "openmct/.npmignore",
+    "bytes": 663
+  },
+  {
+    "path": "openmct/.npmrc",
+    "bytes": 112
+  },
+  {
+    "path": "openmct/.nvmrc",
+    "bytes": 5
+  },
+  {
+    "path": "openmct/.prettierignore",
+    "bytes": 295
+  },
+  {
+    "path": "openmct/.prettierrc",
+    "bytes": 103
+  },
+  {
+    "path": "openmct/API.md",
+    "bytes": 64044
+  },
+  {
+    "path": "openmct/CONTRIBUTING.md",
+    "bytes": 13680
+  },
+  {
+    "path": "openmct/LICENSE.md",
+    "bytes": 732
+  },
+  {
+    "path": "openmct/README.md",
+    "bytes": 14441
+  },
+  {
+    "path": "openmct/SECURITY.md",
+    "bytes": 1663
+  },
+  {
+    "path": "openmct/TESTING.md",
+    "bytes": 7973
+  },
+  {
+    "path": "openmct/build-docs.sh",
+    "bytes": 2376
+  },
+  {
+    "path": "openmct/codecov.yml",
+    "bytes": 722
+  },
+  {
+    "path": "openmct/copyright-notice.html",
+    "bytes": 1026
+  },
+  {
+    "path": "openmct/copyright-notice.js",
+    "bytes": 1214
+  },
+  {
+    "path": "openmct/index-test.cjs",
+    "bytes": 128
+  },
+  {
+    "path": "openmct/index.html",
+    "bytes": 8525
+  },
+  {
+    "path": "openmct/karma.conf.cjs",
+    "bytes": 4069
+  },
+  {
+    "path": "openmct/openmct.js",
+    "bytes": 2766
+  },
+  {
+    "path": "openmct/package-lock.json",
+    "bytes": 461196
+  },
+  {
+    "path": "openmct/package.json",
+    "bytes": 7313
+  },
+  {
+    "path": "openmct/tsconfig.json",
+    "bytes": 789
+  },
+  {
+    "path": "openmct/.circleci/config.yml",
+    "bytes": 12466
+  },
+  {
+    "path": "openmct/.github/PULL_REQUEST_TEMPLATE.md",
+    "bytes": 1699
+  },
+  {
+    "path": "openmct/.github/dependabot.yml",
+    "bytes": 1444
+  },
+  {
+    "path": "openmct/.github/release.yml",
+    "bytes": 576
+  },
+  {
+    "path": "openmct/.github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 1502
+  },
+  {
+    "path": "openmct/.github/ISSUE_TEMPLATE/config.yml",
+    "bytes": 168
+  },
+  {
+    "path": "openmct/.github/ISSUE_TEMPLATE/enhancement-request.md",
+    "bytes": 659
+  },
+  {
+    "path": "openmct/.github/ISSUE_TEMPLATE/maintenance-type.md",
+    "bytes": 225
+  },
+  {
+    "path": "openmct/.github/codeql/codeql-config.yml",
+    "bytes": 92
+  },
+  {
+    "path": "openmct/.github/workflows/codeql-analysis.yml",
+    "bytes": 1021
+  },
+  {
+    "path": "openmct/.github/workflows/e2e-couchdb.yml",
+    "bytes": 3209
+  },
+  {
+    "path": "openmct/.github/workflows/e2e-flakefinder.yml",
+    "bytes": 1964
+  },
+  {
+    "path": "openmct/.github/workflows/e2e-perf.yml",
+    "bytes": 1850
+  },
+  {
+    "path": "openmct/.github/workflows/e2e-pr.yml",
+    "bytes": 2106
+  },
+  {
+    "path": "openmct/.github/workflows/npm-prerelease.yml",
+    "bytes": 1115
+  },
+  {
+    "path": "openmct/.github/workflows/pr-platform.yml",
+    "bytes": 2022
+  },
+  {
+    "path": "openmct/.github/workflows/prcop-config.json",
+    "bytes": 517
+  },
+  {
+    "path": "openmct/.github/workflows/prcop.yml",
+    "bytes": 1004
+  },
+  {
+    "path": "openmct/.vscode/extensions.json",
+    "bytes": 540
+  },
+  {
+    "path": "openmct/.webpack/webpack.common.mjs",
+    "bytes": 5818
+  },
+  {
+    "path": "openmct/.webpack/webpack.coverage.mjs",
+    "bytes": 681
+  },
+  {
+    "path": "openmct/.webpack/webpack.dev.mjs",
+    "bytes": 1816
+  },
+  {
+    "path": "openmct/.webpack/webpack.prod.mjs",
+    "bytes": 416
+  },
+  {
+    "path": "openmct/dist/couchDBChangesFeed.js",
+    "bytes": 615911
+  },
+  {
+    "path": "openmct/dist/couchDBChangesFeed.js.map",
+    "bytes": 6750
+  },
+  {
+    "path": "openmct/dist/darkmatterTheme.css",
+    "bytes": 424437
+  },
+  {
+    "path": "openmct/dist/darkmatterTheme.css.map",
+    "bytes": 885081
+  },
+  {
+    "path": "openmct/dist/darkmatterTheme.js",
+    "bytes": 627364
+  },
+  {
+    "path": "openmct/dist/darkmatterTheme.js.map",
+    "bytes": 792
+  },
+  {
+    "path": "openmct/dist/espressoTheme.css",
+    "bytes": 420123
+  },
+  {
+    "path": "openmct/dist/espressoTheme.css.map",
+    "bytes": 880764
+  },
+  {
+    "path": "openmct/dist/espressoTheme.js",
+    "bytes": 627344
+  },
+  {
+    "path": "openmct/dist/espressoTheme.js.map",
+    "bytes": 790
+  },
+  {
+    "path": "openmct/dist/generatorWorker.js",
+    "bytes": 631657
+  },
+  {
+    "path": "openmct/dist/generatorWorker.js.map",
+    "bytes": 15760
+  },
+  {
+    "path": "openmct/dist/inMemorySearchWorker.js",
+    "bytes": 624172
+  },
+  {
+    "path": "openmct/dist/inMemorySearchWorker.js.map",
+    "bytes": 10928
+  },
+  {
+    "path": "openmct/dist/index.html",
+    "bytes": 8505
+  },
+  {
+    "path": "openmct/dist/openmct.js",
+    "bytes": 34959780
+  },
+  {
+    "path": "openmct/dist/openmct.js.LICENSE.txt",
+    "bytes": 2206
+  },
+  {
+    "path": "openmct/dist/openmct.js.map",
+    "bytes": 13011032
+  },
+  {
+    "path": "openmct/dist/snowTheme.css",
+    "bytes": 418358
+  },
+  {
+    "path": "openmct/dist/snowTheme.css.map",
+    "bytes": 878832
+  },
+  {
+    "path": "openmct/dist/snowTheme.js",
+    "bytes": 627300
+  },
+  {
+    "path": "openmct/dist/snowTheme.js.map",
+    "bytes": 786
+  },
+  {
+    "path": "openmct/dist/csv-telemetry/csv-telemetry.js",
+    "bytes": 5512
+  },
+  {
+    "path": "openmct/dist/favicons/favicon-16x16.png",
+    "bytes": 348
+  },
+  {
+    "path": "openmct/dist/favicons/favicon-32x32.png",
+    "bytes": 628
+  },
+  {
+    "path": "openmct/dist/favicons/favicon-96x96.png",
+    "bytes": 1639
+  },
+  {
+    "path": "openmct/dist/fonts/Open-MCT-Symbols-12px.ttf",
+    "bytes": 2132
+  },
+  {
+    "path": "openmct/dist/fonts/Open-MCT-Symbols-12px.woff",
+    "bytes": 2208
+  },
+  {
+    "path": "openmct/dist/fonts/Open-MCT-Symbols-16px.ttf",
+    "bytes": 27096
+  },
+  {
+    "path": "openmct/dist/fonts/Open-MCT-Symbols-16px.woff",
+    "bytes": 27172
+  },
+  {
+    "path": "openmct/dist/imagery/example-imagery-layer-16x9.png",
+    "bytes": 8554
+  },
+  {
+    "path": "openmct/dist/imagery/example-imagery-layer-safe.png",
+    "bytes": 9245
+  },
+  {
+    "path": "openmct/dist/imagery/example-imagery-layer-scale.png",
+    "bytes": 11616
+  },
+  {
+    "path": "openmct/dist/images/bg-splash.jpg",
+    "bytes": 121466
+  },
+  {
+    "path": "openmct/dist/images/darkmatter-bg.png",
+    "bytes": 310239
+  },
+  {
+    "path": "openmct/dist/images/logo-nasa.svg",
+    "bytes": 12779
+  },
+  {
+    "path": "openmct/dist/images/logo-openmct-shdw.svg",
+    "bytes": 2486
+  },
+  {
+    "path": "openmct/dist/images/logo-openmct.svg",
+    "bytes": 1985
+  },
+  {
+    "path": "openmct/dist/types/index.d.ts",
+    "bytes": 571603
+  },
+  {
+    "path": "openmct/dist/types/index.d.ts.map",
+    "bytes": 87289
+  },
+  {
+    "path": "openmct/docs/src/index.md",
+    "bytes": 1187
+  },
+  {
+    "path": "openmct/docs/src/guide/security.md",
+    "bytes": 4920
+  },
+  {
+    "path": "openmct/docs/src/process/cycle.md",
+    "bytes": 8718
+  },
+  {
+    "path": "openmct/docs/src/process/index.md",
+    "bytes": 424
+  },
+  {
+    "path": "openmct/docs/src/process/release.md",
+    "bytes": 2585
+  },
+  {
+    "path": "openmct/docs/src/process/version.md",
+    "bytes": 7475
+  },
+  {
+    "path": "openmct/docs/src/process/testing/plan.md",
+    "bytes": 6994
+  },
+  {
+    "path": "openmct/e2e/.eslintrc.cjs",
+    "bytes": 1077
+  },
+  {
+    "path": "openmct/e2e/.npmignore",
+    "bytes": 92
+  },
+  {
+    "path": "openmct/e2e/.percy.ci.yml",
+    "bytes": 1094
+  },
+  {
+    "path": "openmct/e2e/.percy.nightly.yml",
+    "bytes": 1106
+  },
+  {
+    "path": "openmct/e2e/README.md",
+    "bytes": 41586
+  },
+  {
+    "path": "openmct/e2e/appActions.js",
+    "bytes": 30088
+  },
+  {
+    "path": "openmct/e2e/avpFixtures.js",
+    "bytes": 6923
+  },
+  {
+    "path": "openmct/e2e/baseFixtures.js",
+    "bytes": 5665
+  },
+  {
+    "path": "openmct/e2e/constants.js",
+    "bytes": 1792
+  },
+  {
+    "path": "openmct/e2e/index.js",
+    "bytes": 363
+  },
+  {
+    "path": "openmct/e2e/package-lock.json",
+    "bytes": 53005
+  },
+  {
+    "path": "openmct/e2e/package.json",
+    "bytes": 625
+  },
+  {
+    "path": "openmct/e2e/playwright-ci.config.js",
+    "bytes": 2797
+  },
+  {
+    "path": "openmct/e2e/playwright-local.config.js",
+    "bytes": 2028
+  },
+  {
+    "path": "openmct/e2e/playwright-mobile.config.js",
+    "bytes": 2708
+  },
+  {
+    "path": "openmct/e2e/playwright-performance-dev.config.js",
+    "bytes": 1409
+  },
+  {
+    "path": "openmct/e2e/playwright-performance-prod.config.js",
+    "bytes": 1919
+  },
+  {
+    "path": "openmct/e2e/playwright-visual-a11y.config.js",
+    "bytes": 2021
+  },
+  {
+    "path": "openmct/e2e/playwright-watch.config.js",
+    "bytes": 2358
+  },
+  {
+    "path": "openmct/e2e/pluginFixtures.js",
+    "bytes": 5953
+  },
+  {
+    "path": "openmct/e2e/helper/addInitDataVisualization.js",
+    "bytes": 1565
+  },
+  {
+    "path": "openmct/e2e/helper/addInitExampleFaultProvider.js",
+    "bytes": 1536
+  },
+  {
+    "path": "openmct/e2e/helper/addInitExampleFaultProviderStatic.js",
+    "bytes": 1580
+  },
+  {
+    "path": "openmct/e2e/helper/addInitExampleStalenessProvider.js",
+    "bytes": 1468
+  },
+  {
+    "path": "openmct/e2e/helper/addInitExampleUser.js",
+    "bytes": 1422
+  },
+  {
+    "path": "openmct/e2e/helper/addInitFaultManagementPlugin.js",
+    "bytes": 1525
+  },
+  {
+    "path": "openmct/e2e/helper/addInitFileInputObject.js",
+    "bytes": 1778
+  },
+  {
+    "path": "openmct/e2e/helper/addInitNotebookWithUrls.js",
+    "bytes": 1666
+  },
+  {
+    "path": "openmct/e2e/helper/addInitOperatorStatus.js",
+    "bytes": 1420
+  },
+  {
+    "path": "openmct/e2e/helper/addInitRestrictedNotebook.js",
+    "bytes": 1603
+  },
+  {
+    "path": "openmct/e2e/helper/addNoneditableObject.js",
+    "bytes": 692
+  },
+  {
+    "path": "openmct/e2e/helper/faultUtils.js",
+    "bytes": 7360
+  },
+  {
+    "path": "openmct/e2e/helper/imageryUtils.js",
+    "bytes": 1017
+  },
+  {
+    "path": "openmct/e2e/helper/notebookUtils.js",
+    "bytes": 5829
+  },
+  {
+    "path": "openmct/e2e/helper/planningUtils.js",
+    "bytes": 9096
+  },
+  {
+    "path": "openmct/e2e/helper/plotTagsUtils.js",
+    "bytes": 7355
+  },
+  {
+    "path": "openmct/e2e/helper/stylingUtils.js",
+    "bytes": 5222
+  },
+  {
+    "path": "openmct/e2e/helper/useDarkmatterTheme.js",
+    "bytes": 1532
+  },
+  {
+    "path": "openmct/e2e/helper/useSnowTheme.js",
+    "bytes": 1535
+  },
+  {
+    "path": "openmct/e2e/helper/hotkeys/clipboard.js",
+    "bytes": 1784
+  },
+  {
+    "path": "openmct/e2e/helper/hotkeys/hotkeys.js",
+    "bytes": 1249
+  },
+  {
+    "path": "openmct/e2e/test-data/ExampleLayouts.json",
+    "bytes": 70106
+  },
+  {
+    "path": "openmct/e2e/test-data/PerformanceDisplayLayout.json",
+    "bytes": 3029
+  },
+  {
+    "path": "openmct/e2e/test-data/PerformanceNotebook.json",
+    "bytes": 3019
+  },
+  {
+    "path": "openmct/e2e/test-data/blank.html",
+    "bytes": 1131
+  },
+  {
+    "path": "openmct/e2e/test-data/condition_set_storage.json",
+    "bytes": 7709
+  },
+  {
+    "path": "openmct/e2e/test-data/display_layout_with_child_layouts.json",
+    "bytes": 11368
+  },
+  {
+    "path": "openmct/e2e/test-data/display_layout_with_child_overlay_plot.json",
+    "bytes": 11288
+  },
+  {
+    "path": "openmct/e2e/test-data/flexible_layout_with_child_layouts.json",
+    "bytes": 11501
+  },
+  {
+    "path": "openmct/e2e/test-data/memory-leak-detection.json",
+    "bytes": 232680
+  },
+  {
+    "path": "openmct/e2e/test-data/overlay_plot_storage.json",
+    "bytes": 6216
+  },
+  {
+    "path": "openmct/e2e/test-data/overlay_plot_with_delay_storage.json",
+    "bytes": 1794
+  },
+  {
+    "path": "openmct/e2e/test-data/recycled_local_storage.json",
+    "bytes": 29354
+  },
+  {
+    "path": "openmct/e2e/test-data/rick space roll.jpg",
+    "bytes": 10259
+  },
+  {
+    "path": "openmct/e2e/test-data/rick.jpg",
+    "bytes": 10259
+  },
+  {
+    "path": "openmct/e2e/test-data/examplePlans/ExamplePlanWithOrderedLanes.json",
+    "bytes": 1077
+  },
+  {
+    "path": "openmct/e2e/test-data/examplePlans/ExamplePlan_Large.json",
+    "bytes": 32398
+  },
+  {
+    "path": "openmct/e2e/test-data/examplePlans/ExamplePlan_Small1.json",
+    "bytes": 1036
+  },
+  {
+    "path": "openmct/e2e/test-data/examplePlans/ExamplePlan_Small2.json",
+    "bytes": 800
+  },
+  {
+    "path": "openmct/e2e/test-data/examplePlans/ExamplePlan_Small3.json",
+    "bytes": 894
+  },
+  {
+    "path": "openmct/e2e/tests/framework/appActions.e2e.spec.js",
+    "bytes": 15196
+  },
+  {
+    "path": "openmct/e2e/tests/framework/baseFixtures.e2e.spec.js",
+    "bytes": 3179
+  },
+  {
+    "path": "openmct/e2e/tests/framework/exampleTemplate.e2e.spec.js",
+    "bytes": 7404
+  },
+  {
+    "path": "openmct/e2e/tests/framework/generateLocalStorageData.e2e.spec.js",
+    "bytes": 16840
+  },
+  {
+    "path": "openmct/e2e/tests/framework/pluginFixtures.e2e.spec.js",
+    "bytes": 2072
+  },
+  {
+    "path": "openmct/e2e/tests/functional/MCT.e2e.spec.js",
+    "bytes": 6343
+  },
+  {
+    "path": "openmct/e2e/tests/functional/branding.e2e.spec.js",
+    "bytes": 2824
+  },
+  {
+    "path": "openmct/e2e/tests/functional/clearDataAction.e2e.spec.js",
+    "bytes": 2854
+  },
+  {
+    "path": "openmct/e2e/tests/functional/couchdb.e2e.spec.js",
+    "bytes": 4510
+  },
+  {
+    "path": "openmct/e2e/tests/functional/forms.e2e.spec.js",
+    "bytes": 11655
+  },
+  {
+    "path": "openmct/e2e/tests/functional/menu.e2e.spec.js",
+    "bytes": 2322
+  },
+  {
+    "path": "openmct/e2e/tests/functional/missionStatus.e2e.spec.js",
+    "bytes": 5949
+  },
+  {
+    "path": "openmct/e2e/tests/functional/moveAndLinkObjects.e2e.spec.js",
+    "bytes": 11494
+  },
+  {
+    "path": "openmct/e2e/tests/functional/notification.e2e.spec.js",
+    "bytes": 5078
+  },
+  {
+    "path": "openmct/e2e/tests/functional/recentObjects.e2e.spec.js",
+    "bytes": 15028
+  },
+  {
+    "path": "openmct/e2e/tests/functional/renaming.e2e.spec.js",
+    "bytes": 3920
+  },
+  {
+    "path": "openmct/e2e/tests/functional/search.e2e.spec.js",
+    "bytes": 16790
+  },
+  {
+    "path": "openmct/e2e/tests/functional/smoke.e2e.spec.js",
+    "bytes": 2706
+  },
+  {
+    "path": "openmct/e2e/tests/functional/staleness.e2e.spec.js",
+    "bytes": 2868
+  },
+  {
+    "path": "openmct/e2e/tests/functional/tooltips.e2e.spec.js",
+    "bytes": 19842
+  },
+  {
+    "path": "openmct/e2e/tests/functional/tree.e2e.spec.js",
+    "bytes": 13313
+  },
+  {
+    "path": "openmct/e2e/tests/functional/userRoles.e2e.spec.js",
+    "bytes": 3294
+  },
+  {
+    "path": "openmct/e2e/tests/functional/example/eventGenerator.e2e.spec.js",
+    "bytes": 2656
+  },
+  {
+    "path": "openmct/e2e/tests/functional/example/eventWithAcknowledgeGenerator.e2e.spec.js",
+    "bytes": 3013
+  },
+  {
+    "path": "openmct/e2e/tests/functional/example/generator/sineWaveLimitProvider.e2e.spec.js",
+    "bytes": 5985
+  },
+  {
+    "path": "openmct/e2e/tests/functional/example/generator/sineWaveStalenessProvider.e2e.spec.js",
+    "bytes": 2701
+  },
+  {
+    "path": "openmct/e2e/tests/functional/planning/ganttChart.e2e.spec.js",
+    "bytes": 6701
+  },
+  {
+    "path": "openmct/e2e/tests/functional/planning/plan.e2e.spec.js",
+    "bytes": 4481
+  },
+  {
+    "path": "openmct/e2e/tests/functional/planning/timelist.e2e.spec.js",
+    "bytes": 7184
+  },
+  {
+    "path": "openmct/e2e/tests/functional/planning/timelistControlledClock.e2e.spec.js",
+    "bytes": 9893
+  },
+  {
+    "path": "openmct/e2e/tests/functional/planning/timestrip.e2e.spec.js",
+    "bytes": 8928
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/clocks/clock.e2e.spec.js",
+    "bytes": 2952
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/clocks/remoteClock.e2e.spec.js",
+    "bytes": 2029
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/conditionSet/conditionSet.e2e.spec.js",
+    "bytes": 22906
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/conditionSet/conditionSetOperations.e2e.spec.js",
+    "bytes": 22242
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/correlationTelemetry/correlationTelemetry.e2e.spec.js",
+    "bytes": 4960
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/displayLayout/displayLayout.e2e.spec.js",
+    "bytes": 29933
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/event/eventTimelineView.e2e.spec.js",
+    "bytes": 4097
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/faultManagement/faultManagement.e2e.spec.js",
+    "bytes": 10972
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/flexibleLayout/flexibleLayout.e2e.spec.js",
+    "bytes": 13824
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/folders/viewPersist.e2e.spec.js",
+    "bytes": 2909
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/gauge/gauge.e2e.spec.js",
+    "bytes": 9426
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/imagery/exampleImagery.e2e.spec.js",
+    "bytes": 43513
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/imagery/exampleImageryControlledClock.e2e.spec.js",
+    "bytes": 19000
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/imagery/exampleImageryFile.e2e.spec.js",
+    "bytes": 4613
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/importAndExportAsJSON/exportAsJson.e2e.spec.js",
+    "bytes": 8510
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/importAndExportAsJSON/importAsJson.e2e.spec.js",
+    "bytes": 2410
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/inspectorDataVisualization/numericData.e2e.spec.js",
+    "bytes": 4314
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/lad/lad.e2e.spec.js",
+    "bytes": 17472
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/lad/ladSet.e2e.spec.js",
+    "bytes": 2962
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/lad/ladTable.e2e.spec.js",
+    "bytes": 3668
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/notebook.e2e.spec.js",
+    "bytes": 26423
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/notebookSnapshotImage.e2e.spec.js",
+    "bytes": 6135
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/notebookSnapshots.e2e.spec.js",
+    "bytes": 9513
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/notebookTags.e2e.spec.js",
+    "bytes": 11621
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/notebookWithCouchDB.e2e.spec.js",
+    "bytes": 11118
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/notebook/restrictedNotebook.e2e.spec.js",
+    "bytes": 8085
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/operatorStatus/operatorStatus.e2e.spec.js",
+    "bytes": 7386
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/performanceIndicator/performanceIndicator.e2e.spec.js",
+    "bytes": 3442
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/autoscale.e2e.spec.js",
+    "bytes": 4961
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/logPlot.e2e.spec.js",
+    "bytes": 8626
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/missingPlotObj.e2e.spec.js",
+    "bytes": 3537
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/overlayPlot.e2e.spec.js",
+    "bytes": 16371
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/plotControls.e2e.spec.js",
+    "bytes": 6307
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/plotControlsCompactMode.e2e.spec.js",
+    "bytes": 2530
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/plotRendering.e2e.spec.js",
+    "bytes": 4991
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/plotViewActions.e2e.spec.js",
+    "bytes": 8189
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/previews.e2e.spec.js",
+    "bytes": 4427
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/scatterPlot.e2e.spec.js",
+    "bytes": 4407
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/stackedPlot.e2e.spec.js",
+    "bytes": 15435
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/tagging.e2e.spec.js",
+    "bytes": 5888
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/timeTicks.e2e.spec.js",
+    "bytes": 6059
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/autoscale.e2e.spec.js-snapshots/autoscale-canvas-panned-chrome-linux.png",
+    "bytes": 33105
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/plot/autoscale.e2e.spec.js-snapshots/autoscale-canvas-prepan-chrome-linux.png",
+    "bytes": 42530
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/reloadAction/reloadAction.e2e.spec.js",
+    "bytes": 5704
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/conditionSetStyling.e2e.spec.js",
+    "bytes": 7444
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/conditionalStyling.e2e.spec.js",
+    "bytes": 1839
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/flexLayoutStyling.e2e.spec.js",
+    "bytes": 15985
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/stackedPlotStyling.e2e.spec.js",
+    "bytes": 8566
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/styleInspectorOptions.e2e.spec.js",
+    "bytes": 3698
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/styling/conditional/displayLayoutConditionalStyling.e2e.spec.js",
+    "bytes": 5690
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/tabs/tabs.e2e.spec.js",
+    "bytes": 6446
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/telemetryTable/preview.e2e.spec.js",
+    "bytes": 3575
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/telemetryTable/telemetryTable.e2e.spec.js",
+    "bytes": 9468
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/timeConductor/datepicker.e2e.spec.js",
+    "bytes": 3125
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/timeConductor/timeConductor.e2e.spec.js",
+    "bytes": 15503
+  },
+  {
+    "path": "openmct/e2e/tests/functional/plugins/timer/timer.e2e.spec.js",
+    "bytes": 8686
+  },
+  {
+    "path": "openmct/e2e/tests/functional/ui/inspector.e2e.spec.js",
+    "bytes": 11791
+  },
+  {
+    "path": "openmct/e2e/tests/functional/ui/statusArea.e2e.spec.js",
+    "bytes": 10471
+  },
+  {
+    "path": "openmct/e2e/tests/mobile/smoke.e2e.spec.js",
+    "bytes": 5143
+  },
+  {
+    "path": "openmct/e2e/tests/performance/tabs.perf.spec.js",
+    "bytes": 4229
+  },
+  {
+    "path": "openmct/e2e/tests/performance/tagging.perf.spec.js",
+    "bytes": 4598
+  },
+  {
+    "path": "openmct/e2e/tests/performance/contract/imagery.contract.perf.spec.js",
+    "bytes": 8347
+  },
+  {
+    "path": "openmct/e2e/tests/performance/contract/notebook.contract.perf.spec.js",
+    "bytes": 7612
+  },
+  {
+    "path": "openmct/e2e/tests/performance/memory/navigation.memory.perf.spec.js",
+    "bytes": 13658
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/a11y.visual.spec.js",
+    "bytes": 1634
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/controlledClock.visual.spec.js",
+    "bytes": 2577
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/defaultPlugins.visual.spec.js",
+    "bytes": 3891
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/displayLayout.visual.spec.js",
+    "bytes": 4993
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/faultManagement.visual.spec.js",
+    "bytes": 4458
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/gauge.visual.spec.js",
+    "bytes": 3562
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/imagery.visual.spec.js",
+    "bytes": 4618
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/ladTable.visual.spec.js",
+    "bytes": 3068
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/missionStatus.visual.spec.js",
+    "bytes": 2883
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/notebook.visual.spec.js",
+    "bytes": 7513
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/notification.visual.spec.js",
+    "bytes": 3883
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/planning-gantt.visual.spec.js",
+    "bytes": 5113
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/planning-timestrip.visual.spec.js",
+    "bytes": 3612
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/planning-view.visual.spec.js",
+    "bytes": 3872
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/search.visual.spec.js",
+    "bytes": 4451
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/styling.visual.spec.js",
+    "bytes": 7146
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/telemetryViews.visual.spec.js",
+    "bytes": 3343
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/about.visual.spec.js",
+    "bytes": 2582
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/header.visual.spec.js",
+    "bytes": 4627
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/inspector.visual.spec.js",
+    "bytes": 2649
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/timeConductor.visual.spec.js",
+    "bytes": 4918
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/tree.visual.spec.js",
+    "bytes": 3909
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/timeConductor.visual.spec.js-snapshots/time-conductor-axis-resized-chrome-linux.png",
+    "bytes": 32082
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/timeConductor.visual.spec.js-snapshots/time-conductor-fixed-time-chrome-linux.png",
+    "bytes": 29991
+  },
+  {
+    "path": "openmct/e2e/tests/visual-a11y/components/timeConductor.visual.spec.js-snapshots/time-conductor-realtime-chrome-linux.png",
+    "bytes": 27668
+  },
+  {
+    "path": "openmct/example/README.md",
+    "bytes": 129
+  },
+  {
+    "path": "openmct/example/csv-telemetry/csv-telemetry.js",
+    "bytes": 5512
+  },
+  {
+    "path": "openmct/example/dataVisualization/ExampleDataVisualizationSourceViewProvider.js",
+    "bytes": 2683
+  },
+  {
+    "path": "openmct/example/dataVisualization/plugin.js",
+    "bytes": 2102
+  },
+  {
+    "path": "openmct/example/dataVisualization/components/ExampleDataVisualizationSource.vue",
+    "bytes": 4354
+  },
+  {
+    "path": "openmct/example/eventGenerator/EventLimitProvider.js",
+    "bytes": 2842
+  },
+  {
+    "path": "openmct/example/eventGenerator/EventMetadataProvider.js",
+    "bytes": 2978
+  },
+  {
+    "path": "openmct/example/eventGenerator/EventTelemetryProvider.js",
+    "bytes": 3856
+  },
+  {
+    "path": "openmct/example/eventGenerator/EventWithAcknowledgeTelemetryProvider.js",
+    "bytes": 2428
+  },
+  {
+    "path": "openmct/example/eventGenerator/plugin.js",
+    "bytes": 2743
+  },
+  {
+    "path": "openmct/example/eventGenerator/pluginSpec.js",
+    "bytes": 2839
+  },
+  {
+    "path": "openmct/example/eventGenerator/transcript.json",
+    "bytes": 2105
+  },
+  {
+    "path": "openmct/example/exampleStalenessProvider/ExampleStalenessProvider.js",
+    "bytes": 5241
+  },
+  {
+    "path": "openmct/example/exampleStalenessProvider/plugin.js",
+    "bytes": 1527
+  },
+  {
+    "path": "openmct/example/exampleTags/plugin.js",
+    "bytes": 1884
+  },
+  {
+    "path": "openmct/example/exampleTags/tags.json",
+    "bytes": 489
+  },
+  {
+    "path": "openmct/example/exampleUser/ExampleUserProvider.js",
+    "bytes": 7202
+  },
+  {
+    "path": "openmct/example/exampleUser/exampleUserCreator.js",
+    "bytes": 1527
+  },
+  {
+    "path": "openmct/example/exampleUser/plugin.js",
+    "bytes": 1798
+  },
+  {
+    "path": "openmct/example/exampleUser/pluginSpec.js",
+    "bytes": 1901
+  },
+  {
+    "path": "openmct/example/faultManagement/exampleFaultSource.js",
+    "bytes": 2496
+  },
+  {
+    "path": "openmct/example/faultManagement/pluginSpec.js",
+    "bytes": 1790
+  },
+  {
+    "path": "openmct/example/faultManagement/utils.js",
+    "bytes": 3093
+  },
+  {
+    "path": "openmct/example/generator/GeneratorMetadataProvider.js",
+    "bytes": 2990
+  },
+  {
+    "path": "openmct/example/generator/GeneratorProvider.js",
+    "bytes": 3554
+  },
+  {
+    "path": "openmct/example/generator/SinewaveLimitProvider.js",
+    "bytes": 4104
+  },
+  {
+    "path": "openmct/example/generator/SinewaveStalenessProvider.js",
+    "bytes": 4544
+  },
+  {
+    "path": "openmct/example/generator/StateGeneratorProvider.js",
+    "bytes": 3277
+  },
+  {
+    "path": "openmct/example/generator/WorkerInterface.js",
+    "bytes": 3356
+  },
+  {
+    "path": "openmct/example/generator/generatorWorker.js",
+    "bytes": 9316
+  },
+  {
+    "path": "openmct/example/generator/plugin.js",
+    "bytes": 5411
+  },
+  {
+    "path": "openmct/example/imagery/plugin.js",
+    "bytes": 10032
+  },
+  {
+    "path": "openmct/src/MCT.js",
+    "bytes": 14336
+  },
+  {
+    "path": "openmct/src/MCTSpec.js",
+    "bytes": 3967
+  },
+  {
+    "path": "openmct/src/api/Branding.js",
+    "bytes": 2047
+  },
+  {
+    "path": "openmct/src/api/Editor.js",
+    "bytes": 2849
+  },
+  {
+    "path": "openmct/src/api/EditorSpec.js",
+    "bytes": 2494
+  },
+  {
+    "path": "openmct/src/api/api.js",
+    "bytes": 2336
+  },
+  {
+    "path": "openmct/src/api/actions/ActionCollection.js",
+    "bytes": 7641
+  },
+  {
+    "path": "openmct/src/api/actions/ActionCollectionSpec.js",
+    "bytes": 7462
+  },
+  {
+    "path": "openmct/src/api/actions/ActionsAPI.js",
+    "bytes": 8677
+  },
+  {
+    "path": "openmct/src/api/actions/ActionsAPISpec.js",
+    "bytes": 5211
+  },
+  {
+    "path": "openmct/src/api/annotation/AnnotationAPI.js",
+    "bytes": 21664
+  },
+  {
+    "path": "openmct/src/api/annotation/AnnotationAPISpec.js",
+    "bytes": 12503
+  },
+  {
+    "path": "openmct/src/api/composition/CompositionAPI.js",
+    "bytes": 4890
+  },
+  {
+    "path": "openmct/src/api/composition/CompositionAPISpec.js",
+    "bytes": 9446
+  },
+  {
+    "path": "openmct/src/api/composition/CompositionCollection.js",
+    "bytes": 10557
+  },
+  {
+    "path": "openmct/src/api/composition/CompositionProvider.js",
+    "bytes": 8613
+  },
+  {
+    "path": "openmct/src/api/composition/DefaultCompositionProvider.js",
+    "bytes": 8468
+  },
+  {
+    "path": "openmct/src/api/faultmanagement/FaultManagementAPI.js",
+    "bytes": 6609
+  },
+  {
+    "path": "openmct/src/api/faultmanagement/FaultManagementAPISpec.js",
+    "bytes": 4757
+  },
+  {
+    "path": "openmct/src/api/forms/FormController.js",
+    "bytes": 4938
+  },
+  {
+    "path": "openmct/src/api/forms/FormsAPI.js",
+    "bytes": 7642
+  },
+  {
+    "path": "openmct/src/api/forms/FormsAPISpec.js",
+    "bytes": 5035
+  },
+  {
+    "path": "openmct/src/api/forms/toggle-check-box-mixin.js",
+    "bytes": 1556
+  },
+  {
+    "path": "openmct/src/api/forms/components/FormProperties.vue",
+    "bytes": 4398
+  },
+  {
+    "path": "openmct/src/api/forms/components/FormRow.vue",
+    "bytes": 3522
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/AutoCompleteField.vue",
+    "bytes": 7767
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/CheckBoxField.vue",
+    "bytes": 1539
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/ClockDisplayFormatField.vue",
+    "bytes": 1869
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/CompositeContainer.vue",
+    "bytes": 1770
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/CompositeItem.vue",
+    "bytes": 1983
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/DatetimeField.vue",
+    "bytes": 4463
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/FileInput.vue",
+    "bytes": 3842
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/LocatorField.vue",
+    "bytes": 1757
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/NumberField.vue",
+    "bytes": 1910
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/SelectField.vue",
+    "bytes": 1843
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/TextAreaField.vue",
+    "bytes": 1882
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/TextField.vue",
+    "bytes": 1884
+  },
+  {
+    "path": "openmct/src/api/forms/components/controls/ToggleSwitchField.vue",
+    "bytes": 1791
+  },
+  {
+    "path": "openmct/src/api/indicators/IndicatorAPI.js",
+    "bytes": 4082
+  },
+  {
+    "path": "openmct/src/api/indicators/IndicatorAPISpec.js",
+    "bytes": 4401
+  },
+  {
+    "path": "openmct/src/api/indicators/SimpleIndicator.js",
+    "bytes": 3753
+  },
+  {
+    "path": "openmct/src/api/indicators/res/indicator-template.html",
+    "bytes": 155
+  },
+  {
+    "path": "openmct/src/api/menu/MenuAPI.js",
+    "bytes": 5171
+  },
+  {
+    "path": "openmct/src/api/menu/MenuAPISpec.js",
+    "bytes": 7233
+  },
+  {
+    "path": "openmct/src/api/menu/menu.js",
+    "bytes": 3647
+  },
+  {
+    "path": "openmct/src/api/menu/components/MenuComponent.vue",
+    "bytes": 3522
+  },
+  {
+    "path": "openmct/src/api/menu/components/SuperMenu.vue",
+    "bytes": 4173
+  },
+  {
+    "path": "openmct/src/api/menu/mixins/popupMenuMixin.js",
+    "bytes": 3091
+  },
+  {
+    "path": "openmct/src/api/notifications/NotificationAPI.js",
+    "bytes": 14214
+  },
+  {
+    "path": "openmct/src/api/notifications/NotificationAPISpec.js",
+    "bytes": 5937
+  },
+  {
+    "path": "openmct/src/api/objects/ConflictError.js",
+    "bytes": 1434
+  },
+  {
+    "path": "openmct/src/api/objects/InMemorySearchProvider.js",
+    "bytes": 18816
+  },
+  {
+    "path": "openmct/src/api/objects/InMemorySearchWorker.js",
+    "bytes": 6717
+  },
+  {
+    "path": "openmct/src/api/objects/InterceptorRegistry.js",
+    "bytes": 2972
+  },
+  {
+    "path": "openmct/src/api/objects/InterceptorRegistrySpec.js",
+    "bytes": 0
+  },
+  {
+    "path": "openmct/src/api/objects/MutableDomainObject.js",
+    "bytes": 6698
+  },
+  {
+    "path": "openmct/src/api/objects/NamespaceProvider.js",
+    "bytes": 2501
+  },
+  {
+    "path": "openmct/src/api/objects/ObjectAPI.js",
+    "bytes": 32234
+  },
+  {
+    "path": "openmct/src/api/objects/ObjectAPISearchSpec.js",
+    "bytes": 8211
+  },
+  {
+    "path": "openmct/src/api/objects/ObjectAPISpec.js",
+    "bytes": 20512
+  },
+  {
+    "path": "openmct/src/api/objects/RootObjectCompositionProvider.js",
+    "bytes": 2168
+  },
+  {
+    "path": "openmct/src/api/objects/RootObjectProvider.js",
+    "bytes": 3256
+  },
+  {
+    "path": "openmct/src/api/objects/RootRegistry.js",
+    "bytes": 4071
+  },
+  {
+    "path": "openmct/src/api/objects/Transaction.js",
+    "bytes": 4115
+  },
+  {
+    "path": "openmct/src/api/objects/TransactionSpec.js",
+    "bytes": 3436
+  },
+  {
+    "path": "openmct/src/api/objects/object-utils.js",
+    "bytes": 4891
+  },
+  {
+    "path": "openmct/src/api/objects/test/object-utilsSpec.js",
+    "bytes": 3826
+  },
+  {
+    "path": "openmct/src/api/overlays/Dialog.js",
+    "bytes": 756
+  },
+  {
+    "path": "openmct/src/api/overlays/Overlay.js",
+    "bytes": 1700
+  },
+  {
+    "path": "openmct/src/api/overlays/OverlayAPI.js",
+    "bytes": 6261
+  },
+  {
+    "path": "openmct/src/api/overlays/ProgressDialog.js",
+    "bytes": 1255
+  },
+  {
+    "path": "openmct/src/api/overlays/Selection.js",
+    "bytes": 2198
+  },
+  {
+    "path": "openmct/src/api/overlays/components/DialogComponent.vue",
+    "bytes": 1736
+  },
+  {
+    "path": "openmct/src/api/overlays/components/OverlayComponent.vue",
+    "bytes": 3288
+  },
+  {
+    "path": "openmct/src/api/overlays/components/ProgressDialogComponent.vue",
+    "bytes": 1643
+  },
+  {
+    "path": "openmct/src/api/overlays/components/SelectionComponent.vue",
+    "bytes": 890
+  },
+  {
+    "path": "openmct/src/api/overlays/components/dialog-component.scss",
+    "bytes": 1507
+  },
+  {
+    "path": "openmct/src/api/overlays/components/overlay-component.scss",
+    "bytes": 4219
+  },
+  {
+    "path": "openmct/src/api/priority/PriorityAPI.js",
+    "bytes": 1375
+  },
+  {
+    "path": "openmct/src/api/status/StatusAPI.js",
+    "bytes": 3845
+  },
+  {
+    "path": "openmct/src/api/status/StatusAPISpec.js",
+    "bytes": 2243
+  },
+  {
+    "path": "openmct/src/api/telemetry/BatchingWebSocket.js",
+    "bytes": 10134
+  },
+  {
+    "path": "openmct/src/api/telemetry/DefaultMetadataProvider.js",
+    "bytes": 4002
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryAPI.js",
+    "bytes": 38816
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryAPISpec.js",
+    "bytes": 24578
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryCollection.js",
+    "bytes": 17300
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryCollectionSpec.js",
+    "bytes": 3062
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryMetadataManager.js",
+    "bytes": 5274
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryRequestInterceptor.js",
+    "bytes": 2769
+  },
+  {
+    "path": "openmct/src/api/telemetry/TelemetryValueFormatter.js",
+    "bytes": 4854
+  },
+  {
+    "path": "openmct/src/api/telemetry/WebSocketWorker.js",
+    "bytes": 11653
+  },
+  {
+    "path": "openmct/src/api/telemetry/constants.js",
+    "bytes": 1557
+  },
+  {
+    "path": "openmct/src/api/time/GlobalTimeContext.js",
+    "bytes": 3686
+  },
+  {
+    "path": "openmct/src/api/time/IndependentTimeContext.js",
+    "bytes": 17203
+  },
+  {
+    "path": "openmct/src/api/time/TimeAPI.js",
+    "bytes": 8777
+  },
+  {
+    "path": "openmct/src/api/time/TimeAPISpec.js",
+    "bytes": 12782
+  },
+  {
+    "path": "openmct/src/api/time/TimeContext.js",
+    "bytes": 22583
+  },
+  {
+    "path": "openmct/src/api/time/constants.js",
+    "bytes": 605
+  },
+  {
+    "path": "openmct/src/api/time/independentTimeAPISpec.js",
+    "bytes": 9187
+  },
+  {
+    "path": "openmct/src/api/tooltips/ToolTip.js",
+    "bytes": 2349
+  },
+  {
+    "path": "openmct/src/api/tooltips/ToolTipAPI.js",
+    "bytes": 3380
+  },
+  {
+    "path": "openmct/src/api/tooltips/tooltipMixins.js",
+    "bytes": 2821
+  },
+  {
+    "path": "openmct/src/api/tooltips/components/TooltipComponent.vue",
+    "bytes": 2457
+  },
+  {
+    "path": "openmct/src/api/tooltips/components/tooltip-component.scss",
+    "bytes": 288
+  },
+  {
+    "path": "openmct/src/api/types/Type.js",
+    "bytes": 4362
+  },
+  {
+    "path": "openmct/src/api/types/TypeRegistry.js",
+    "bytes": 3666
+  },
+  {
+    "path": "openmct/src/api/types/TypeRegistrySpec.js",
+    "bytes": 2400
+  },
+  {
+    "path": "openmct/src/api/user/ActiveRoleSynchronizer.js",
+    "bytes": 1089
+  },
+  {
+    "path": "openmct/src/api/user/StatusAPI.js",
+    "bytes": 13912
+  },
+  {
+    "path": "openmct/src/api/user/StatusUserProvider.js",
+    "bytes": 3504
+  },
+  {
+    "path": "openmct/src/api/user/StoragePersistence.js",
+    "bytes": 1646
+  },
+  {
+    "path": "openmct/src/api/user/User.js",
+    "bytes": 1534
+  },
+  {
+    "path": "openmct/src/api/user/UserAPI.js",
+    "bytes": 6556
+  },
+  {
+    "path": "openmct/src/api/user/UserAPISpec.js",
+    "bytes": 2610
+  },
+  {
+    "path": "openmct/src/api/user/UserProvider.js",
+    "bytes": 1844
+  },
+  {
+    "path": "openmct/src/api/user/UserStatusAPISpec.js",
+    "bytes": 4456
+  },
+  {
+    "path": "openmct/src/api/user/constants.js",
+    "bytes": 1512
+  },
+  {
+    "path": "openmct/src/exporters/CSVExporter.js",
+    "bytes": 1691
+  },
+  {
+    "path": "openmct/src/exporters/ImageExporter.js",
+    "bytes": 6234
+  },
+  {
+    "path": "openmct/src/exporters/ImageExporterSpec.js",
+    "bytes": 2378
+  },
+  {
+    "path": "openmct/src/exporters/JSONExporter.js",
+    "bytes": 1555
+  },
+  {
+    "path": "openmct/src/images/favicons/favicon-16x16.png",
+    "bytes": 348
+  },
+  {
+    "path": "openmct/src/images/favicons/favicon-32x32.png",
+    "bytes": 628
+  },
+  {
+    "path": "openmct/src/images/favicons/favicon-96x96.png",
+    "bytes": 1639
+  },
+  {
+    "path": "openmct/src/plugins/plugins.js",
+    "bytes": 8802
+  },
+  {
+    "path": "openmct/src/plugins/CouchDBSearchFolder/plugin.js",
+    "bytes": 1666
+  },
+  {
+    "path": "openmct/src/plugins/CouchDBSearchFolder/pluginSpec.js",
+    "bytes": 3165
+  },
+  {
+    "path": "openmct/src/plugins/DeviceClassifier/plugin.js",
+    "bytes": 1514
+  },
+  {
+    "path": "openmct/src/plugins/DeviceClassifier/src/DeviceClassifier.js",
+    "bytes": 2737
+  },
+  {
+    "path": "openmct/src/plugins/DeviceClassifier/src/DeviceClassifierSpec.js",
+    "bytes": 3368
+  },
+  {
+    "path": "openmct/src/plugins/DeviceClassifier/src/DeviceMatchers.js",
+    "bytes": 2041
+  },
+  {
+    "path": "openmct/src/plugins/DeviceClassifier/src/DeviceMatchersSpec.js",
+    "bytes": 2425
+  },
+  {
+    "path": "openmct/src/plugins/ISOTimeFormat/ISOTimeFormat.js",
+    "bytes": 1656
+  },
+  {
+    "path": "openmct/src/plugins/ISOTimeFormat/plugin.js",
+    "bytes": 1399
+  },
+  {
+    "path": "openmct/src/plugins/ISOTimeFormat/pluginSpec.js",
+    "bytes": 2257
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableCompositionPolicy.js",
+    "bytes": 1538
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableConfiguration.js",
+    "bytes": 2475
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableConfigurationViewProvider.js",
+    "bytes": 2532
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableSetViewProvider.js",
+    "bytes": 1768
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableView.js",
+    "bytes": 2760
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LADTableViewProvider.js",
+    "bytes": 2096
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/LadTableSetView.js",
+    "bytes": 2719
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/ViewActions.js",
+    "bytes": 2266
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/plugin.js",
+    "bytes": 2826
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/pluginSpec.js",
+    "bytes": 14592
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/components/LadRow.vue",
+    "bytes": 9777
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/components/LadTable.vue",
+    "bytes": 7890
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/components/LadTableConfiguration.vue",
+    "bytes": 6567
+  },
+  {
+    "path": "openmct/src/plugins/LADTable/components/LadTableSet.vue",
+    "bytes": 8424
+  },
+  {
+    "path": "openmct/src/plugins/URLIndicatorPlugin/README.md",
+    "bytes": 809
+  },
+  {
+    "path": "openmct/src/plugins/URLIndicatorPlugin/URLIndicator.js",
+    "bytes": 3894
+  },
+  {
+    "path": "openmct/src/plugins/URLIndicatorPlugin/URLIndicatorPlugin.js",
+    "bytes": 1572
+  },
+  {
+    "path": "openmct/src/plugins/URLIndicatorPlugin/URLIndicatorSpec.js",
+    "bytes": 4905
+  },
+  {
+    "path": "openmct/src/plugins/URLTimeSettingsSynchronizer/URLTimeSettingsSynchronizer.js",
+    "bytes": 8056
+  },
+  {
+    "path": "openmct/src/plugins/URLTimeSettingsSynchronizer/plugin.js",
+    "bytes": 1424
+  },
+  {
+    "path": "openmct/src/plugins/URLTimeSettingsSynchronizer/pluginSpec.js",
+    "bytes": 4852
+  },
+  {
+    "path": "openmct/src/plugins/activityStates/activityStatesInterceptor.js",
+    "bytes": 2769
+  },
+  {
+    "path": "openmct/src/plugins/activityStates/createActivityStatesIdentifier.js",
+    "bytes": 1406
+  },
+  {
+    "path": "openmct/src/plugins/activityStates/pluginSpec.js",
+    "bytes": 3308
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularConstants.js",
+    "bytes": 1425
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularController.js",
+    "bytes": 4028
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularPlugin.js",
+    "bytes": 1806
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularPluginSpec.js",
+    "bytes": 12479
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularRowController.js",
+    "bytes": 3517
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/AutoflowTabularView.js",
+    "bytes": 3945
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/README.md",
+    "bytes": 548
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/VueView.js",
+    "bytes": 1538
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/autoflow-tabular.html",
+    "bytes": 2256
+  },
+  {
+    "path": "openmct/src/plugins/autoflow/dom-observer.js",
+    "bytes": 2185
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/BarGraphCompositionPolicy.js",
+    "bytes": 2027
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/BarGraphConstants.js",
+    "bytes": 185
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/BarGraphPlot.vue",
+    "bytes": 8847
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/BarGraphView.vue",
+    "bytes": 15457
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/BarGraphViewProvider.js",
+    "bytes": 3110
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/plugin.js",
+    "bytes": 2336
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/pluginSpec.js",
+    "bytes": 16792
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/inspector/BarGraphInspectorViewProvider.js",
+    "bytes": 1470
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/inspector/BarGraphOptions.vue",
+    "bytes": 13336
+  },
+  {
+    "path": "openmct/src/plugins/charts/bar/inspector/SeriesOptions.vue",
+    "bytes": 4993
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/ScatterPlotCompositionPolicy.js",
+    "bytes": 2163
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/ScatterPlotForm.vue",
+    "bytes": 3818
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/ScatterPlotView.vue",
+    "bytes": 12369
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/ScatterPlotViewProvider.js",
+    "bytes": 3071
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/ScatterPlotWithUnderlay.vue",
+    "bytes": 12048
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/plugin.js",
+    "bytes": 4625
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/pluginSpec.js",
+    "bytes": 11499
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/scatterPlotConstants.js",
+    "bytes": 248
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/inspector/PlotOptions.vue",
+    "bytes": 1916
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/inspector/PlotOptionsBrowse.vue",
+    "bytes": 5460
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/inspector/PlotOptionsEdit.vue",
+    "bytes": 8805
+  },
+  {
+    "path": "openmct/src/plugins/charts/scatter/inspector/ScatterPlotInspectorViewProvider.js",
+    "bytes": 1464
+  },
+  {
+    "path": "openmct/src/plugins/clearData/ClearDataAction.js",
+    "bytes": 3147
+  },
+  {
+    "path": "openmct/src/plugins/clearData/plugin.js",
+    "bytes": 1894
+  },
+  {
+    "path": "openmct/src/plugins/clearData/pluginSpec.js",
+    "bytes": 7395
+  },
+  {
+    "path": "openmct/src/plugins/clearData/components/GlobalClearIndicator.vue",
+    "bytes": 1485
+  },
+  {
+    "path": "openmct/src/plugins/clock/ClockViewProvider.js",
+    "bytes": 2231
+  },
+  {
+    "path": "openmct/src/plugins/clock/plugin.js",
+    "bytes": 4352
+  },
+  {
+    "path": "openmct/src/plugins/clock/pluginSpec.js",
+    "bytes": 8361
+  },
+  {
+    "path": "openmct/src/plugins/clock/components/ClockComponent.vue",
+    "bytes": 3262
+  },
+  {
+    "path": "openmct/src/plugins/clock/components/ClockIndicator.vue",
+    "bytes": 2174
+  },
+  {
+    "path": "openmct/src/plugins/condition/Condition.js",
+    "bytes": 11585
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionManager.js",
+    "bytes": 16547
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionManagerSpec.js",
+    "bytes": 6928
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSetCompositionPolicy.js",
+    "bytes": 1495
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSetCompositionPolicySpec.js",
+    "bytes": 3612
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSetMetadataProvider.js",
+    "bytes": 2401
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSetTelemetryProvider.js",
+    "bytes": 3192
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSetViewProvider.js",
+    "bytes": 3178
+  },
+  {
+    "path": "openmct/src/plugins/condition/ConditionSpec.js",
+    "bytes": 6877
+  },
+  {
+    "path": "openmct/src/plugins/condition/StyleRuleManager.js",
+    "bytes": 7761
+  },
+  {
+    "path": "openmct/src/plugins/condition/plugin.js",
+    "bytes": 2978
+  },
+  {
+    "path": "openmct/src/plugins/condition/pluginSpec.js",
+    "bytes": 35647
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/ConditionCollection.vue",
+    "bytes": 9493
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/ConditionDescription.vue",
+    "bytes": 1888
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/ConditionError.vue",
+    "bytes": 2490
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/ConditionItem.vue",
+    "bytes": 13507
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/ConditionSet.vue",
+    "bytes": 3551
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/CriterionItem.vue",
+    "bytes": 11063
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/CurrentOutput.vue",
+    "bytes": 0
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/TestData.vue",
+    "bytes": 7813
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/conditionals.scss",
+    "bytes": 6720
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/inspector/ConditionalStylesView.vue",
+    "bytes": 0
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/inspector/StyleEditor.vue",
+    "bytes": 8012
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/inspector/StylesView.vue",
+    "bytes": 34188
+  },
+  {
+    "path": "openmct/src/plugins/condition/components/inspector/conditional-styles.scss",
+    "bytes": 3757
+  },
+  {
+    "path": "openmct/src/plugins/condition/criterion/AllTelemetryCriterion.js",
+    "bytes": 10838
+  },
+  {
+    "path": "openmct/src/plugins/condition/criterion/TelemetryCriterion.js",
+    "bytes": 11304
+  },
+  {
+    "path": "openmct/src/plugins/condition/criterion/TelemetryCriterionSpec.js",
+    "bytes": 5422
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/constants.js",
+    "bytes": 2165
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/evaluator.js",
+    "bytes": 2156
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/evaluatorSpec.js",
+    "bytes": 6441
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/operations.js",
+    "bytes": 9310
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/operationsSpec.js",
+    "bytes": 5870
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/styleUtils.js",
+    "bytes": 6463
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/time.js",
+    "bytes": 2416
+  },
+  {
+    "path": "openmct/src/plugins/condition/utils/timeSpec.js",
+    "bytes": 2219
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/ConditionWidgetViewProvider.js",
+    "bytes": 2491
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/conditionWidgetStylesInterceptor.js",
+    "bytes": 1693
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/plugin.js",
+    "bytes": 2567
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/pluginSpec.js",
+    "bytes": 5843
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/components/ConditionWidget.vue",
+    "bytes": 4246
+  },
+  {
+    "path": "openmct/src/plugins/conditionWidget/components/condition-widget.scss",
+    "bytes": 2544
+  },
+  {
+    "path": "openmct/src/plugins/correlationTelemetryPlugin/plugin.js",
+    "bytes": 8331
+  },
+  {
+    "path": "openmct/src/plugins/defaultRootName/plugin.js",
+    "bytes": 1463
+  },
+  {
+    "path": "openmct/src/plugins/defaultRootName/pluginSpec.js",
+    "bytes": 2441
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/AlphanumericFormatViewProvider.js",
+    "bytes": 3506
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/CustomStringFormatter.js",
+    "bytes": 918
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/CustomStringFormatterSpec.js",
+    "bytes": 2033
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/DisplayLayoutToolbar.js",
+    "bytes": 28357
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/DisplayLayoutType.js",
+    "bytes": 2666
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/DrawingObjectTypes.js",
+    "bytes": 770
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/LayoutDrag.js",
+    "bytes": 4365
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/displayLayoutStylesInterceptor.js",
+    "bytes": 1703
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/plugin.js",
+    "bytes": 4759
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/pluginSpec.js",
+    "bytes": 12360
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/actions/CopyToClipboardAction.js",
+    "bytes": 1310
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/AlphanumericFormat.vue",
+    "bytes": 3373
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/BoxView.vue",
+    "bytes": 3382
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/DisplayLayout.vue",
+    "bytes": 31806
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/DisplayLayoutGrid.vue",
+    "bytes": 2323
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/EditMarquee.vue",
+    "bytes": 6601
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/EllipseView.vue",
+    "bytes": 3395
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/ImageView.vue",
+    "bytes": 3604
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/LayoutFrame.vue",
+    "bytes": 4609
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/LineView.vue",
+    "bytes": 9829
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/SubobjectView.vue",
+    "bytes": 5256
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/TelemetryView.vue",
+    "bytes": 13245
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/TextView.vue",
+    "bytes": 3634
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/box-and-line-views.scss",
+    "bytes": 1168
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/display-layout.scss",
+    "bytes": 1826
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/edit-marquee.scss",
+    "bytes": 1111
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/image-view.scss",
+    "bytes": 192
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/layout-frame.scss",
+    "bytes": 3538
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/telemetry-view.scss",
+    "bytes": 793
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/components/text-view.scss",
+    "bytes": 217
+  },
+  {
+    "path": "openmct/src/plugins/displayLayout/mixins/objectStyles-mixin.js",
+    "bytes": 3460
+  },
+  {
+    "path": "openmct/src/plugins/duplicate/DuplicateAction.js",
+    "bytes": 5570
+  },
+  {
+    "path": "openmct/src/plugins/duplicate/DuplicateTask.js",
+    "bytes": 9327
+  },
+  {
+    "path": "openmct/src/plugins/duplicate/plugin.js",
+    "bytes": 1400
+  },
+  {
+    "path": "openmct/src/plugins/duplicate/pluginSpec.js",
+    "bytes": 5258
+  },
+  {
+    "path": "openmct/src/plugins/events/EventInspectorViewProvider.js",
+    "bytes": 1533
+  },
+  {
+    "path": "openmct/src/plugins/events/EventTimelineViewProvider.js",
+    "bytes": 3516
+  },
+  {
+    "path": "openmct/src/plugins/events/plugin.js",
+    "bytes": 1643
+  },
+  {
+    "path": "openmct/src/plugins/events/components/EventInspectorView.vue",
+    "bytes": 1622
+  },
+  {
+    "path": "openmct/src/plugins/events/components/EventTimelineView.vue",
+    "bytes": 11935
+  },
+  {
+    "path": "openmct/src/plugins/events/components/events-view.scss",
+    "bytes": 2866
+  },
+  {
+    "path": "openmct/src/plugins/events/mixins/eventData.js",
+    "bytes": 6484
+  },
+  {
+    "path": "openmct/src/plugins/exportAsJSONAction/ExportAsJSONAction.js",
+    "bytes": 13636
+  },
+  {
+    "path": "openmct/src/plugins/exportAsJSONAction/ExportAsJSONActionSpec.js",
+    "bytes": 10647
+  },
+  {
+    "path": "openmct/src/plugins/exportAsJSONAction/plugin.js",
+    "bytes": 1409
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementInspector.vue",
+    "bytes": 3529
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementInspectorViewProvider.js",
+    "bytes": 2555
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementListHeader.vue",
+    "bytes": 3298
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementListItem.vue",
+    "bytes": 7733
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementObjectProvider.js",
+    "bytes": 2108
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementPlugin.js",
+    "bytes": 2141
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementSearch.vue",
+    "bytes": 2447
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementToolbar.vue",
+    "bytes": 2887
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementView.vue",
+    "bytes": 10437
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/FaultManagementViewProvider.js",
+    "bytes": 2387
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/constants.js",
+    "bytes": 2984
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/fault-manager.scss",
+    "bytes": 6163
+  },
+  {
+    "path": "openmct/src/plugins/faultManagement/pluginSpec.js",
+    "bytes": 3801
+  },
+  {
+    "path": "openmct/src/plugins/filters/FiltersInspectorViewProvider.js",
+    "bytes": 2788
+  },
+  {
+    "path": "openmct/src/plugins/filters/README.md",
+    "bytes": 4049
+  },
+  {
+    "path": "openmct/src/plugins/filters/plugin.js",
+    "bytes": 1530
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/FilterField.vue",
+    "bytes": 6398
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/FilterObject.vue",
+    "bytes": 6467
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/FiltersView.vue",
+    "bytes": 9323
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/GlobalFilters.vue",
+    "bytes": 4664
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/filters-view.scss",
+    "bytes": 377
+  },
+  {
+    "path": "openmct/src/plugins/filters/components/global-filters.scss",
+    "bytes": 710
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/flexibleLayoutStylesInterceptor.js",
+    "bytes": 1713
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/flexibleLayoutViewProvider.js",
+    "bytes": 3219
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/plugin.js",
+    "bytes": 2362
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/pluginSpec.js",
+    "bytes": 6827
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/toolbarProvider.js",
+    "bytes": 8456
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/components/ContainerComponent.vue",
+    "bytes": 6566
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/components/DropHint.vue",
+    "bytes": 2468
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/components/FlexibleLayout.vue",
+    "bytes": 13657
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/components/FrameComponent.vue",
+    "bytes": 5315
+  },
+  {
+    "path": "openmct/src/plugins/flexibleLayout/components/flexible-layout.scss",
+    "bytes": 6268
+  },
+  {
+    "path": "openmct/src/plugins/folderView/FolderGridView.js",
+    "bytes": 2292
+  },
+  {
+    "path": "openmct/src/plugins/folderView/FolderListView.js",
+    "bytes": 2375
+  },
+  {
+    "path": "openmct/src/plugins/folderView/constants.js",
+    "bytes": 1287
+  },
+  {
+    "path": "openmct/src/plugins/folderView/plugin.js",
+    "bytes": 1912
+  },
+  {
+    "path": "openmct/src/plugins/folderView/pluginSpec.js",
+    "bytes": 5162
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/GridItem.vue",
+    "bytes": 2934
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/GridView.vue",
+    "bytes": 1556
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/ListItem.vue",
+    "bytes": 2753
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/ListView.vue",
+    "bytes": 4062
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/composition-loader.js",
+    "bytes": 1438
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/grid-view.scss",
+    "bytes": 3715
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/list-item.scss",
+    "bytes": 589
+  },
+  {
+    "path": "openmct/src/plugins/folderView/components/status-listener.js",
+    "bytes": 652
+  },
+  {
+    "path": "openmct/src/plugins/formActions/CreateAction.js",
+    "bytes": 6241
+  },
+  {
+    "path": "openmct/src/plugins/formActions/CreateActionSpec.js",
+    "bytes": 3714
+  },
+  {
+    "path": "openmct/src/plugins/formActions/CreateWizard.js",
+    "bytes": 4370
+  },
+  {
+    "path": "openmct/src/plugins/formActions/EditPropertiesAction.js",
+    "bytes": 3606
+  },
+  {
+    "path": "openmct/src/plugins/formActions/PropertiesAction.js",
+    "bytes": 1483
+  },
+  {
+    "path": "openmct/src/plugins/formActions/plugin.js",
+    "bytes": 1522
+  },
+  {
+    "path": "openmct/src/plugins/formActions/pluginSpec.js",
+    "bytes": 6550
+  },
+  {
+    "path": "openmct/src/plugins/gauge/GaugeCompositionPolicy.js",
+    "bytes": 1473
+  },
+  {
+    "path": "openmct/src/plugins/gauge/GaugePlugin.js",
+    "bytes": 6801
+  },
+  {
+    "path": "openmct/src/plugins/gauge/GaugePluginSpec.js",
+    "bytes": 27001
+  },
+  {
+    "path": "openmct/src/plugins/gauge/GaugeViewProvider.js",
+    "bytes": 2541
+  },
+  {
+    "path": "openmct/src/plugins/gauge/gauge-limit-util.js",
+    "bytes": 812
+  },
+  {
+    "path": "openmct/src/plugins/gauge/gauge.scss",
+    "bytes": 6066
+  },
+  {
+    "path": "openmct/src/plugins/gauge/gaugeStylesInterceptor.js",
+    "bytes": 1694
+  },
+  {
+    "path": "openmct/src/plugins/gauge/components/GaugeComponent.vue",
+    "bytes": 25961
+  },
+  {
+    "path": "openmct/src/plugins/gauge/components/GaugeFormController.vue",
+    "bytes": 4902
+  },
+  {
+    "path": "openmct/src/plugins/goToOriginalAction/goToOriginalAction.js",
+    "bytes": 2456
+  },
+  {
+    "path": "openmct/src/plugins/goToOriginalAction/plugin.js",
+    "bytes": 1409
+  },
+  {
+    "path": "openmct/src/plugins/goToOriginalAction/pluginSpec.js",
+    "bytes": 5316
+  },
+  {
+    "path": "openmct/src/plugins/hyperlink/HyperlinkLayout.vue",
+    "bytes": 1650
+  },
+  {
+    "path": "openmct/src/plugins/hyperlink/HyperlinkProvider.js",
+    "bytes": 2261
+  },
+  {
+    "path": "openmct/src/plugins/hyperlink/plugin.js",
+    "bytes": 2965
+  },
+  {
+    "path": "openmct/src/plugins/hyperlink/pluginSpec.js",
+    "bytes": 4308
+  },
+  {
+    "path": "openmct/src/plugins/imagery/ImageryTimestripViewProvider.js",
+    "bytes": 3051
+  },
+  {
+    "path": "openmct/src/plugins/imagery/ImageryView.js",
+    "bytes": 2621
+  },
+  {
+    "path": "openmct/src/plugins/imagery/ImageryViewProvider.js",
+    "bytes": 2122
+  },
+  {
+    "path": "openmct/src/plugins/imagery/plugin.js",
+    "bytes": 1878
+  },
+  {
+    "path": "openmct/src/plugins/imagery/pluginSpec.js",
+    "bytes": 21772
+  },
+  {
+    "path": "openmct/src/plugins/imagery/actions/OpenImageInNewTabAction.js",
+    "bytes": 2067
+  },
+  {
+    "path": "openmct/src/plugins/imagery/actions/SaveImageAsAction.js",
+    "bytes": 2788
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/AnnotationsCanvas.vue",
+    "bytes": 18237
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/FilterSettings.vue",
+    "bytes": 3032
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ImageControls.vue",
+    "bytes": 8285
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ImageThumbnail.vue",
+    "bytes": 4735
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ImageryTimeView.vue",
+    "bytes": 15127
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ImageryView.vue",
+    "bytes": 47940
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ImageryViewMenuSwitcher.vue",
+    "bytes": 2150
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/LayerSettings.vue",
+    "bytes": 2260
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/ZoomSettings.vue",
+    "bytes": 3089
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/imagery-view.scss",
+    "bytes": 12081
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/CompassComponent.vue",
+    "bytes": 3274
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/CompassHud.vue",
+    "bytes": 3656
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/CompassRose.vue",
+    "bytes": 11577
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/compass.scss",
+    "bytes": 3495
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/pluginSpec.js",
+    "bytes": 2916
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/Compass/utils.js",
+    "bytes": 1096
+  },
+  {
+    "path": "openmct/src/plugins/imagery/components/RelatedTelemetry/RelatedTelemetry.js",
+    "bytes": 6645
+  },
+  {
+    "path": "openmct/src/plugins/imagery/layers/example-imagery-layer-16x9.png",
+    "bytes": 8554
+  },
+  {
+    "path": "openmct/src/plugins/imagery/layers/example-imagery-layer-safe.png",
+    "bytes": 9245
+  },
+  {
+    "path": "openmct/src/plugins/imagery/layers/example-imagery-layer-scale.png",
+    "bytes": 11616
+  },
+  {
+    "path": "openmct/src/plugins/imagery/lib/eventHelpers.js",
+    "bytes": 3641
+  },
+  {
+    "path": "openmct/src/plugins/imagery/mixins/imageryData.js",
+    "bytes": 7477
+  },
+  {
+    "path": "openmct/src/plugins/importFromJSONAction/ImportFromJSONAction.js",
+    "bytes": 13306
+  },
+  {
+    "path": "openmct/src/plugins/importFromJSONAction/ImportFromJSONActionSpec.js",
+    "bytes": 7320
+  },
+  {
+    "path": "openmct/src/plugins/importFromJSONAction/plugin.js",
+    "bytes": 1415
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/DataVisualization.vue",
+    "bytes": 5834
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/ImageryInspectorView.vue",
+    "bytes": 4081
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/InspectorDataVisualizationComponent.vue",
+    "bytes": 1957
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/InspectorDataVisualizationViewProvider.js",
+    "bytes": 3170
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/NumericDataInspectorView.vue",
+    "bytes": 4451
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/TelemetryFrame.vue",
+    "bytes": 4308
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/inspector-data-visualization.scss",
+    "bytes": 3138
+  },
+  {
+    "path": "openmct/src/plugins/inspectorDataVisualization/plugin.js",
+    "bytes": 1511
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/plugin.js",
+    "bytes": 2106
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/AnnotationsInspectorView.vue",
+    "bytes": 7644
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/AnnotationsViewProvider.js",
+    "bytes": 3724
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/tags/TagEditor.vue",
+    "bytes": 7405
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/tags/TagEditorClassNames.js",
+    "bytes": 279
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/tags/TagSelection.vue",
+    "bytes": 4804
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/annotations/tags/tags.scss",
+    "bytes": 3831
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/ElementItem.vue",
+    "bytes": 3863
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/ElementItemGroup.vue",
+    "bytes": 2533
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/ElementsPool.vue",
+    "bytes": 5576
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/ElementsViewProvider.js",
+    "bytes": 3031
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/PlotElementsPool.vue",
+    "bytes": 12024
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/PlotElementsViewProvider.js",
+    "bytes": 2551
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/elements/elements.scss",
+    "bytes": 1328
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/properties/DetailText.vue",
+    "bytes": 1527
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/properties/LocationComponent.vue",
+    "bytes": 4771
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/properties/PropertiesComponent.vue",
+    "bytes": 7563
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/properties/PropertiesViewProvider.js",
+    "bytes": 2433
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/properties/location.scss",
+    "bytes": 938
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/FontStyleEditor.vue",
+    "bytes": 3885
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/SavedStyleSelector.vue",
+    "bytes": 5591
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/SavedStylesInspectorView.vue",
+    "bytes": 2525
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/SavedStylesView.vue",
+    "bytes": 3923
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/StylesInspectorView.vue",
+    "bytes": 2173
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/StylesInspectorViewProvider.js",
+    "bytes": 4087
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/StylesManager.js",
+    "bytes": 2539
+  },
+  {
+    "path": "openmct/src/plugins/inspectorViews/styles/constants.js",
+    "bytes": 1363
+  },
+  {
+    "path": "openmct/src/plugins/interceptors/missingObjectInterceptor.js",
+    "bytes": 1849
+  },
+  {
+    "path": "openmct/src/plugins/interceptors/plugin.js",
+    "bytes": 196
+  },
+  {
+    "path": "openmct/src/plugins/interceptors/pluginSpec.js",
+    "bytes": 2683
+  },
+  {
+    "path": "openmct/src/plugins/latestDataClock/LADClock.js",
+    "bytes": 1856
+  },
+  {
+    "path": "openmct/src/plugins/latestDataClock/plugin.js",
+    "bytes": 1383
+  },
+  {
+    "path": "openmct/src/plugins/licenses/LicensesComponent.vue",
+    "bytes": 2034
+  },
+  {
+    "path": "openmct/src/plugins/licenses/plugin.js",
+    "bytes": 1671
+  },
+  {
+    "path": "openmct/src/plugins/licenses/third-party-licenses.json",
+    "bytes": 42633
+  },
+  {
+    "path": "openmct/src/plugins/linkAction/LinkAction.js",
+    "bytes": 5013
+  },
+  {
+    "path": "openmct/src/plugins/linkAction/plugin.js",
+    "bytes": 1385
+  },
+  {
+    "path": "openmct/src/plugins/linkAction/pluginSpec.js",
+    "bytes": 4291
+  },
+  {
+    "path": "openmct/src/plugins/localStorage/LocalStorageObjectProvider.js",
+    "bytes": 2939
+  },
+  {
+    "path": "openmct/src/plugins/localStorage/plugin.js",
+    "bytes": 1498
+  },
+  {
+    "path": "openmct/src/plugins/localStorage/pluginSpec.js",
+    "bytes": 3821
+  },
+  {
+    "path": "openmct/src/plugins/localTimeSystem/LocalTimeFormat.js",
+    "bytes": 2257
+  },
+  {
+    "path": "openmct/src/plugins/localTimeSystem/LocalTimeSystem.js",
+    "bytes": 1788
+  },
+  {
+    "path": "openmct/src/plugins/localTimeSystem/plugin.js",
+    "bytes": 1519
+  },
+  {
+    "path": "openmct/src/plugins/localTimeSystem/pluginSpec.js",
+    "bytes": 3753
+  },
+  {
+    "path": "openmct/src/plugins/move/MoveAction.js",
+    "bytes": 7111
+  },
+  {
+    "path": "openmct/src/plugins/move/plugin.js",
+    "bytes": 1385
+  },
+  {
+    "path": "openmct/src/plugins/move/pluginSpec.js",
+    "bytes": 4946
+  },
+  {
+    "path": "openmct/src/plugins/myItems/README.md",
+    "bytes": 857
+  },
+  {
+    "path": "openmct/src/plugins/myItems/createMyItemsIdentifier.js",
+    "bytes": 158
+  },
+  {
+    "path": "openmct/src/plugins/myItems/myItemsInterceptor.js",
+    "bytes": 1939
+  },
+  {
+    "path": "openmct/src/plugins/myItems/plugin.js",
+    "bytes": 1870
+  },
+  {
+    "path": "openmct/src/plugins/myItems/pluginSpec.js",
+    "bytes": 4092
+  },
+  {
+    "path": "openmct/src/plugins/newFolderAction/newFolderAction.js",
+    "bytes": 2093
+  },
+  {
+    "path": "openmct/src/plugins/newFolderAction/plugin.js",
+    "bytes": 1400
+  },
+  {
+    "path": "openmct/src/plugins/newFolderAction/pluginSpec.js",
+    "bytes": 3545
+  },
+  {
+    "path": "openmct/src/plugins/notebook/NotebookType.js",
+    "bytes": 2643
+  },
+  {
+    "path": "openmct/src/plugins/notebook/NotebookViewProvider.js",
+    "bytes": 2822
+  },
+  {
+    "path": "openmct/src/plugins/notebook/monkeyPatchObjectAPIForNotebooks.js",
+    "bytes": 4913
+  },
+  {
+    "path": "openmct/src/plugins/notebook/notebook-constants.js",
+    "bytes": 1106
+  },
+  {
+    "path": "openmct/src/plugins/notebook/plugin.js",
+    "bytes": 5307
+  },
+  {
+    "path": "openmct/src/plugins/notebook/pluginSpec.js",
+    "bytes": 14770
+  },
+  {
+    "path": "openmct/src/plugins/notebook/snapshot-container.js",
+    "bytes": 2248
+  },
+  {
+    "path": "openmct/src/plugins/notebook/snapshot.js",
+    "bytes": 4109
+  },
+  {
+    "path": "openmct/src/plugins/notebook/actions/CopyToNotebookAction.js",
+    "bytes": 1790
+  },
+  {
+    "path": "openmct/src/plugins/notebook/actions/ExportNotebookAsTextAction.js",
+    "bytes": 5956
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookComponent.vue",
+    "bytes": 35557
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookEmbed.vue",
+    "bytes": 13870
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookEntry.vue",
+    "bytes": 20304
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookMenuSwitcher.vue",
+    "bytes": 4736
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookSnapshotContainer.vue",
+    "bytes": 4695
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/NotebookSnapshotIndicator.vue",
+    "bytes": 4633
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/PageCollection.vue",
+    "bytes": 4521
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/PageComponent.vue",
+    "bytes": 4811
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/PopupMenu.vue",
+    "bytes": 1616
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/SearchResults.vue",
+    "bytes": 2559
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/SectionCollection.vue",
+    "bytes": 4298
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/SectionComponent.vue",
+    "bytes": 4601
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/SidebarComponent.vue",
+    "bytes": 7645
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/sidebar.scss",
+    "bytes": 1759
+  },
+  {
+    "path": "openmct/src/plugins/notebook/components/snapshot-template.html",
+    "bytes": 1465
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-entries.js",
+    "bytes": 8418
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-entriesSpec.js",
+    "bytes": 6734
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-image.js",
+    "bytes": 2489
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-key-code.js",
+    "bytes": 104
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-migration.js",
+    "bytes": 2107
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-snapshot-menu.js",
+    "bytes": 1222
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-storage.js",
+    "bytes": 3521
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/notebook-storageSpec.js",
+    "bytes": 5563
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/painterroInstance.js",
+    "bytes": 2291
+  },
+  {
+    "path": "openmct/src/plugins/notebook/utils/removeDialog.js",
+    "bytes": 984
+  },
+  {
+    "path": "openmct/src/plugins/notificationIndicator/plugin.js",
+    "bytes": 1572
+  },
+  {
+    "path": "openmct/src/plugins/notificationIndicator/pluginSpec.js",
+    "bytes": 2475
+  },
+  {
+    "path": "openmct/src/plugins/notificationIndicator/components/NotificationIndicator.vue",
+    "bytes": 3293
+  },
+  {
+    "path": "openmct/src/plugins/notificationIndicator/components/NotificationMessage.vue",
+    "bytes": 3721
+  },
+  {
+    "path": "openmct/src/plugins/notificationIndicator/components/NotificationsList.vue",
+    "bytes": 2897
+  },
+  {
+    "path": "openmct/src/plugins/objectMigration/Migrations.js",
+    "bytes": 10022
+  },
+  {
+    "path": "openmct/src/plugins/objectMigration/plugin.js",
+    "bytes": 2093
+  },
+  {
+    "path": "openmct/src/plugins/openInNewTabAction/openInNewTabAction.js",
+    "bytes": 2594
+  },
+  {
+    "path": "openmct/src/plugins/openInNewTabAction/plugin.js",
+    "bytes": 1409
+  },
+  {
+    "path": "openmct/src/plugins/openInNewTabAction/pluginSpec.js",
+    "bytes": 2463
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/AbstractStatusIndicator.js",
+    "bytes": 3681
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/operator-status.scss",
+    "bytes": 3673
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/plugin.js",
+    "bytes": 2083
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/operatorStatus/OperatorStatus.vue",
+    "bytes": 6651
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/operatorStatus/OperatorStatusIndicator.js",
+    "bytes": 2636
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/pollQuestion/PollQuestion.vue",
+    "bytes": 9833
+  },
+  {
+    "path": "openmct/src/plugins/operatorStatus/pollQuestion/PollQuestionIndicator.js",
+    "bytes": 2652
+  },
+  {
+    "path": "openmct/src/plugins/performanceIndicator/README.md",
+    "bytes": 491
+  },
+  {
+    "path": "openmct/src/plugins/performanceIndicator/plugin.js",
+    "bytes": 4747
+  },
+  {
+    "path": "openmct/src/plugins/performanceIndicator/pluginSpec.js",
+    "bytes": 2615
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/.env.ci",
+    "bytes": 155
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchChangesFeed.js",
+    "bytes": 3560
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchDocument.js",
+    "bytes": 2196
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchObjectProvider.js",
+    "bytes": 27704
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchObjectQueue.js",
+    "bytes": 1678
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchSearchProvider.js",
+    "bytes": 7377
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/CouchStatusIndicator.js",
+    "bytes": 3337
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/README.md",
+    "bytes": 10857
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/couchdb-compose.yaml",
+    "bytes": 268
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/package.json",
+    "bytes": 1148
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/plugin.js",
+    "bytes": 4417
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/pluginSpec.js",
+    "bytes": 15759
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/replace-localstorage-with-couchdb-indexhtml.sh",
+    "bytes": 146
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/setup-couchdb.sh",
+    "bytes": 11003
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/scripts/deleteAnnotations.js",
+    "bytes": 5621
+  },
+  {
+    "path": "openmct/src/plugins/persistence/couch/scripts/lockObjects.mjs",
+    "bytes": 4954
+  },
+  {
+    "path": "openmct/src/plugins/plan/GanttChartCompositionPolicy.js",
+    "bytes": 1478
+  },
+  {
+    "path": "openmct/src/plugins/plan/PlanViewConfiguration.js",
+    "bytes": 3813
+  },
+  {
+    "path": "openmct/src/plugins/plan/PlanViewProvider.js",
+    "bytes": 2918
+  },
+  {
+    "path": "openmct/src/plugins/plan/README.md",
+    "bytes": 3660
+  },
+  {
+    "path": "openmct/src/plugins/plan/plan.scss",
+    "bytes": 2173
+  },
+  {
+    "path": "openmct/src/plugins/plan/plugin.js",
+    "bytes": 5485
+  },
+  {
+    "path": "openmct/src/plugins/plan/pluginSpec.js",
+    "bytes": 9215
+  },
+  {
+    "path": "openmct/src/plugins/plan/util.js",
+    "bytes": 6734
+  },
+  {
+    "path": "openmct/src/plugins/plan/components/ActivityTimeline.vue",
+    "bytes": 5571
+  },
+  {
+    "path": "openmct/src/plugins/plan/components/PlanView.vue",
+    "bytes": 21705
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/ActivityInspectorViewProvider.js",
+    "bytes": 2499
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/GanttChartInspectorViewProvider.js",
+    "bytes": 2644
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/PlanInspectorViewProvider.js",
+    "bytes": 2800
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/ActivityProperty.vue",
+    "bytes": 1503
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanActivitiesView.vue",
+    "bytes": 8967
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanActivityPropertiesView.vue",
+    "bytes": 2406
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanActivityStatusView.vue",
+    "bytes": 3484
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanActivityTimeView.vue",
+    "bytes": 2453
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanExecutionMonitoringView.vue",
+    "bytes": 5737
+  },
+  {
+    "path": "openmct/src/plugins/plan/inspector/components/PlanViewConfiguration.vue",
+    "bytes": 5352
+  },
+  {
+    "path": "openmct/src/plugins/planExecutionMonitoring/planExecutionMonitoringIdentifier.js",
+    "bytes": 1445
+  },
+  {
+    "path": "openmct/src/plugins/planExecutionMonitoring/planExecutionMonitoringInterceptor.js",
+    "bytes": 2852
+  },
+  {
+    "path": "openmct/src/plugins/planExecutionMonitoring/pluginSpec.js",
+    "bytes": 3527
+  },
+  {
+    "path": "openmct/src/plugins/plot/LinearScale.js",
+    "bytes": 2707
+  },
+  {
+    "path": "openmct/src/plugins/plot/MctPlot.vue",
+    "bytes": 63552
+  },
+  {
+    "path": "openmct/src/plugins/plot/MctTicks.vue",
+    "bytes": 9538
+  },
+  {
+    "path": "openmct/src/plugins/plot/PlotView.vue",
+    "bytes": 7341
+  },
+  {
+    "path": "openmct/src/plugins/plot/PlotViewProvider.js",
+    "bytes": 3242
+  },
+  {
+    "path": "openmct/src/plugins/plot/README.md",
+    "bytes": 406
+  },
+  {
+    "path": "openmct/src/plugins/plot/mathUtils.js",
+    "bytes": 1229
+  },
+  {
+    "path": "openmct/src/plugins/plot/plugin.js",
+    "bytes": 4281
+  },
+  {
+    "path": "openmct/src/plugins/plot/pluginSpec.js",
+    "bytes": 29676
+  },
+  {
+    "path": "openmct/src/plugins/plot/tickUtils.js",
+    "bytes": 7412
+  },
+  {
+    "path": "openmct/src/plugins/plot/actions/ViewActions.js",
+    "bytes": 2019
+  },
+  {
+    "path": "openmct/src/plugins/plot/actions/utils.js",
+    "bytes": 139
+  },
+  {
+    "path": "openmct/src/plugins/plot/axis/XAxis.vue",
+    "bytes": 4817
+  },
+  {
+    "path": "openmct/src/plugins/plot/axis/YAxis.vue",
+    "bytes": 8687
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/LimitLabel.vue",
+    "bytes": 2139
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/LimitLine.vue",
+    "bytes": 1687
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartAlarmLineSet.js",
+    "bytes": 3832
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartAlarmPointSet.js",
+    "bytes": 2290
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartLineLinear.js",
+    "bytes": 1466
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartLineStepAfter.js",
+    "bytes": 2676
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartPointSet.js",
+    "bytes": 1560
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MCTChartSeriesElement.js",
+    "bytes": 5179
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/MctChart.vue",
+    "bytes": 36775
+  },
+  {
+    "path": "openmct/src/plugins/plot/chart/limitUtil.js",
+    "bytes": 859
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/Collection.js",
+    "bytes": 3152
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/ConfigStore.js",
+    "bytes": 1929
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/LegendModel.js",
+    "bytes": 2469
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/Model.js",
+    "bytes": 4289
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/PlotConfigurationModel.js",
+    "bytes": 7654
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/PlotSeries.js",
+    "bytes": 19103
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/SeriesCollection.js",
+    "bytes": 7271
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/XAxisModel.js",
+    "bytes": 4472
+  },
+  {
+    "path": "openmct/src/plugins/plot/configuration/YAxisModel.js",
+    "bytes": 12085
+  },
+  {
+    "path": "openmct/src/plugins/plot/draw/Draw2D.js",
+    "bytes": 4827
+  },
+  {
+    "path": "openmct/src/plugins/plot/draw/DrawLoader.js",
+    "bytes": 2973
+  },
+  {
+    "path": "openmct/src/plugins/plot/draw/DrawWebGL.js",
+    "bytes": 12134
+  },
+  {
+    "path": "openmct/src/plugins/plot/draw/MarkerShapes.js",
+    "bytes": 2876
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/PlotOptions.vue",
+    "bytes": 1924
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/PlotOptionsBrowse.vue",
+    "bytes": 12413
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/PlotOptionsEdit.vue",
+    "bytes": 7412
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/PlotOptionsItem.vue",
+    "bytes": 6488
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/PlotsInspectorViewProvider.js",
+    "bytes": 1803
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/StackedPlotsInspectorViewProvider.js",
+    "bytes": 1674
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/forms/LegendForm.vue",
+    "bytes": 9602
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/forms/SeriesForm.vue",
+    "bytes": 12700
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/forms/YAxisForm.vue",
+    "bytes": 12153
+  },
+  {
+    "path": "openmct/src/plugins/plot/inspector/forms/formUtil.js",
+    "bytes": 378
+  },
+  {
+    "path": "openmct/src/plugins/plot/legend/PlotLegend.vue",
+    "bytes": 9077
+  },
+  {
+    "path": "openmct/src/plugins/plot/legend/PlotLegendItemCollapsed.vue",
+    "bytes": 9244
+  },
+  {
+    "path": "openmct/src/plugins/plot/legend/PlotLegendItemExpanded.vue",
+    "bytes": 9719
+  },
+  {
+    "path": "openmct/src/plugins/plot/lib/eventHelpers.js",
+    "bytes": 3313
+  },
+  {
+    "path": "openmct/src/plugins/plot/overlayPlot/OverlayPlotCompositionPolicy.js",
+    "bytes": 317
+  },
+  {
+    "path": "openmct/src/plugins/plot/overlayPlot/OverlayPlotViewProvider.js",
+    "bytes": 3236
+  },
+  {
+    "path": "openmct/src/plugins/plot/overlayPlot/overlayPlotStylesInterceptor.js",
+    "bytes": 1726
+  },
+  {
+    "path": "openmct/src/plugins/plot/overlayPlot/pluginSpec.js",
+    "bytes": 14887
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/StackedPlot.vue",
+    "bytes": 10661
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/StackedPlotCompositionPolicy.js",
+    "bytes": 869
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/StackedPlotItem.vue",
+    "bytes": 7902
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/StackedPlotViewProvider.js",
+    "bytes": 3272
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/pluginSpec.js",
+    "bytes": 24203
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/stackedPlotConfigurationInterceptor.js",
+    "bytes": 1976
+  },
+  {
+    "path": "openmct/src/plugins/plot/stackedPlot/mixins/objectStyles-mixin.js",
+    "bytes": 4959
+  },
+  {
+    "path": "openmct/src/plugins/reloadAction/ReloadAction.js",
+    "bytes": 1758
+  },
+  {
+    "path": "openmct/src/plugins/reloadAction/plugin.js",
+    "bytes": 1404
+  },
+  {
+    "path": "openmct/src/plugins/remoteClock/RemoteClock.js",
+    "bytes": 5595
+  },
+  {
+    "path": "openmct/src/plugins/remoteClock/RemoteClockSpec.js",
+    "bytes": 5808
+  },
+  {
+    "path": "openmct/src/plugins/remoteClock/plugin.js",
+    "bytes": 1496
+  },
+  {
+    "path": "openmct/src/plugins/remoteClock/requestInterceptor.js",
+    "bytes": 3290
+  },
+  {
+    "path": "openmct/src/plugins/remove/RemoveAction.js",
+    "bytes": 5326
+  },
+  {
+    "path": "openmct/src/plugins/remove/plugin.js",
+    "bytes": 1391
+  },
+  {
+    "path": "openmct/src/plugins/remove/pluginSpec.js",
+    "bytes": 4684
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/README.md",
+    "bytes": 947
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/StaticModelProvider.js",
+    "bytes": 6856
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/StaticModelProviderSpec.js",
+    "bytes": 8802
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/plugin.js",
+    "bytes": 2229
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/test-data/static-provider-test-empty-namespace.json",
+    "bytes": 3108
+  },
+  {
+    "path": "openmct/src/plugins/staticRootPlugin/test-data/static-provider-test-foo-namespace.json",
+    "bytes": 4047
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/README.md",
+    "bytes": 510
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/SummaryWidgetViewPolicy.js",
+    "bytes": 1620
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/SummaryWidgetsCompositionPolicy.js",
+    "bytes": 1571
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/plugin.js",
+    "bytes": 2739
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/conditionTemplate.html",
+    "bytes": 514
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/ruleImageTemplate.html",
+    "bytes": 120
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/ruleTemplate.html",
+    "bytes": 2802
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/testDataItemTemplate.html",
+    "bytes": 721
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/testDataTemplate.html",
+    "bytes": 681
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/widgetTemplate.html",
+    "bytes": 1791
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/input/paletteTemplate.html",
+    "bytes": 725
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/res/input/selectTemplate.html",
+    "bytes": 38
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/Condition.js",
+    "bytes": 8885
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/ConditionEvaluator.js",
+    "bytes": 15611
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/ConditionManager.js",
+    "bytes": 13315
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/Rule.js",
+    "bytes": 18636
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/SummaryWidget.js",
+    "bytes": 13244
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/TestDataItem.js",
+    "bytes": 6184
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/TestDataManager.js",
+    "bytes": 6053
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/WidgetDnD.js",
+    "bytes": 5714
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/eventHelpers.js",
+    "bytes": 3338
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/ColorPalette.js",
+    "bytes": 2684
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/IconPalette.js",
+    "bytes": 2181
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/KeySelect.js",
+    "bytes": 3099
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/ObjectSelect.js",
+    "bytes": 2659
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/OperationSelect.js",
+    "bytes": 3846
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/Palette.js",
+    "bytes": 6155
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/input/Select.js",
+    "bytes": 5153
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/EvaluatorPool.js",
+    "bytes": 2277
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/EvaluatorPoolSpec.js",
+    "bytes": 3253
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetCondition.js",
+    "bytes": 2611
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetConditionSpec.js",
+    "bytes": 4707
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetEvaluator.js",
+    "bytes": 8571
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetMetadataProvider.js",
+    "bytes": 3329
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetRule.js",
+    "bytes": 2498
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetRuleSpec.js",
+    "bytes": 4969
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetTelemetryProvider.js",
+    "bytes": 2410
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/SummaryWidgetTelemetryProviderSpec.js",
+    "bytes": 13232
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/telemetry/operations.js",
+    "bytes": 5991
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/views/SummaryWidgetView.js",
+    "bytes": 3523
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/src/views/SummaryWidgetViewProvider.js",
+    "bytes": 2169
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/ConditionEvaluatorSpec.js",
+    "bytes": 11941
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/ConditionManagerSpec.js",
+    "bytes": 14804
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/ConditionSpec.js",
+    "bytes": 7398
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/RuleSpec.js",
+    "bytes": 10218
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/SummaryWidgetSpec.js",
+    "bytes": 7912
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/SummaryWidgetViewPolicySpec.js",
+    "bytes": 2320
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/TestDataItemSpec.js",
+    "bytes": 5547
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/TestDataManagerSpec.js",
+    "bytes": 6322
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/WidgetDnDSpec.js",
+    "bytes": 0
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/ColorPaletteSpec.js",
+    "bytes": 893
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/IconPaletteSpec.js",
+    "bytes": 862
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/KeySelectSpec.js",
+    "bytes": 4092
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/ObjectSelectSpec.js",
+    "bytes": 4776
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/OperationSelectSpec.js",
+    "bytes": 6242
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/PaletteSpec.js",
+    "bytes": 1474
+  },
+  {
+    "path": "openmct/src/plugins/summaryWidget/test/input/SelectSpec.js",
+    "bytes": 1945
+  },
+  {
+    "path": "openmct/src/plugins/tabs/plugin.js",
+    "bytes": 2217
+  },
+  {
+    "path": "openmct/src/plugins/tabs/pluginSpec.js",
+    "bytes": 7365
+  },
+  {
+    "path": "openmct/src/plugins/tabs/tabs.js",
+    "bytes": 2824
+  },
+  {
+    "path": "openmct/src/plugins/tabs/components/TabsComponent.vue",
+    "bytes": 13122
+  },
+  {
+    "path": "openmct/src/plugins/tabs/components/tabs.scss",
+    "bytes": 1073
+  },
+  {
+    "path": "openmct/src/plugins/telemetryMean/plugin.js",
+    "bytes": 2782
+  },
+  {
+    "path": "openmct/src/plugins/telemetryMean/src/MeanTelemetryProvider.js",
+    "bytes": 4354
+  },
+  {
+    "path": "openmct/src/plugins/telemetryMean/src/MeanTelemetryProviderSpec.js",
+    "bytes": 16587
+  },
+  {
+    "path": "openmct/src/plugins/telemetryMean/src/MockTelemetryApi.js",
+    "bytes": 3200
+  },
+  {
+    "path": "openmct/src/plugins/telemetryMean/src/TelemetryAverager.js",
+    "bytes": 3971
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TableConfigurationViewProvider.js",
+    "bytes": 3028
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTable.js",
+    "bytes": 16307
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableColumn.js",
+    "bytes": 2291
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableConfiguration.js",
+    "bytes": 7815
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableNameColumn.js",
+    "bytes": 1636
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableRow.js",
+    "bytes": 4218
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableType.js",
+    "bytes": 2787
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableUnitColumn.js",
+    "bytes": 2000
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableView.js",
+    "bytes": 3244
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/TelemetryTableViewProvider.js",
+    "bytes": 2107
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/ViewActions.js",
+    "bytes": 3744
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/constants.js",
+    "bytes": 170
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/plugin.js",
+    "bytes": 2458
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/pluginSpec.js",
+    "bytes": 15827
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/telemetryTableStylesInterceptor.js",
+    "bytes": 1708
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/collections/TableRowCollection.js",
+    "bytes": 12088
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/SizingRow.vue",
+    "bytes": 2209
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableCell.vue",
+    "bytes": 2872
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableColumnHeader.vue",
+    "bytes": 5297
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableComponent.vue",
+    "bytes": 41411
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableConfiguration.vue",
+    "bytes": 6747
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableFooterIndicator.vue",
+    "bytes": 7378
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/TableRow.vue",
+    "bytes": 6388
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/table-footer-indicator.scss",
+    "bytes": 517
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/table-row.scss",
+    "bytes": 377
+  },
+  {
+    "path": "openmct/src/plugins/telemetryTable/components/table.scss",
+    "bytes": 4881
+  },
+  {
+    "path": "openmct/src/plugins/themes/darkmatter-theme.scss",
+    "bytes": 1904
+  },
+  {
+    "path": "openmct/src/plugins/themes/darkmatter.js",
+    "bytes": 1503
+  },
+  {
+    "path": "openmct/src/plugins/themes/espresso-theme.scss",
+    "bytes": 1902
+  },
+  {
+    "path": "openmct/src/plugins/themes/espresso.js",
+    "bytes": 1392
+  },
+  {
+    "path": "openmct/src/plugins/themes/installTheme.js",
+    "bytes": 591
+  },
+  {
+    "path": "openmct/src/plugins/themes/snow-theme.scss",
+    "bytes": 1898
+  },
+  {
+    "path": "openmct/src/plugins/themes/snow.js",
+    "bytes": 1388
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorAxis.vue",
+    "bytes": 8598
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorClock.vue",
+    "bytes": 2616
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorComponent.vue",
+    "bytes": 6927
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorHistory.vue",
+    "bytes": 10337
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorInputsFixed.vue",
+    "bytes": 2887
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorInputsRealtime.vue",
+    "bytes": 3257
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorMode.vue",
+    "bytes": 2775
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorModeIcon.vue",
+    "bytes": 1453
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorPopUp.vue",
+    "bytes": 3171
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/ConductorTimeSystem.vue",
+    "bytes": 5165
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/DatePicker.vue",
+    "bytes": 7019
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/DateTimePopupFixed.vue",
+    "bytes": 13351
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/TimePopupFixed.vue",
+    "bytes": 8869
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/TimePopupRealtime.vue",
+    "bytes": 8875
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/clock-mixin.js",
+    "bytes": 1244
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/conductor-axis.scss",
+    "bytes": 1392
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/conductor-mode-icon.scss",
+    "bytes": 3536
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/conductor.scss",
+    "bytes": 19224
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/conductorPopUpManager.js",
+    "bytes": 3227
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/date-picker.scss",
+    "bytes": 2277
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/plugin.js",
+    "bytes": 7751
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/pluginSpec.js",
+    "bytes": 7129
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useClock.js",
+    "bytes": 3631
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useClockOffsets.js",
+    "bytes": 2679
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTick.js",
+    "bytes": 2648
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTime.js",
+    "bytes": 6192
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTimeBounds.js",
+    "bytes": 2971
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTimeContext.js",
+    "bytes": 2163
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTimeMode.js",
+    "bytes": 4637
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/useTimeSystem.js",
+    "bytes": 3840
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/utcMultiTimeFormat.js",
+    "bytes": 2418
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/independent/IndependentClock.vue",
+    "bytes": 3036
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/independent/IndependentMode.vue",
+    "bytes": 2806
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/independent/IndependentTimeConductor.vue",
+    "bytes": 11143
+  },
+  {
+    "path": "openmct/src/plugins/timeConductor/independent/useIndependentTimeConductorPopUp.js",
+    "bytes": 4969
+  },
+  {
+    "path": "openmct/src/plugins/timeline/Container.js",
+    "bytes": 2214
+  },
+  {
+    "path": "openmct/src/plugins/timeline/ExtendedLinesBus.js",
+    "bytes": 1975
+  },
+  {
+    "path": "openmct/src/plugins/timeline/ExtendedLinesOverlay.vue",
+    "bytes": 2625
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineCompositionPolicy.js",
+    "bytes": 2321
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineElementsContent.vue",
+    "bytes": 1746
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineElementsPool.vue",
+    "bytes": 3393
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineElementsViewProvider.js",
+    "bytes": 2640
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineObjectView.vue",
+    "bytes": 5513
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineViewLayout.vue",
+    "bytes": 17266
+  },
+  {
+    "path": "openmct/src/plugins/timeline/TimelineViewProvider.js",
+    "bytes": 3102
+  },
+  {
+    "path": "openmct/src/plugins/timeline/configuration.js",
+    "bytes": 1710
+  },
+  {
+    "path": "openmct/src/plugins/timeline/plugin.js",
+    "bytes": 2567
+  },
+  {
+    "path": "openmct/src/plugins/timeline/pluginSpec.js",
+    "bytes": 11730
+  },
+  {
+    "path": "openmct/src/plugins/timeline/timeline.scss",
+    "bytes": 2456
+  },
+  {
+    "path": "openmct/src/plugins/timeline/timelineInterceptor.js",
+    "bytes": 1937
+  },
+  {
+    "path": "openmct/src/plugins/timelist/ExpandedViewItem.vue",
+    "bytes": 7159
+  },
+  {
+    "path": "openmct/src/plugins/timelist/TimelistComponent.vue",
+    "bytes": 18949
+  },
+  {
+    "path": "openmct/src/plugins/timelist/TimelistCompositionPolicy.js",
+    "bytes": 1531
+  },
+  {
+    "path": "openmct/src/plugins/timelist/TimelistViewProvider.js",
+    "bytes": 2515
+  },
+  {
+    "path": "openmct/src/plugins/timelist/constants.js",
+    "bytes": 579
+  },
+  {
+    "path": "openmct/src/plugins/timelist/plugin.js",
+    "bytes": 2404
+  },
+  {
+    "path": "openmct/src/plugins/timelist/pluginSpec.js",
+    "bytes": 18100
+  },
+  {
+    "path": "openmct/src/plugins/timelist/svg-progress.js",
+    "bytes": 1707
+  },
+  {
+    "path": "openmct/src/plugins/timelist/timelist.scss",
+    "bytes": 7145
+  },
+  {
+    "path": "openmct/src/plugins/timelist/inspector/EventProperties.vue",
+    "bytes": 3322
+  },
+  {
+    "path": "openmct/src/plugins/timelist/inspector/FilteringComponent.vue",
+    "bytes": 5021
+  },
+  {
+    "path": "openmct/src/plugins/timelist/inspector/TimeListInspectorViewProvider.js",
+    "bytes": 2728
+  },
+  {
+    "path": "openmct/src/plugins/timelist/inspector/TimelistPropertiesView.vue",
+    "bytes": 4960
+  },
+  {
+    "path": "openmct/src/plugins/timer/TimerViewProvider.js",
+    "bytes": 2455
+  },
+  {
+    "path": "openmct/src/plugins/timer/plugin.js",
+    "bytes": 4142
+  },
+  {
+    "path": "openmct/src/plugins/timer/pluginSpec.js",
+    "bytes": 14319
+  },
+  {
+    "path": "openmct/src/plugins/timer/actions/PauseTimerAction.js",
+    "bytes": 2654
+  },
+  {
+    "path": "openmct/src/plugins/timer/actions/RestartTimerAction.js",
+    "bytes": 2725
+  },
+  {
+    "path": "openmct/src/plugins/timer/actions/StartTimerAction.js",
+    "bytes": 3038
+  },
+  {
+    "path": "openmct/src/plugins/timer/actions/StopTimerAction.js",
+    "bytes": 2679
+  },
+  {
+    "path": "openmct/src/plugins/timer/components/TimerComponent.vue",
+    "bytes": 7219
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/README.md",
+    "bytes": 2581
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/plugin.js",
+    "bytes": 1810
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/pluginSpec.js",
+    "bytes": 3595
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/user-indicator.scss",
+    "bytes": 4380
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/components/MissionStatusPopup.vue",
+    "bytes": 4481
+  },
+  {
+    "path": "openmct/src/plugins/userIndicator/components/UserIndicator.vue",
+    "bytes": 8084
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/DurationFormat.js",
+    "bytes": 886
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/LocalClock.js",
+    "bytes": 2349
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/UTCTimeFormat.js",
+    "bytes": 3962
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/UTCTimeSystem.js",
+    "bytes": 1664
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/plugin.js",
+    "bytes": 1890
+  },
+  {
+    "path": "openmct/src/plugins/utcTimeSystem/pluginSpec.js",
+    "bytes": 6534
+  },
+  {
+    "path": "openmct/src/plugins/viewDatumAction/ViewDatumAction.js",
+    "bytes": 2694
+  },
+  {
+    "path": "openmct/src/plugins/viewDatumAction/plugin.js",
+    "bytes": 1415
+  },
+  {
+    "path": "openmct/src/plugins/viewDatumAction/pluginSpec.js",
+    "bytes": 2694
+  },
+  {
+    "path": "openmct/src/plugins/viewDatumAction/components/MetadataList.vue",
+    "bytes": 1703
+  },
+  {
+    "path": "openmct/src/plugins/viewDatumAction/components/metadata-list.scss",
+    "bytes": 470
+  },
+  {
+    "path": "openmct/src/plugins/viewLargeAction/plugin.js",
+    "bytes": 1415
+  },
+  {
+    "path": "openmct/src/plugins/viewLargeAction/viewLargeAction.js",
+    "bytes": 3495
+  },
+  {
+    "path": "openmct/src/plugins/webPage/WebPageViewProvider.js",
+    "bytes": 2296
+  },
+  {
+    "path": "openmct/src/plugins/webPage/plugin.js",
+    "bytes": 1907
+  },
+  {
+    "path": "openmct/src/plugins/webPage/pluginSpec.js",
+    "bytes": 3289
+  },
+  {
+    "path": "openmct/src/plugins/webPage/components/WebPage.vue",
+    "bytes": 1462
+  },
+  {
+    "path": "openmct/src/selection/Selection.js",
+    "bytes": 7778
+  },
+  {
+    "path": "openmct/src/styles/_about.scss",
+    "bytes": 3086
+  },
+  {
+    "path": "openmct/src/styles/_animations.scss",
+    "bytes": 2091
+  },
+  {
+    "path": "openmct/src/styles/_constants-darkmatter.scss",
+    "bytes": 22914
+  },
+  {
+    "path": "openmct/src/styles/_constants-espresso.scss",
+    "bytes": 20811
+  },
+  {
+    "path": "openmct/src/styles/_constants-maelstrom.scss",
+    "bytes": 21383
+  },
+  {
+    "path": "openmct/src/styles/_constants-mobile.scss",
+    "bytes": 4628
+  },
+  {
+    "path": "openmct/src/styles/_constants-snow.scss",
+    "bytes": 20685
+  },
+  {
+    "path": "openmct/src/styles/_constants.scss",
+    "bytes": 37926
+  },
+  {
+    "path": "openmct/src/styles/_controls.scss",
+    "bytes": 27025
+  },
+  {
+    "path": "openmct/src/styles/_forms.scss",
+    "bytes": 9613
+  },
+  {
+    "path": "openmct/src/styles/_global.scss",
+    "bytes": 10231
+  },
+  {
+    "path": "openmct/src/styles/_glyphs.scss",
+    "bytes": 21385
+  },
+  {
+    "path": "openmct/src/styles/_legacy-messages.scss",
+    "bytes": 3651
+  },
+  {
+    "path": "openmct/src/styles/_legacy-plots.scss",
+    "bytes": 18622
+  },
+  {
+    "path": "openmct/src/styles/_legacy.scss",
+    "bytes": 27318
+  },
+  {
+    "path": "openmct/src/styles/_limits.scss",
+    "bytes": 6102
+  },
+  {
+    "path": "openmct/src/styles/_mixins.scss",
+    "bytes": 21526
+  },
+  {
+    "path": "openmct/src/styles/_status.scss",
+    "bytes": 6555
+  },
+  {
+    "path": "openmct/src/styles/_table.scss",
+    "bytes": 6066
+  },
+  {
+    "path": "openmct/src/styles/notebook.scss",
+    "bytes": 17316
+  },
+  {
+    "path": "openmct/src/styles/plotly.scss",
+    "bytes": 2040
+  },
+  {
+    "path": "openmct/src/styles/vue-styles.scss",
+    "bytes": 3552
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open MCT Symbols 12px.json",
+    "bytes": 6817
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open MCT Symbols 16px.json",
+    "bytes": 156486
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open-MCT-Symbols-12px.ttf",
+    "bytes": 2132
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open-MCT-Symbols-12px.woff",
+    "bytes": 2208
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open-MCT-Symbols-16px.svg",
+    "bytes": 72465
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open-MCT-Symbols-16px.ttf",
+    "bytes": 27096
+  },
+  {
+    "path": "openmct/src/styles/fonts/Open-MCT-Symbols-16px.woff",
+    "bytes": 27172
+  },
+  {
+    "path": "openmct/src/styles/vendor/normalize-min.scss",
+    "bytes": 3375
+  },
+  {
+    "path": "openmct/src/tools/url.js",
+    "bytes": 2699
+  },
+  {
+    "path": "openmct/src/tools/urlSpec.js",
+    "bytes": 2454
+  },
+  {
+    "path": "openmct/src/ui/color/Color.js",
+    "bytes": 3167
+  },
+  {
+    "path": "openmct/src/ui/color/ColorHelper.js",
+    "bytes": 2138
+  },
+  {
+    "path": "openmct/src/ui/color/ColorPalette.js",
+    "bytes": 2905
+  },
+  {
+    "path": "openmct/src/ui/color/ColorSwatch.vue",
+    "bytes": 4238
+  },
+  {
+    "path": "openmct/src/ui/components/COMPONENTS.md",
+    "bytes": 229
+  },
+  {
+    "path": "openmct/src/ui/components/ContextMenuDropDown.vue",
+    "bytes": 1396
+  },
+  {
+    "path": "openmct/src/ui/components/ObjectFrame.vue",
+    "bytes": 8577
+  },
+  {
+    "path": "openmct/src/ui/components/ObjectLabel.vue",
+    "bytes": 5343
+  },
+  {
+    "path": "openmct/src/ui/components/ObjectPath.vue",
+    "bytes": 5502
+  },
+  {
+    "path": "openmct/src/ui/components/ObjectView.vue",
+    "bytes": 16626
+  },
+  {
+    "path": "openmct/src/ui/components/ProgressBar.vue",
+    "bytes": 1849
+  },
+  {
+    "path": "openmct/src/ui/components/SearchComponent.vue",
+    "bytes": 2026
+  },
+  {
+    "path": "openmct/src/ui/components/TimeSystemAxis.vue",
+    "bytes": 12240
+  },
+  {
+    "path": "openmct/src/ui/components/ToggleSwitch.vue",
+    "bytes": 1902
+  },
+  {
+    "path": "openmct/src/ui/components/ViewControl.vue",
+    "bytes": 2338
+  },
+  {
+    "path": "openmct/src/ui/components/object-frame.scss",
+    "bytes": 3685
+  },
+  {
+    "path": "openmct/src/ui/components/object-label.scss",
+    "bytes": 1883
+  },
+  {
+    "path": "openmct/src/ui/components/progress-bar.scss",
+    "bytes": 599
+  },
+  {
+    "path": "openmct/src/ui/components/search.scss",
+    "bytes": 1947
+  },
+  {
+    "path": "openmct/src/ui/components/timesystem-axis.scss",
+    "bytes": 3763
+  },
+  {
+    "path": "openmct/src/ui/components/toggle-switch.scss",
+    "bytes": 1569
+  },
+  {
+    "path": "openmct/src/ui/components/List/ListHeader.vue",
+    "bytes": 1951
+  },
+  {
+    "path": "openmct/src/ui/components/List/ListItem.vue",
+    "bytes": 2106
+  },
+  {
+    "path": "openmct/src/ui/components/List/ListView.vue",
+    "bytes": 4493
+  },
+  {
+    "path": "openmct/src/ui/components/List/list-view.scss",
+    "bytes": 1936
+  },
+  {
+    "path": "openmct/src/ui/components/swim-lane/SwimLane.vue",
+    "bytes": 5576
+  },
+  {
+    "path": "openmct/src/ui/components/swim-lane/swimlane.scss",
+    "bytes": 3118
+  },
+  {
+    "path": "openmct/src/ui/composables/alignmentContext.js",
+    "bytes": 5660
+  },
+  {
+    "path": "openmct/src/ui/composables/edit.js",
+    "bytes": 1779
+  },
+  {
+    "path": "openmct/src/ui/composables/event.js",
+    "bytes": 3172
+  },
+  {
+    "path": "openmct/src/ui/composables/resize.js",
+    "bytes": 3063
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorDetailsSpec.js",
+    "bytes": 5092
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorPanel.vue",
+    "bytes": 1781
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorStylesSpec.js",
+    "bytes": 8380
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorStylesSpecMocks.js",
+    "bytes": 5675
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorTabs.vue",
+    "bytes": 3648
+  },
+  {
+    "path": "openmct/src/ui/inspector/InspectorViews.vue",
+    "bytes": 2561
+  },
+  {
+    "path": "openmct/src/ui/inspector/ObjectName.vue",
+    "bytes": 5214
+  },
+  {
+    "path": "openmct/src/ui/inspector/inspector.scss",
+    "bytes": 5604
+  },
+  {
+    "path": "openmct/src/ui/layout/AboutDialog.vue",
+    "bytes": 3812
+  },
+  {
+    "path": "openmct/src/ui/layout/AppLayout.vue",
+    "bytes": 14011
+  },
+  {
+    "path": "openmct/src/ui/layout/AppLogo.vue",
+    "bytes": 2118
+  },
+  {
+    "path": "openmct/src/ui/layout/BrowseBar.vue",
+    "bytes": 16407
+  },
+  {
+    "path": "openmct/src/ui/layout/Container.js",
+    "bytes": 186
+  },
+  {
+    "path": "openmct/src/ui/layout/CreateButton.vue",
+    "bytes": 3427
+  },
+  {
+    "path": "openmct/src/ui/layout/Frame.js",
+    "bytes": 267
+  },
+  {
+    "path": "openmct/src/ui/layout/LayoutSpec.js",
+    "bytes": 5079
+  },
+  {
+    "path": "openmct/src/ui/layout/MctTree.vue",
+    "bytes": 35789
+  },
+  {
+    "path": "openmct/src/ui/layout/MultipaneContainer.vue",
+    "bytes": 1488
+  },
+  {
+    "path": "openmct/src/ui/layout/PaneContainer.vue",
+    "bytes": 8231
+  },
+  {
+    "path": "openmct/src/ui/layout/RecentObjectsList.vue",
+    "bytes": 10935
+  },
+  {
+    "path": "openmct/src/ui/layout/RecentObjectsListItem.vue",
+    "bytes": 4822
+  },
+  {
+    "path": "openmct/src/ui/layout/TreeItem.vue",
+    "bytes": 6417
+  },
+  {
+    "path": "openmct/src/ui/layout/ViewSwitcher.vue",
+    "bytes": 2216
+  },
+  {
+    "path": "openmct/src/ui/layout/app-logo.scss",
+    "bytes": 149
+  },
+  {
+    "path": "openmct/src/ui/layout/create-button.scss",
+    "bytes": 383
+  },
+  {
+    "path": "openmct/src/ui/layout/layout.scss",
+    "bytes": 12295
+  },
+  {
+    "path": "openmct/src/ui/layout/mct-tree.scss",
+    "bytes": 5517
+  },
+  {
+    "path": "openmct/src/ui/layout/pane.scss",
+    "bytes": 8807
+  },
+  {
+    "path": "openmct/src/ui/layout/recent-objects.scss",
+    "bytes": 2901
+  },
+  {
+    "path": "openmct/src/ui/layout/ResizeHandle/ResizeHandle.vue",
+    "bytes": 3233
+  },
+  {
+    "path": "openmct/src/ui/layout/assets/images/bg-splash.jpg",
+    "bytes": 121466
+  },
+  {
+    "path": "openmct/src/ui/layout/assets/images/darkmatter-bg.png",
+    "bytes": 310239
+  },
+  {
+    "path": "openmct/src/ui/layout/assets/images/logo-nasa.svg",
+    "bytes": 12779
+  },
+  {
+    "path": "openmct/src/ui/layout/assets/images/logo-openmct-shdw.svg",
+    "bytes": 2486
+  },
+  {
+    "path": "openmct/src/ui/layout/assets/images/logo-openmct.svg",
+    "bytes": 1985
+  },
+  {
+    "path": "openmct/src/ui/layout/search/AnnotationSearchResult.vue",
+    "bytes": 7429
+  },
+  {
+    "path": "openmct/src/ui/layout/search/GrandSearch.vue",
+    "bytes": 7790
+  },
+  {
+    "path": "openmct/src/ui/layout/search/GrandSearchSpec.js",
+    "bytes": 11514
+  },
+  {
+    "path": "openmct/src/ui/layout/search/ObjectSearchResult.vue",
+    "bytes": 4651
+  },
+  {
+    "path": "openmct/src/ui/layout/search/SearchResultsDropDown.vue",
+    "bytes": 4684
+  },
+  {
+    "path": "openmct/src/ui/layout/search/search.scss",
+    "bytes": 4573
+  },
+  {
+    "path": "openmct/src/ui/layout/status-bar/NotificationBanner.vue",
+    "bytes": 6317
+  },
+  {
+    "path": "openmct/src/ui/layout/status-bar/StatusIndicators.vue",
+    "bytes": 2231
+  },
+  {
+    "path": "openmct/src/ui/layout/status-bar/indicators.scss",
+    "bytes": 3365
+  },
+  {
+    "path": "openmct/src/ui/layout/status-bar/notification-banner.scss",
+    "bytes": 1506
+  },
+  {
+    "path": "openmct/src/ui/mixins/context-menu-gesture.js",
+    "bytes": 2286
+  },
+  {
+    "path": "openmct/src/ui/mixins/object-link.js",
+    "bytes": 504
+  },
+  {
+    "path": "openmct/src/ui/mixins/staleness-mixin.js",
+    "bytes": 7896
+  },
+  {
+    "path": "openmct/src/ui/mixins/toggle-mixin.js",
+    "bytes": 763
+  },
+  {
+    "path": "openmct/src/ui/preview/PreviewAction.js",
+    "bytes": 3462
+  },
+  {
+    "path": "openmct/src/ui/preview/PreviewContainer.vue",
+    "bytes": 6902
+  },
+  {
+    "path": "openmct/src/ui/preview/PreviewHeader.vue",
+    "bytes": 6112
+  },
+  {
+    "path": "openmct/src/ui/preview/ViewHistoricalDataAction.js",
+    "bytes": 2002
+  },
+  {
+    "path": "openmct/src/ui/preview/plugin.js",
+    "bytes": 1535
+  },
+  {
+    "path": "openmct/src/ui/preview/preview.scss",
+    "bytes": 492
+  },
+  {
+    "path": "openmct/src/ui/registries/InspectorViewRegistry.js",
+    "bytes": 3518
+  },
+  {
+    "path": "openmct/src/ui/registries/ToolbarRegistry.js",
+    "bytes": 3631
+  },
+  {
+    "path": "openmct/src/ui/registries/ViewRegistry.js",
+    "bytes": 7856
+  },
+  {
+    "path": "openmct/src/ui/router/ApplicationRouter.js",
+    "bytes": 12275
+  },
+  {
+    "path": "openmct/src/ui/router/ApplicationRouterSpec.js",
+    "bytes": 3294
+  },
+  {
+    "path": "openmct/src/ui/router/Browse.js",
+    "bytes": 6686
+  },
+  {
+    "path": "openmct/src/ui/toolbar/ToolbarContainer.vue",
+    "bytes": 10306
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarButton.vue",
+    "bytes": 2770
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarCheckbox.vue",
+    "bytes": 1857
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarColorPicker.vue",
+    "bytes": 5410
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarInput.vue",
+    "bytes": 2329
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarMenu.vue",
+    "bytes": 2356
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarSelectMenu.vue",
+    "bytes": 2595
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarSeparator.vue",
+    "bytes": 1240
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/ToolbarToggleButton.vue",
+    "bytes": 2164
+  },
+  {
+    "path": "openmct/src/ui/toolbar/components/toolbar-checkbox.scss",
+    "bytes": 820
+  },
+  {
+    "path": "openmct/src/utils/clipboard.js",
+    "bytes": 262
+  },
+  {
+    "path": "openmct/src/utils/constants.js",
+    "bytes": 163
+  },
+  {
+    "path": "openmct/src/utils/debounce.js",
+    "bytes": 208
+  },
+  {
+    "path": "openmct/src/utils/duration.js",
+    "bytes": 3707
+  },
+  {
+    "path": "openmct/src/utils/encoding.js",
+    "bytes": 1292
+  },
+  {
+    "path": "openmct/src/utils/mount.js",
+    "bytes": 1084
+  },
+  {
+    "path": "openmct/src/utils/raf.js",
+    "bytes": 264
+  },
+  {
+    "path": "openmct/src/utils/rafSpec.js",
+    "bytes": 1991
+  },
+  {
+    "path": "openmct/src/utils/random.js",
+    "bytes": 368
+  },
+  {
+    "path": "openmct/src/utils/sanitization.js",
+    "bytes": 1344
+  },
+  {
+    "path": "openmct/src/utils/staleness.js",
+    "bytes": 2801
+  },
+  {
+    "path": "openmct/src/utils/testing.js",
+    "bytes": 9571
+  },
+  {
+    "path": "openmct/src/utils/throttle.js",
+    "bytes": 1049
+  },
+  {
+    "path": "openmct/src/utils/useEventBus.js",
+    "bytes": 545
+  },
+  {
+    "path": "openmct/src/utils/vueWrapHtmlElement.js",
+    "bytes": 757
+  },
+  {
+    "path": "openmct/src/utils/agent/Agent.js",
+    "bytes": 4772
+  },
+  {
+    "path": "openmct/src/utils/agent/AgentSpec.js",
+    "bytes": 4671
+  },
+  {
+    "path": "openmct/src/utils/clock/DefaultClock.js",
+    "bytes": 3271
+  },
+  {
+    "path": "openmct/src/utils/template/templateHelpers.js",
+    "bytes": 734
+  },
+  {
+    "path": "openmct/src/utils/template/templateHelpersSpec.js",
+    "bytes": 5701
+  },
+  {
+    "path": "openmct/src/utils/testing/mockLocalStorage.js",
+    "bytes": 763
+  },
+  {
+    "path": "openmct/src/utils/textHighlight/TextHighlight.vue",
+    "bytes": 1951
+  },
+  {
+    "path": "openmct/src/utils/visibility/VisibilityObserver.js",
+    "bytes": 4437
+  },
+  {
+    "path": "openmct/src/utils/vue/useDragResizer.js",
+    "bytes": 3552
+  },
+  {
+    "path": "openmct/src/utils/vue/useFlexContainers.js",
+    "bytes": 9645
+  },
+  {
+    "path": "openmct/src/utils/vue/useIsEditing.js",
+    "bytes": 1665
+  },
+  {
+    "path": "roadmap_reports/audit_output.txt",
+    "bytes": 522
+  },
+  {
+    "path": "roadmap_reports/day61_execution.txt",
+    "bytes": 81
+  },
+  {
+    "path": "roadmap_reports/day62_execution.txt",
+    "bytes": 79
+  },
+  {
+    "path": "roadmap_reports/day63_execution.txt",
+    "bytes": 79
+  },
+  {
+    "path": "roadmap_reports/day64_execution.txt",
+    "bytes": 76
+  },
+  {
+    "path": "roadmap_reports/day65_execution.txt",
+    "bytes": 82
+  },
+  {
+    "path": "roadmap_reports/day66_execution.txt",
+    "bytes": 78
+  },
+  {
+    "path": "roadmap_reports/day69_execution.txt",
+    "bytes": 83
+  },
+  {
+    "path": "roadmap_reports/day70_execution.txt",
+    "bytes": 78
+  },
+  {
+    "path": "roadmap_reports/day74_case_study_preview.png",
+    "bytes": 221535
+  },
+  {
+    "path": "roadmap_reports/day76_execution.txt",
+    "bytes": 81
+  },
+  {
+    "path": "roadmap_reports/day80_reflection_preview.png",
+    "bytes": 282040
+  },
+  {
+    "path": "roadmap_reports/document_checks.json",
+    "bytes": 1202
+  },
+  {
+    "path": "roadmap_reports/documents_output.txt",
+    "bytes": 1204
+  },
+  {
+    "path": "roadmap_reports/dry_run_output.txt",
+    "bytes": 428
+  },
+  {
+    "path": "roadmap_reports/environment-lock.txt",
+    "bytes": 3930
+  },
+  {
+    "path": "roadmap_reports/model_training.txt",
+    "bytes": 220
+  },
+  {
+    "path": "roadmap_reports/original_tracked_hashes.json",
+    "bytes": 18260
+  },
+  {
+    "path": "roadmap_reports/pdf_native_check_output.txt",
+    "bytes": 301
+  },
+  {
+    "path": "roadmap_reports/pdf_windows_checks.json",
+    "bytes": 299
+  },
+  {
+    "path": "roadmap_reports/pytest-preliminary.xml",
+    "bytes": 4123
+  },
+  {
+    "path": "roadmap_reports/pytest.xml",
+    "bytes": 4590
+  },
+  {
+    "path": "roadmap_reports/pytest_output.txt",
+    "bytes": 101
+  },
+  {
+    "path": "roadmap_reports/secret_audit.json",
+    "bytes": 520
+  },
+  {
+    "path": "roadmap_reports/verification.json",
+    "bytes": 4714
+  },
+  {
+    "path": "roadmap_reports/workspace_inventory.json",
+    "bytes": 147510
+  },
+  {
+    "path": "roadmap_utils/__init__.py",
+    "bytes": 72
+  },
+  {
+    "path": "roadmap_utils/data.py",
+    "bytes": 2305
+  },
+  {
+    "path": "roadmap_utils/eo.py",
+    "bytes": 4428
+  },
+  {
+    "path": "roadmap_utils/finance.py",
+    "bytes": 1753
+  },
+  {
+    "path": "roadmap_utils/ml.py",
+    "bytes": 3452
+  },
+  {
+    "path": "roadmap_utils/nasa.py",
+    "bytes": 2509
+  },
+  {
+    "path": "roadmap_utils/paths.py",
+    "bytes": 272
+  },
+  {
+    "path": "roadmap_utils/ui.py",
+    "bytes": 7035
+  },
+  {
+    "path": "scripts/audit_workspace.py",
+    "bytes": 2861
+  },
+  {
+    "path": "scripts/build_documents.py",
+    "bytes": 41337
+  },
+  {
+    "path": "scripts/build_lessons.py",
+    "bytes": 47748
+  },
+  {
+    "path": "scripts/check_apps.py",
+    "bytes": 1377
+  },
+  {
+    "path": "scripts/check_pdf_windows.ps1",
+    "bytes": 1557
+  },
+  {
+    "path": "scripts/completion_report.py",
+    "bytes": 16037
+  },
+  {
+    "path": "scripts/execute_plain_notebook.py",
+    "bytes": 3007
+  },
+  {
+    "path": "scripts/verify_roadmap.py",
+    "bytes": 7903
+  },
+  {
+    "path": "student_record_app/action.py",
+    "bytes": 655
+  },
+  {
+    "path": "student_record_app/helper.py",
+    "bytes": 267
+  },
+  {
+    "path": "student_record_app/main.py",
+    "bytes": 1885
+  },
+  {
+    "path": "student_record_app/storage.py",
+    "bytes": 512
+  },
+  {
+    "path": "student_record_app/students.json",
+    "bytes": 661
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "scope": "Current source files excluding environments, Git history, binaries and >3 MB files",
+  "method": "Heuristic credential assignment scan; not a guarantee of absence",
+  "findings": [
+    {
+      "path": "D77/day77_tests.py",
+      "possible_secret_assignments": 1,
+      "tracked": false,
+      "classification": "Intentional fake negative-test credential"
+    }
+  ],
+  "tracked_environment_files": [
+    "D33/.env",
+    "D35 REV/.env"
+  ],
+  "action": "Do not copy keys into output. Rotate exposed credentials; manually review tracked .env files and history."
+}

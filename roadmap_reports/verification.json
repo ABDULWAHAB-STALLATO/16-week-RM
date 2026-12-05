@@ -1,0 +1,187 @@
+{
+  "timestamp_utc": "2026-12-05T11:53:01.589946+00:00",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "C:\\Users\\Lenovo\\miniconda3\\python.exe",
+  "installation_performed": false,
+  "notebooks": [
+    {
+      "path": "D61/day61_ml_intro.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.38,
+      "log": "roadmap_reports/day61_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D62/day62_linreg.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.73,
+      "log": "roadmap_reports/day62_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D63/day63_logreg.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.73,
+      "log": "roadmap_reports/day63_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D64/day64_knn.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.96,
+      "log": "roadmap_reports/day64_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D65/day65_eval_tune.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 4.1,
+      "log": "roadmap_reports/day65_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D66/day66_trees.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 5.36,
+      "log": "roadmap_reports/day66_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D67/day67_xgboost.ipynb",
+      "status": "skipped",
+      "reason": "Missing dependency: xgboost"
+    },
+    {
+      "path": "D68/day68_shap.ipynb",
+      "status": "skipped",
+      "reason": "Missing dependency: shap"
+    },
+    {
+      "path": "D69/day69_cv_metrics.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 5.03,
+      "log": "roadmap_reports/day69_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D70/day70_eo_ml.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 4.47,
+      "log": "roadmap_reports/day70_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    },
+    {
+      "path": "D76/day76_capstone.ipynb",
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 5.41,
+      "log": "roadmap_reports/day76_execution.txt",
+      "method": "Sequential plain Python; not Jupyter kernel verification"
+    }
+  ],
+  "checks": {
+    "syntax": {
+      "status": "passed",
+      "files": 25,
+      "errors": []
+    },
+    "pytest": {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 5.73,
+      "log": "roadmap_reports/pytest_output.txt"
+    },
+    "dry_run": {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.63,
+      "log": "roadmap_reports/dry_run_output.txt"
+    },
+    "model_training": {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 3.45,
+      "log": "roadmap_reports/model_training.txt"
+    },
+    "streamlit": {
+      "status": "skipped",
+      "reason": "streamlit not installed; UI/runtime unverified"
+    },
+    "live_nasa": {
+      "status": "not_run",
+      "reason": "Offline and mocked responses used; no key or live request required"
+    },
+    "browser": {
+      "status": "not_run",
+      "reason": "No browser screenshot or native Office viewer check performed"
+    },
+    "deployment": {
+      "status": "not_run",
+      "reason": "User explicitly requested no publishing or deployment"
+    },
+    "documents": {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 4.13,
+      "log": "roadmap_reports/documents_output.txt"
+    },
+    "audit": {
+      "status": "passed",
+      "returncode": 0,
+      "seconds": 1.55,
+      "log": "roadmap_reports/audit_output.txt"
+    },
+    "preserved_originals": {
+      "status": "passed",
+      "original_files_hashed": 181,
+      "changed_original_files": [
+        "README.md"
+      ],
+      "unexpected_changes": []
+    },
+    "git_diff_check": {
+      "status": "passed",
+      "output": ""
+    }
+  },
+  "dependencies": {
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "xgboost": "MISSING",
+    "shap": "MISSING",
+    "streamlit": "MISSING",
+    "requests": "2.32.5",
+    "rasterio": "1.4.4",
+    "joblib": "1.5.3",
+    "pytest": "9.1.1",
+    "nbformat": "MISSING",
+    "nbclient": "MISSING",
+    "ipykernel": "MISSING",
+    "jupyterlab": "MISSING",
+    "python-pptx": "MISSING",
+    "reportlab": "MISSING",
+    "pypdf": "MISSING"
+  },
+  "missing_dependencies": [
+    "xgboost",
+    "shap",
+    "streamlit",
+    "nbformat",
+    "nbclient",
+    "ipykernel",
+    "jupyterlab",
+    "python-pptx",
+    "reportlab",
+    "pypdf"
+  ]
+}
