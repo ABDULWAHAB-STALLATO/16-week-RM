@@ -1,0 +1,387 @@
+{
+  "remote": "origin",
+  "remote_url": "https://github.com/ABDULWAHAB-STALLATO/16-week-RM.git",
+  "branch": "main",
+  "starting_commit": "2d3f2f0ec67508fc0fe162a72a2b4084ce9c9c1b",
+  "commits": [
+    {
+      "day": null,
+      "message": "Support Days 60-80 with shared utilities, dependencies and verification tools",
+      "files": [
+        ".env.example",
+        ".gitignore",
+        ".streamlit/secrets.example.toml",
+        "DATA_SOURCES.md",
+        "requirements.txt",
+        "roadmap_reports/git_commit_plan.json",
+        "roadmap_utils/__init__.py",
+        "roadmap_utils/data.py",
+        "roadmap_utils/eo.py",
+        "roadmap_utils/finance.py",
+        "roadmap_utils/ml.py",
+        "roadmap_utils/nasa.py",
+        "roadmap_utils/paths.py",
+        "roadmap_utils/ui.py",
+        "scripts/audit_workspace.py",
+        "scripts/build_documents.py",
+        "scripts/build_lessons.py",
+        "scripts/check_apps.py",
+        "scripts/check_pdf_windows.ps1",
+        "scripts/completion_report.py",
+        "scripts/execute_plain_notebook.py",
+        "scripts/publish_daily_commits.py",
+        "scripts/verify_roadmap.py"
+      ]
+    },
+    {
+      "day": 60,
+      "message": "D60: Document the existing Open MCT telemetry project",
+      "files": [
+        "D56-D60/day60_mct_docs.md"
+      ]
+    },
+    {
+      "day": 61,
+      "message": "D61: Introduce ML workflows and reproducible pipelines",
+      "files": [
+        "D61/day61_ml_intro.ipynb",
+        "D61/outputs/ml_workflow.png",
+        "D61/outputs/toy_regression.png",
+        "roadmap_reports/day61_execution.txt"
+      ]
+    },
+    {
+      "day": 62,
+      "message": "D62: Build and evaluate synthetic house-price regression",
+      "files": [
+        "D62/day62_linreg.ipynb",
+        "D62/outputs/metrics.json",
+        "D62/outputs/regression_diagnostics.png",
+        "roadmap_reports/day62_execution.txt"
+      ]
+    },
+    {
+      "day": 63,
+      "message": "D63: Classify synthetic Titanic-style survival with logistic regression",
+      "files": [
+        "D63/day63_logreg.ipynb",
+        "D63/outputs/synthetic_titanic_style.csv",
+        "D63/outputs/thresholds_confusion.png",
+        "D63/outputs/validation_thresholds.csv",
+        "roadmap_reports/day63_execution.txt"
+      ]
+    },
+    {
+      "day": 64,
+      "message": "D64: Compare scaled KNN models on Iris",
+      "files": [
+        "D64/day64_knn.ipynb",
+        "D64/outputs/knn_cv.csv",
+        "D64/outputs/knn_results.png",
+        "roadmap_reports/day64_execution.txt"
+      ]
+    },
+    {
+      "day": 65,
+      "message": "D65: Evaluate and tune classifiers with training-only cross-validation",
+      "files": [
+        "D65/day65_eval_tune.ipynb",
+        "D65/outputs/bias_variance.png",
+        "D65/outputs/model_comparison.csv",
+        "roadmap_reports/day65_execution.txt"
+      ]
+    },
+    {
+      "day": 66,
+      "message": "D66: Compare decision trees and random forests on synthetic bank data",
+      "files": [
+        "D66/day66_trees.ipynb",
+        "D66/outputs/decision_tree.png",
+        "D66/outputs/feature_importance.png",
+        "D66/outputs/synthetic_bank.csv",
+        "D66/outputs/trees_comparison.csv",
+        "roadmap_reports/day66_execution.txt"
+      ]
+    },
+    {
+      "day": 67,
+      "message": "D67: Add the XGBoost customer-churn lesson",
+      "files": [
+        "D67/day67_xgboost.ipynb"
+      ]
+    },
+    {
+      "day": 68,
+      "message": "D68: Add tree feature importance and SHAP explanations",
+      "files": [
+        "D68/day68_shap.ipynb"
+      ]
+    },
+    {
+      "day": 69,
+      "message": "D69: Compare cross-validation strategies and classification metrics",
+      "files": [
+        "D69/day69_cv_metrics.ipynb",
+        "D69/outputs/metrics_comparison.csv",
+        "D69/outputs/roc_pr_curves.png",
+        "roadmap_reports/day69_execution.txt"
+      ]
+    },
+    {
+      "day": 70,
+      "message": "D70: Classify synthetic georeferenced land cover",
+      "files": [
+        "D70/day70_eo_ml.ipynb",
+        "D70/outputs/classification_report.csv",
+        "D70/outputs/eo_metrics.json",
+        "D70/outputs/landcover_map.png",
+        "roadmap_reports/day70_execution.txt"
+      ]
+    },
+    {
+      "day": 71,
+      "message": "D71: Add the Streamlit ML app and reproducible model training",
+      "files": [
+        "D71/app_day71.py",
+        "D71/train_model.py",
+        "roadmap_reports/model_training.txt"
+      ]
+    },
+    {
+      "day": 72,
+      "message": "D72: Demonstrate Streamlit caching, secrets and safe API fallbacks",
+      "files": [
+        "D72/app_day72.py"
+      ]
+    },
+    {
+      "day": 73,
+      "message": "D73: Document local execution and Streamlit deployment",
+      "files": [
+        "D73/day73_deploy.md"
+      ]
+    },
+    {
+      "day": 74,
+      "message": "D74: Add the measured capstone case study and PDF",
+      "files": [
+        "D74/day74_case_study.md",
+        "D74/day74_case_study.pdf",
+        "roadmap_reports/day74_case_study_preview.png"
+      ]
+    },
+    {
+      "day": 75,
+      "message": "D75: Add honest freelancing and outreach templates",
+      "files": [
+        "D75/day75_outreach.md"
+      ]
+    },
+    {
+      "day": 76,
+      "message": "D76: Integrate the Space, Finance and AI analytics capstone",
+      "files": [
+        "D76/capstone/README.md",
+        "D76/capstone/app.py",
+        "D76/capstone/modules/__init__.py",
+        "D76/capstone/modules/earth.py",
+        "D76/capstone/modules/ml.py",
+        "D76/capstone/modules/nasa.py",
+        "D76/capstone/modules/psx.py",
+        "D76/capstone/requirements.txt",
+        "D76/day76_capstone.ipynb",
+        "D76/outputs/architecture.png",
+        "D76/outputs/finance_dashboard.png",
+        "D76/outputs/finance_features.csv",
+        "D76/outputs/ml_comparison.csv",
+        "D76/outputs/ml_importance.png",
+        "D76/outputs/ml_metrics.json",
+        "roadmap_reports/day76_execution.txt"
+      ]
+    },
+    {
+      "day": 77,
+      "message": "D77: Test capstone validation, calculations, models and API failures",
+      "files": [
+        "D77/day77_tests.py",
+        "D77/outputs/dry_run.json",
+        "roadmap_reports/dry_run_output.txt",
+        "roadmap_reports/pytest-preliminary.xml",
+        "roadmap_reports/pytest.xml",
+        "roadmap_reports/pytest_output.txt"
+      ]
+    },
+    {
+      "day": 78,
+      "message": "D78: Add the ten-slide presentation and three-minute script",
+      "files": [
+        "D78/day78_slides.md",
+        "D78/day78_slides.pptx",
+        "D78/outputs/slide_01.png",
+        "D78/outputs/slide_02.png",
+        "D78/outputs/slide_03.png",
+        "D78/outputs/slide_04.png",
+        "D78/outputs/slide_05.png",
+        "D78/outputs/slide_06.png",
+        "D78/outputs/slide_07.png",
+        "D78/outputs/slide_08.png",
+        "D78/outputs/slide_09.png",
+        "D78/outputs/slide_10.png"
+      ]
+    },
+    {
+      "day": 79,
+      "message": "D79: Add the portfolio index and publishing checklist",
+      "files": [
+        "D79/day79_links.md"
+      ]
+    },
+    {
+      "day": 80,
+      "message": "D80: Add roadmap reflection and final verification records",
+      "files": [
+        "D80/day80_reflection.md",
+        "D80/day80_reflection.pdf",
+        "README.md",
+        "ROADMAP_CHECKLIST.md",
+        "roadmap_reports/COMPLETION_REPORT.md",
+        "roadmap_reports/audit_output.txt",
+        "roadmap_reports/created_and_modified_files.json",
+        "roadmap_reports/day80_reflection_preview.png",
+        "roadmap_reports/document_checks.json",
+        "roadmap_reports/documents_output.txt",
+        "roadmap_reports/environment-lock.txt",
+        "roadmap_reports/original_tracked_hashes.json",
+        "roadmap_reports/pdf_native_check_output.txt",
+        "roadmap_reports/pdf_windows_checks.json",
+        "roadmap_reports/secret_audit.json",
+        "roadmap_reports/verification.json",
+        "roadmap_reports/workspace_inventory.json"
+      ]
+    }
+  ],
+  "sha256": {
+    ".env.example": "c3e0b302ce2b946be844f1d98b61b02d0da1b0e1961afe6b3409761a7504b4ef",
+    ".gitignore": "9856b3f4d15aeb99a10951d0df4cfa3dd0e6f4b9d177e774818f79e13e9d59b3",
+    ".streamlit/secrets.example.toml": "ab85df8700932611ad1c97ea248f2e940d42826d990370c2226a252556b704c6",
+    "D56-D60/day60_mct_docs.md": "3ee804c8fb58f5c7770c9e3e2c43cb3327b7838ba2a2d2f563e20f84eb8a847a",
+    "D61/day61_ml_intro.ipynb": "fd451b14eb730675ab9a180432018fe1b692fbd2886ba291e555f17760d0cfa9",
+    "D61/outputs/ml_workflow.png": "898c390e28db9cd99c5fa66ecac9f34f252c0fb4973c9865f2dec01d0e7419a0",
+    "D61/outputs/toy_regression.png": "867f6ceb18e8da1643c6c4cabca6afd91d78b6cdafcd9c3f79ab30410ed35a00",
+    "D62/day62_linreg.ipynb": "a570e04eecad9193bc8c215812a8c00cef5c47a48c1d5e24ee48fc88b6246e42",
+    "D62/outputs/metrics.json": "f10898283efba82e957db5a913f40395c5121b8f5035e41a78328302eb725dbb",
+    "D62/outputs/regression_diagnostics.png": "c24027a5f3278f9724572505b0a19b98aec36f3a36b486a69d44d41f77852264",
+    "D63/day63_logreg.ipynb": "6912ddbf7fb7da1cd378ccd4e4fd8538f570dc25e284abaea4534af8e2aaa5da",
+    "D63/outputs/synthetic_titanic_style.csv": "c79859f3117ac615d0154745b51fa8f47bf5a398987ef054e621124469eb38c9",
+    "D63/outputs/thresholds_confusion.png": "974623ad7cdc82b8a1d6e620ddfba0f77fffb4fdb9c35a8e1c6a2a14ee523a5b",
+    "D63/outputs/validation_thresholds.csv": "fd80a71a02883474a45fdad9a8931fa380728d4d642fb20d140aef724d90d542",
+    "D64/day64_knn.ipynb": "c885b9e44207868207972a68c66c49c375a7a234f30dfa412fa3b4db0d1e731c",
+    "D64/outputs/knn_cv.csv": "92a449ad366a2a32801545998ce0c9017112c37848887793dcaeafacb15743e2",
+    "D64/outputs/knn_results.png": "a132d7ba6de8c2d11d09c576db6582d38d8a7bcf1ced777bdf39d4e6ecab6d03",
+    "D65/day65_eval_tune.ipynb": "539d822bb23e9a12c6ddab632948b844e90a2d38672ed5d6c1c6835ec2ec8023",
+    "D65/outputs/bias_variance.png": "b0aa09a6e2e372db7bb01e4af7c7ba6b84cb12758a462e86fed464d88d147cd6",
+    "D65/outputs/model_comparison.csv": "18cf719ce24dbb004c337f3378b8f4a6a998a2ca44cadfd2824dab62629b77bf",
+    "D66/day66_trees.ipynb": "67d0e4d2c8fd93370f020cd9514131c81a808fab0c35c758f5ebb355f4483938",
+    "D66/outputs/decision_tree.png": "a1b2ae9aaa11b8953b67a1ee39839781ceeb85bb9bbf518dba76b769431dbd0d",
+    "D66/outputs/feature_importance.png": "f06dc0d799f8cd55570e39c3f868af156e664be46a95608290a4411fe75d9879",
+    "D66/outputs/synthetic_bank.csv": "af7e9796caca1f74531cb3ecf7390a367bb2b5958ac85aeacdbe048dd2baf236",
+    "D66/outputs/trees_comparison.csv": "6aed45d26110afe387cd6a553d0ee6b83afa34aaf73e5f73f97a6560e898bd8b",
+    "D67/day67_xgboost.ipynb": "86d2f6037241fde817a41776db9f22f9680626a579d723f31e99b02a675589a4",
+    "D68/day68_shap.ipynb": "d6719e6465f04ec08032434ec99fd4ffd1dd6465de752ed74c9452f114a3eaee",
+    "D69/day69_cv_metrics.ipynb": "651175db1981dba25740a3ac9f8cb71c8a8229d2ae8a3f7edcd5d35703f2ac30",
+    "D69/outputs/metrics_comparison.csv": "187714297e275ad983965c54f45e83c9ff1f899b60245047678c09fd24bd2228",
+    "D69/outputs/roc_pr_curves.png": "6342d2bcabcb1b836e4a3594bbd9ee3e73e4db0849449073a52902482ab4db59",
+    "D70/day70_eo_ml.ipynb": "480d212814d7bfc5fe00c88bcc986732399872d861f1a586c8da9e0e388c0c17",
+    "D70/outputs/classification_report.csv": "5a99e15ba119b0850f332392d2ffa00202893048ca2bc60b40638d26f1f3bb2b",
+    "D70/outputs/eo_metrics.json": "eac50a5140ba988ffa515949991e87dfd7de9d5a30417f2869fc8dfb7c2bb153",
+    "D70/outputs/landcover_map.png": "c81c2c844377e61c8fd7f0b78ae1cf40bd6569c7b63520cbc74cf7fa04148592",
+    "D71/app_day71.py": "0d08bcee95e13ea7f7a71f64184c164c03663a2359d8a31d35273184b33fdbbf",
+    "D71/train_model.py": "3fe588a53042e7f66632d58ea01f18b46cc91a27716b47bac26d83520474ea46",
+    "D72/app_day72.py": "1a5ce508c79f99a0c51d87372a3b6b0fed22178ab5b47c44667685b964023a61",
+    "D73/day73_deploy.md": "5952abb54daf2d5a83d2a9c81804b65ac361bb644f11dbb02a6b333d667298e3",
+    "D74/day74_case_study.md": "5d9110ab02526bf3cae4a5e1445ebfa35e0e906300ff1a68cc8377fe48cdbe4b",
+    "D74/day74_case_study.pdf": "02299ab3b64666b27a5b36dbc480374c1c6f9d01c6e98ceb702227bab5fee6a2",
+    "D75/day75_outreach.md": "2abc85b2c5c3e904e5a91a67ad2efd558b8da8c7f3d438ad9084a4898be49895",
+    "D76/capstone/README.md": "147a8a17476f7a2efe15cd246570eb64aac99a4dc2fd5a6f016aa4f6378be275",
+    "D76/capstone/app.py": "d3d47af96a6deaaf349d3a1b7467559320e776c54b9e38a322adb1a09358f40a",
+    "D76/capstone/modules/__init__.py": "2b048dc6a5b7897dbaa013d0f68bd2287e719d6aac4b309cb4d302993a4592ee",
+    "D76/capstone/modules/earth.py": "f413ee14449a74839e697ca5a487952735f20f575275b55da5a3e1daf3071bfc",
+    "D76/capstone/modules/ml.py": "1ea07a72769edb2032fb34160ce211ee67c8d67538ad65d89c1736962b6e01f5",
+    "D76/capstone/modules/nasa.py": "70cdc7c1803244034e017770508f2564db2cf56c9624ea3f7e8570bfc16004cd",
+    "D76/capstone/modules/psx.py": "903e2d1b3c11c30f31c3f61df30ec9823484d1e7a8c136551cbf221ed2254fa9",
+    "D76/capstone/requirements.txt": "e37ef6317a4ed8eabd673600fcdf92c1fdd1b4a05adde4b61e6107dfaa5581b9",
+    "D76/day76_capstone.ipynb": "e0570c178b46392be78f3c0acacea2022dd4f9581178eb381a2f90f04119457d",
+    "D76/outputs/architecture.png": "7d0587b2a3f191028739a2db1bc99c5b2a1a9f737a5621b7fc0eb6854311f55f",
+    "D76/outputs/finance_dashboard.png": "330ef2a7b26cd6d3276ec39daa2063259b318953eb219058264179aea5002443",
+    "D76/outputs/finance_features.csv": "5e77b14e83571f126c7a2d22a231f924d043930a1c7de819e82bf5d13ca68827",
+    "D76/outputs/ml_comparison.csv": "5f7a51ab9522f1fdc265acf44454b13994af7bf76948d8fc82ace28ad5625d16",
+    "D76/outputs/ml_importance.png": "35ff0f0bb9533d063a12bfa8bfe9681d63a2bc8ca5454dd619d79f2c3f667256",
+    "D76/outputs/ml_metrics.json": "8340267651d2cdc928b71d3763eb8b98588a75a74beff816d4f078c89eb58588",
+    "D77/day77_tests.py": "c5851fa216264a3f77773a44d8b186c60d945eee4a18399f5a9f79ca35406043",
+    "D77/outputs/dry_run.json": "7a566675c51e951cd3e92f35c78a93f0b9c578e43c9276e02b7ba9c25aa66f08",
+    "D78/day78_slides.md": "c59f1bd82584740e88718bcefe40a71380d1b92433522484919f95213dc4f44e",
+    "D78/day78_slides.pptx": "eb6009fcaddf053d6df0694b63d4a593179deb5d9e87fab44909aa0b562f4a23",
+    "D78/outputs/slide_01.png": "1c395d6699e5a1b2b0dfe6dc507dc4742927d61099e63880f7d33bb9de9bef35",
+    "D78/outputs/slide_02.png": "fa4b9733503afd51cebea5f675cd856321479f8aaf05199cce76defe8a62e05f",
+    "D78/outputs/slide_03.png": "79518f73b27baa3dd981d7e6fdbd9cd4720bf398a9efe871ae0d6e054c349d8f",
+    "D78/outputs/slide_04.png": "530b81e3f40ab416642e3e80cb64a59984805d878ebbf76c0b123a646a612f25",
+    "D78/outputs/slide_05.png": "b5953a5f803590eb7d4a55358fbad0a9c9ca0a222fb8d03192a8862cbf80bdc6",
+    "D78/outputs/slide_06.png": "852f79dc29d932d7f9875e5d45df197d99624f3f9d4c56f5f0b7be2b8388611e",
+    "D78/outputs/slide_07.png": "0d5b5ba3d0e57ba6082aebc698d11b257f3f0ea3f091e7f4c6801dcf33f91d7a",
+    "D78/outputs/slide_08.png": "1ca64064cd510f164c1909be496bfacb165e1a1540c6d3df10f1da47eab9fcc5",
+    "D78/outputs/slide_09.png": "d46fcf1a9c258610d4a94a795decf25fa4334752448af7137115e704d339264a",
+    "D78/outputs/slide_10.png": "9748654bf5ff81befb54f5a833092675d199be8c68932022a6e839d98a6a0435",
+    "D79/day79_links.md": "0b74c377539555cfd02178e20d300b6051d54cdec027c4b73a098e37e3283ff4",
+    "D80/day80_reflection.md": "0d8b38edc5bfd76cce46ec1eb268c7f81543ae8bd6bbe04e3d95df130744a508",
+    "D80/day80_reflection.pdf": "ad302999b397f42ee5e9dc5aa7bb882399dd0beeb92df1776ad8e3da60d7a570",
+    "DATA_SOURCES.md": "fd32d1c69449aa5ddb8e2b399d9fe8bef908a2b2c01cd30170641f0588807704",
+    "README.md": "d15a28cf7398ac6ecb56b46c77c29c4594ff5f2efbd1d9ca8cb9ae7823f582f3",
+    "ROADMAP_CHECKLIST.md": "0ec6ba2fdd2bbbafaf22e945a8f2de2900adae796e533d8e3b1ce95669f186b3",
+    "requirements.txt": "8316aba5b6e22c9cf776895d283db315da5129c7c96e761131224e5bd28497da",
+    "roadmap_reports/COMPLETION_REPORT.md": "373ee1451021802587a285cc0e003ea03786baca0044afca11b0b8596dd32fb6",
+    "roadmap_reports/audit_output.txt": "a2139765b4dbac6391881642c11da0dcedb385ed2d97536c88ad511bcdcdbe21",
+    "roadmap_reports/created_and_modified_files.json": "bbfd6a115d364876787b48570759611ccddbe5adb948c3e9ca7552eadfd0c11f",
+    "roadmap_reports/day61_execution.txt": "3e3e23d7b5b8c76805ac2b714735ff7e3dfe6fa4e471ee316788bbcb0a3feb4a",
+    "roadmap_reports/day62_execution.txt": "75cf5f5d02e0dd3dc1bc73b1453403d5508cdc2cafff103c23cbc898f7c900e9",
+    "roadmap_reports/day63_execution.txt": "0ad5556469e5a460ab836f2d0ce64840747a07e7e3ba7613dfff52c31073f660",
+    "roadmap_reports/day64_execution.txt": "2b9af9a4f2d2cf448f297a0383d859edfe84fc62856c82e8e00c2ed49006cc04",
+    "roadmap_reports/day65_execution.txt": "3aeb734a4c3239fa4d9a227d4fb8ef3dc5c18a283eb698415d4ba7fa23a85375",
+    "roadmap_reports/day66_execution.txt": "4c159d53ffacab9511a076c947a196eb41870a56d48da58d18015d6eca577659",
+    "roadmap_reports/day69_execution.txt": "6aeec93aece3dda3ade3eaad03e6317412ef8d2637c227b58b538c0f236cff84",
+    "roadmap_reports/day70_execution.txt": "122b933134cad821d2baff18202c94dec63759c65eb3ea0999795e866d9d3e22",
+    "roadmap_reports/day74_case_study_preview.png": "471184c7c14cb1fe99a253e11843aa40fc93834b9edbdfb5177084661b95b890",
+    "roadmap_reports/day76_execution.txt": "198206b60d26c8e261b1924a41286c8d37fc28a9fd4cfa4b0b330f9ed7b98a30",
+    "roadmap_reports/day80_reflection_preview.png": "4b541cef0f4930adc9d2377a7c5befd6a58173860417d4fcb2b75242124ea967",
+    "roadmap_reports/document_checks.json": "7bb4b24850de3cab5587a30b6f3d74673610026feaa30ea6100d9cddbaf37b48",
+    "roadmap_reports/documents_output.txt": "7bb4b24850de3cab5587a30b6f3d74673610026feaa30ea6100d9cddbaf37b48",
+    "roadmap_reports/dry_run_output.txt": "7a566675c51e951cd3e92f35c78a93f0b9c578e43c9276e02b7ba9c25aa66f08",
+    "roadmap_reports/environment-lock.txt": "c2251b6cbe7c1fe4bc1f532ab2b2f1960d35828012d15a643e70a131206a1ca3",
+    "roadmap_reports/model_training.txt": "bc1f217390ec6974560eaa2f81671997f1a33ad92c6ffb33396f8486b6677131",
+    "roadmap_reports/original_tracked_hashes.json": "81d86dc29ba2b1db717c5377bd62a47c910e304433436794c0d6b55ce310bd2b",
+    "roadmap_reports/pdf_native_check_output.txt": "d9c33290393933d9fa0476157f522a6a04ac4133d11c53e012d7e774101cb3f9",
+    "roadmap_reports/pdf_windows_checks.json": "d9c33290393933d9fa0476157f522a6a04ac4133d11c53e012d7e774101cb3f9",
+    "roadmap_reports/pytest-preliminary.xml": "e7166d024ae7f9729345572e18a343857418d085b864fd9f8f4e7d7992e542cc",
+    "roadmap_reports/pytest.xml": "966b936ee363525072909c90d47781c0b6d462881122367b54cf20053715c9e6",
+    "roadmap_reports/pytest_output.txt": "2e278ce4146e4578396e40aca6192e0f85dfb7635c6d67b9c54a4fa53ca856f8",
+    "roadmap_reports/secret_audit.json": "a2139765b4dbac6391881642c11da0dcedb385ed2d97536c88ad511bcdcdbe21",
+    "roadmap_reports/verification.json": "ed15d78303e4221696f0126c10cafb9f3d52ba0b8abcdaf381acb7ead5c0ed26",
+    "roadmap_reports/workspace_inventory.json": "ad2bf738441e0006450962dae42218eddec41590a533909977486f009e21b321",
+    "roadmap_utils/__init__.py": "096f21c4fbe427d11051ea9ec22d2c36f5532272724176a5659c6993e2c29551",
+    "roadmap_utils/data.py": "fe714365c1bbd2b19956259af1654d415942d8a01ee5942f070d9c9acd34965b",
+    "roadmap_utils/eo.py": "f1f823cea0b98aaf23733a3acd04a367042bba547eebfdd4e20db7fb21de7a9e",
+    "roadmap_utils/finance.py": "410e92d7b9e6310bdb0e32e1d6f577fb16a9ac4efd4372200095e1fa701b7997",
+    "roadmap_utils/ml.py": "36763daca47ef0a539339abcc5323adf1392e2e9983bb85979354544e6ab5e56",
+    "roadmap_utils/nasa.py": "fc47155c331fa33af3e276d727ec26fa97d86e37fab875cc2346ab203d90a7e7",
+    "roadmap_utils/paths.py": "19b65497f754a341a22b9bb8d71d10a8e3a3846ab4b3e6271a942954dbeb2cfa",
+    "roadmap_utils/ui.py": "f78c81e27b39d40307c0b90c5927f4789532b67d63afc271b4c30dea8a35c71e",
+    "scripts/audit_workspace.py": "3bdb32f81844e515f8d8eb1f241444b39f426e8f5f5f70186a4337d732b7bb4a",
+    "scripts/build_documents.py": "a8914a19877ef7fb64cb5f463c783ec0c47eab264a354eca79627ebc8ca2f341",
+    "scripts/build_lessons.py": "78b1613420c179dcf5c9298a5ece80a6d90c9a682789b16ec817a10e87b72eb6",
+    "scripts/check_apps.py": "39b17eb59413d0160f6acf0211260cc46eec6c523363ab13a993aca1de180a1a",
+    "scripts/check_pdf_windows.ps1": "b46d6a586ac662e5dbc45215d06eea27b0fcf1ea1eb09b8f8ba128d574635939",
+    "scripts/completion_report.py": "8f80524f1fd781ab0be65e0af152fc746a4badb541995bbb244fc983a5af1b45",
+    "scripts/execute_plain_notebook.py": "4e82da9a9b978effa610d9173f55cba23dc5f1742db02f85b6b717f4e5e06e02",
+    "scripts/publish_daily_commits.py": "7c34815ac49ba4b281b5edad2752f60a654725aac26e87cec120e38b8729ffc2",
+    "scripts/verify_roadmap.py": "f4abb57ee39358f4f0cb8035715e403de04ea6751b0f9e32e754f74f2c525bc4"
+  }
+}

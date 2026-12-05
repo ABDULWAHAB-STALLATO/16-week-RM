@@ -1,0 +1,18 @@
+# Local credentials (existing tracked files still require manual cleanup)
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+.venv/
+.venv-roadmap/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+**/outputs/models/
+*.joblib
+*.pkl
+*.log
+# Downloaded or generated EO binaries are reproducible from Day 70
+D70/data/*.tif
+D70/outputs/*.tif
