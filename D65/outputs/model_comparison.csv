@@ -1,0 +1,4 @@
+model,baseline_cv,tuned_cv,best_params
+KNN,0.848076923076923,0.8634615384615385,{'kneighborsclassifier__n_neighbors': 10}
+Tree,0.7692307692307692,0.8192307692307693,{'max_depth': 6}
+Logistic,0.7846153846153846,0.7846153846153846,{'logisticregression__C': 1}
