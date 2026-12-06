@@ -21,20 +21,6 @@ APIs & Automation: requests, logging, schedulers
 Geo / Science: GeoPandas, rasterio, Astropy
 Tools: Git, GitHub, Jupyter, VS Code
 
-## Final roadmap section: Days 60-80
-
-The original day-based layout is preserved. Day 60's wrap-up is in
-[D56-D60](D56-D60/day60_mct_docs.md); the remaining lessons continue in D61-D80.
-Generated lesson material is separate from personal learning completion and
-from publication or deployment.
-
-| Week | Days | Added practice |
-|---|---|---|
-| 12 | 60 | Existing Open MCT implementation, setup, polling and limitations |
-| 13 | 61-65 | ML introduction, linear/logistic regression, Iris KNN and training-only tuning |
-| 14 | 66-70 | Trees, Random Forest, XGBoost, SHAP, metrics and synthetic EO classification |
-| 15 | 71-75 | Streamlit ML, caching/secrets, deployment guide, measured case study and outreach templates |
-| 16 | 76-80 | Modular capstone, pytest, presentation, portfolio index and editable reflection |
 
 ### Space, Finance & AI Analytics Dashboard
 
